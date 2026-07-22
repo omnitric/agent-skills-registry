@@ -1,0 +1,26 @@
+﻿[
+    {
+        "skill":  "yyh211-deep-reading-analyst",
+        "targetPath":  "D:\\CodexHome\\.codex\\skills\\yyh211-deep-reading-analyst",
+        "exists":  true,
+        "linkType":  "Junction",
+        "target":  "C:\\Users\\red kite\\.agents\\skills\\yyh211-deep-reading-analyst",
+        "directoryHash":  "a4617d459d44b1f99265ee43cd479ca903c942f0c9eb518c69bae9fc3aa75c5b"
+    },
+    {
+        "skill":  "chart-visualization",
+        "targetPath":  "D:\\CodexHome\\.codex\\skills\\chart-visualization",
+        "exists":  true,
+        "linkType":  null,
+        "target":  "",
+        "directoryHash":  "52da2785a5cc68ca9bc72998ae6a71dc1054a7e88ed86f8048aecf3db643e6c5"
+    },
+    {
+        "skill":  "literature-review",
+        "targetPath":  "D:\\CodexHome\\.codex\\skills\\literature-review",
+        "exists":  true,
+        "linkType":  null,
+        "target":  "",
+        "directoryHash":  "24dbf67661934b574e64f7387f7dae6152fe1ab90e6f62036a996aa09420e2f3"
+    }
+]

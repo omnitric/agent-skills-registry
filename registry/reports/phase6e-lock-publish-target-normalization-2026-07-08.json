@@ -1,0 +1,26 @@
+﻿{
+    "generated_at":  "2026-07-08T00:10:00+08:00",
+    "action":  "normalize_stale_lock_publish_targets",
+    "backup_path":  "D:\\AgentSkills\\registry\\locks\\skills.lock.before-phase6e-publish-target-normalization-20260708.json",
+    "changed":  [
+                    {
+                        "name":  "rebuttal-writing",
+                        "before":  [
+                                       "codex"
+                                   ],
+                        "after":  [
+
+                                  ]
+                    },
+                    {
+                        "name":  "related-work-writing",
+                        "before":  [
+                                       "codex"
+                                   ],
+                        "after":  [
+
+                                  ]
+                    }
+                ],
+    "rationale":  "Manifest publish_targets are empty and registry policy keeps imported skills unpublished unless explicitly published; lock stale publish_targets were normalized to match current unpublished state."
+}

@@ -1,0 +1,125 @@
+﻿{
+    "generated_at":  "2026-07-07",
+    "phase":  "Phase 2 final revalidation",
+    "passed":  true,
+    "errors":  [
+
+               ],
+    "checks":  [
+                   {
+                       "check":  "tool_parse:Publish-Skill.ps1",
+                       "ok":  true,
+                       "detail":  "D:\\AgentSkills\\tools\\Publish-Skill.ps1"
+                   },
+                   {
+                       "check":  "tool_parse:Rollback-Skill.ps1",
+                       "ok":  true,
+                       "detail":  "D:\\AgentSkills\\tools\\Rollback-Skill.ps1"
+                   },
+                   {
+                       "check":  "tool_parse:Get-SkillDirectoryHash.ps1",
+                       "ok":  true,
+                       "detail":  "D:\\AgentSkills\\tools\\Get-SkillDirectoryHash.ps1"
+                   },
+                   {
+                       "check":  "tool_parse:Scan-SkillRisk.ps1",
+                       "ok":  true,
+                       "detail":  "D:\\AgentSkills\\tools\\Scan-SkillRisk.ps1"
+                   },
+                   {
+                       "check":  "lock_hash:k-dense-ai-scientific-critical-thinking",
+                       "ok":  true,
+                       "detail":  "16530ca98c0750a3b1e57668d6497c9dc90b5bc4abeec7916b73bee560618fe5"
+                   },
+                   {
+                       "check":  "lock_hash:yyh211-deep-reading-analyst",
+                       "ok":  true,
+                       "detail":  "a4617d459d44b1f99265ee43cd479ca903c942f0c9eb518c69bae9fc3aa75c5b"
+                   },
+                   {
+                       "check":  "lock_hash:chart-visualization",
+                       "ok":  true,
+                       "detail":  "52da2785a5cc68ca9bc72998ae6a71dc1054a7e88ed86f8048aecf3db643e6c5"
+                   },
+                   {
+                       "check":  "lock_hash:literature-review",
+                       "ok":  true,
+                       "detail":  "24dbf67661934b574e64f7387f7dae6152fe1ab90e6f62036a996aa09420e2f3"
+                   },
+                   {
+                       "check":  "lock_hash:rebuttal-writing",
+                       "ok":  true,
+                       "detail":  "ffeeaa277e80ec636b90a43a4a581be6074f6d60b6bb8f2507f8988aefa71005"
+                   },
+                   {
+                       "check":  "lock_hash:related-work-writing",
+                       "ok":  true,
+                       "detail":  "bff16c8f498ba73e971ceaf51a094cf54b4fc754f7a6fa06256abb06152f2983"
+                   },
+                   {
+                       "check":  "manifest_accept:yyh211-deep-reading-analyst",
+                       "ok":  true,
+                       "detail":  "accept"
+                   },
+                   {
+                       "check":  "manifest_accept:chart-visualization",
+                       "ok":  true,
+                       "detail":  "accept"
+                   },
+                   {
+                       "check":  "manifest_accept:literature-review",
+                       "ok":  true,
+                       "detail":  "accept"
+                   },
+                   {
+                       "check":  "manifest_accept:rebuttal-writing",
+                       "ok":  true,
+                       "detail":  "accept"
+                   },
+                   {
+                       "check":  "manifest_accept:related-work-writing",
+                       "ok":  true,
+                       "detail":  "accept"
+                   },
+                   {
+                       "check":  "manifest_block:k-dense-ai-scientific-critical-thinking",
+                       "ok":  true,
+                       "detail":  "review_required"
+                   },
+                   {
+                       "check":  "sandbox_clean_after_rollback",
+                       "ok":  true,
+                       "detail":  "D:\\AgentSkills\\publish\\codex-sandbox\\yyh211-deep-reading-analyst"
+                   },
+                   {
+                       "check":  "real_codex_not_registry_controlled:yyh211-deep-reading-analyst",
+                       "ok":  true,
+                       "detail":  "linkType=Junction; target=C:\\Users\\red kite\\.agents\\skills\\yyh211-deep-reading-analyst"
+                   },
+                   {
+                       "check":  "real_codex_not_registry_controlled:chart-visualization",
+                       "ok":  true,
+                       "detail":  "linkType=; target="
+                   },
+                   {
+                       "check":  "real_codex_not_registry_controlled:literature-review",
+                       "ok":  true,
+                       "detail":  "linkType=; target="
+                   },
+                   {
+                       "check":  "real_codex_not_registry_controlled:rebuttal-writing",
+                       "ok":  true,
+                       "detail":  "linkType=; target="
+                   },
+                   {
+                       "check":  "real_codex_not_registry_controlled:related-work-writing",
+                       "ok":  true,
+                       "detail":  "linkType=; target="
+                   },
+                   {
+                       "check":  "blocked_policy_high_risk_publish",
+                       "ok":  true,
+                       "detail":  "manifest risk level is \u0027review_required\u0027, not accept."
+                   }
+               ]
+}

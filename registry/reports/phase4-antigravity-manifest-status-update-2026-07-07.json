@@ -1,0 +1,31 @@
+﻿{
+    "generated_at":  "2026-07-07T21:38:19",
+    "action":  "recorded_antigravity_link_publish_status_in_manifests",
+    "source_report":  "D:\\AgentSkills\\registry\\reports\\phase4-antigravity-link-publish-2026-07-07.json",
+    "updates":  [
+                    {
+                        "skill":  "chart-visualization",
+                        "manifest":  "D:\\AgentSkills\\registry\\manifests\\chart-visualization.json",
+                        "target_state":  "linked_published",
+                        "target_path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\chart-visualization"
+                    },
+                    {
+                        "skill":  "literature-review",
+                        "manifest":  "D:\\AgentSkills\\registry\\manifests\\literature-review.json",
+                        "target_state":  "linked_published",
+                        "target_path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\literature-review"
+                    },
+                    {
+                        "skill":  "rebuttal-writing",
+                        "manifest":  "D:\\AgentSkills\\registry\\manifests\\rebuttal-writing.json",
+                        "target_state":  "linked_published",
+                        "target_path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\rebuttal-writing"
+                    },
+                    {
+                        "skill":  "related-work-writing",
+                        "manifest":  "D:\\AgentSkills\\registry\\manifests\\related-work-writing.json",
+                        "target_state":  "linked_published",
+                        "target_path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\related-work-writing"
+                    }
+                ]
+}

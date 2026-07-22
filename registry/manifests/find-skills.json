@@ -1,0 +1,36 @@
+﻿{
+    "name":  "find-skills",
+    "registry_path":  "D:\\AgentSkills\\registry\\skills\\find-skills",
+    "canonical_source_path":  "D:\\CodexHome\\.codex\\skills\\bytedance-deer-flow-find-skills",
+    "selected_at":  "2026-07-07",
+    "selection_reason":  "Phase 6D medium script/orchestrator review; imported into registry unpublished and explicit-only.",
+    "status":  "phase6d_imported_unpublished_review_required",
+    "publish_targets":  [
+
+                        ],
+    "allow_implicit_invocation":  false,
+    "categories":  [
+                       "phase6d-medium-script-orchestrator"
+                   ],
+    "update_policy":  "manual-only",
+    "risk":  {
+                 "level":  "review_required",
+                 "has_scripts":  true,
+                 "script_file_count":  1,
+                 "script_files":  [
+                                      "scripts\\install-skill.sh"
+                                  ],
+                 "requires_manual_review":  true,
+                 "review_note":  "Skill discovery/install helper using npx skills and install script. Registry-managed only; external install behavior requires explicit approval before publication."
+             },
+    "description":  "Helps users discover and install agent skills when they ask questions like \"how do I do X\", \"find a skill for X\", \"is there a skill that can...\", or express interest in extending capabilities. This skill should be used when the user is looking for functionality that might exist as an installable skill.",
+    "hashes":  {
+                   "skill_md_sha256":  "0fccfaeacc4c71bfc93aeabf06d2d5d17480d4a09cb024c643a90b14dc024aba",
+                   "directory_tree_sha256":  "3b1dde42da7260251879cb2831cae38878213438e7038e4856e6a5c17e01f690",
+                   "file_count":  2,
+                   "total_bytes":  6464
+               },
+    "publish_status":  {
+
+                       }
+}

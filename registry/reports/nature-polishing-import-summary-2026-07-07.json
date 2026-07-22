@@ -1,0 +1,12 @@
+﻿{
+    "generated_at":  "2026-07-07",
+    "phase":  "nature-polishing selective merge import",
+    "status":  "registry_imported_unpublished_description_reviewed",
+    "registry_path":  "D:\\AgentSkills\\registry\\skills\\nature-polishing",
+    "manifest":  "D:\\AgentSkills\\registry\\manifests\\nature-polishing.json",
+    "scan_report":  "D:\\AgentSkills\\registry\\reports\\scans\\nature-polishing-scan-after-merge-2026-07-07.json",
+    "hash":  "3731518dc3ebf162df42171c0091a8cc1923b9809f16383be5c0816ac19a9f62",
+    "scripts":  0,
+    "active_roots_modified":  false,
+    "publish_targets_created":  0
+}

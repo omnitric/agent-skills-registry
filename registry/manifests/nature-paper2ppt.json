@@ -1,0 +1,43 @@
+﻿{
+    "name":  "nature-paper2ppt",
+    "registry_path":  "D:\\AgentSkills\\registry\\skills\\nature-paper2ppt",
+    "canonical_source_path":  "D:\\CodexHome\\.codex\\skills\\nature-paper2ppt",
+    "selected_at":  "2026-07-07",
+    "selection_reason":  "Simplified Phase 3E import: no script files; CodexHome active variant chosen as unpublished registry candidate; active roots remain untouched.",
+    "status":  "registry_imported_unpublished",
+    "canonical_decision":  "D:\\AgentSkills\\registry\\reports\\diffs\\nature-paper2ppt-canonical-decision-2026-07-07.md",
+    "publish_targets":  [
+
+                        ],
+    "allow_implicit_invocation":  false,
+    "categories":  [
+                       "academic",
+                       "nature",
+                       "phase3e-candidate"
+                   ],
+    "update_policy":  "manual-only",
+    "risk":  {
+                 "level":  "accept",
+                 "has_scripts":  false,
+                 "script_file_count":  0,
+                 "script_files":  [
+
+                                  ],
+                 "requires_manual_review":  false
+             },
+    "hashes":  {
+                   "skill_md_sha256":  "452eb16a5ab8455e94726019a569b06e4ceb95be0a62a15b75fdabd9f33bc45b",
+                   "directory_tree_sha256":  "eea4596ebd25fbabac271c8dcef6a04742343c1b95f5a5dec728868c58f605fb",
+                   "file_count":  16,
+                   "total_bytes":  57868
+               },
+    "publish_status":  {
+
+                       },
+    "gates":  {
+                  "description_review_required":  true,
+                  "allow_implicit_invocation":  false,
+                  "publish_requires_explicit_target":  true,
+                  "active_roots_untouched":  true
+              }
+}

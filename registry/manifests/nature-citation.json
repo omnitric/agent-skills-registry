@@ -1,0 +1,47 @@
+﻿{
+    "name":  "nature-citation",
+    "registry_path":  "D:\\AgentSkills\\registry\\skills\\nature-citation",
+    "canonical_source_path":  "D:\\CodexHome\\.codex\\skills\\nature-citation",
+    "selected_at":  "2026-07-07",
+    "selection_reason":  "Manual script review found bounded Crossref/DOI metadata lookup and local export writes; imported as unpublished explicit-only registry skill.",
+    "status":  "registry_imported_unpublished_script_reviewed",
+    "canonical_decision":  "D:\\AgentSkills\\registry\\reports\\diffs\\nature-citation-canonical-decision-2026-07-07.md",
+    "manual_review":  "D:\\AgentSkills\\registry\\reports\\scans\\nature-citation-manual-review-2026-07-07.md",
+    "publish_targets":  [
+
+                        ],
+    "allow_implicit_invocation":  false,
+    "categories":  [
+                       "academic",
+                       "nature",
+                       "citation",
+                       "script-reviewed"
+                   ],
+    "update_policy":  "manual-only",
+    "risk":  {
+                 "level":  "accept",
+                 "has_scripts":  true,
+                 "script_file_count":  1,
+                 "script_files":  [
+                                      "scripts/nature_citation.py"
+                                  ],
+                 "requires_manual_review":  false,
+                 "network":  "Crossref/DOI metadata lookup",
+                 "file_writes":  "ENW/RIS/RDF/JSON/TSV/Markdown/HTML export artifacts only"
+             },
+    "hashes":  {
+                   "skill_md_sha256":  "e80c86d2e1a225b170217a6710d04dcba16d8836f42e1cf6d11210f64f27f7a3",
+                   "directory_tree_sha256":  "69ac9853b1272e8d1871fcdd61dd71f7187311459647775c58d72520b68bb19e",
+                   "file_count":  12,
+                   "total_bytes":  106786
+               },
+    "publish_status":  {
+
+                       },
+    "gates":  {
+                  "description_review_required":  true,
+                  "allow_implicit_invocation":  false,
+                  "publish_requires_explicit_target":  true,
+                  "active_roots_untouched":  true
+              }
+}

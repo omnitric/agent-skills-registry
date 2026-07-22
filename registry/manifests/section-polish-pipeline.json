@@ -1,0 +1,41 @@
+﻿{
+    "name":  "section-polish-pipeline",
+    "registry_path":  "D:\\AgentSkills\\registry\\skills\\section-polish-pipeline",
+    "canonical_source_path":  "D:\\CodexHome\\.codex\\skills\\section-polish-pipeline",
+    "selected_at":  "2026-07-07",
+    "selection_reason":  "Phase 6D medium script/orchestrator review; imported into registry unpublished and explicit-only.",
+    "status":  "phase6d_imported_unpublished_review_required",
+    "publish_targets":  [
+
+                        ],
+    "allow_implicit_invocation":  false,
+    "categories":  [
+                       "phase6d-medium-script-orchestrator"
+                   ],
+    "update_policy":  "manual-only",
+    "risk":  {
+                 "level":  "review_required",
+                 "has_scripts":  true,
+                 "script_file_count":  6,
+                 "script_files":  [
+                                      "scripts\\assemble_markdown.py",
+                                      "scripts\\check_citations.py",
+                                      "scripts\\extract_claims.py",
+                                      "scripts\\qa_markdown.py",
+                                      "scripts\\run_pipeline.py",
+                                      "scripts\\split_markdown.py"
+                                  ],
+                 "requires_manual_review":  true,
+                 "review_note":  "Local markdown pipeline scripts write reproducible workspaces and coordinate many writing/research skills. Registry-managed only; trigger overlap requires review before live publication."
+             },
+    "description":  "Use when the user wants submission-readiness polishing, de-AI rewriting, evidence-aware refinement, or section-by-section revision of a long Markdown paper. Split chapters/sections/subsections, create a reproducible polish workspace, extract risky claims, check citations, verify claims against evidence, run scientific critique, then reassemble a complete revised Markdown file while preserving headings, formulas, tables, citations, figure placeholders, and references. Coordinates ai-research-writing, nature-polishing, literature-review, related-work-writing, deep-research, deep-reading-analyst when available, scientific-critical-thinking when available, nature-figure, chart-visualization, diagram-to-image, spreadsheets, documents, presentations, and rebuttal-writing where useful.",
+    "hashes":  {
+                   "skill_md_sha256":  "357ca0549e6e1432f9280897889f33403d0a4e41c32d507050ec73a39e835a18",
+                   "directory_tree_sha256":  "28478258bb2ba61736df724208e1b400414a169f64fe7a1d4c27745950f60913",
+                   "file_count":  15,
+                   "total_bytes":  89269
+               },
+    "publish_status":  {
+
+                       }
+}

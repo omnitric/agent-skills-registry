@@ -1,0 +1,33 @@
+{
+    "name": "apk-crack-workflow",
+    "registry_path": "D:\\AgentSkills\\registry\\skills\\apk-crack-workflow",
+    "canonical_source_path": "C:\\Users\\red kite\\.qoderworkcn\\skills\\apk-crack-workflow",
+    "selected_at": "2026-07-21",
+    "selection_reason": "v1.1.0: Added SQLite field-level AES decryption workflow (Section 6).",
+    "status": "imported_unpublished",
+    "publish_targets": [
+        "antigravity",
+        "gemini"
+    ],
+    "allow_implicit_invocation": false,
+    "categories": [
+        "android-reversing"
+    ],
+    "update_policy": "manual-only",
+    "risk": {
+        "level": "accept",
+        "has_scripts": false,
+        "script_file_count": 0,
+        "script_files": [],
+        "requires_manual_review": false,
+        "review_note": "Pure documentation and local configuration guidance. v1.1.0 scan: accept, 0 scripts, 0 keyword hits."
+    },
+    "description": "Android APK逆向破解完整工作流：apktool解包→smali分析→补丁VIP/登录/广告→重打包→签名→测试→数据提取(SQLite字段级AES解密)。适用于聊天、话术、工具类APK的VIP解锁、登录绕过、广告移除、加密数据提取。当用户要求破解APK、逆向分析、修改smali代码、提取APK内加密数据库时调用。",
+    "hashes": {
+        "skill_md_sha256": "42230ae6949d2c51939cda28d08248f8a691490ff2cd65f2e896b6d31058ae68",
+        "directory_tree_sha256": "9d5d5908555cc32886198aeba8084d654217efe712d210d0c0001cfc61ab6434",
+        "file_count": 1,
+        "total_bytes": 10111
+    },
+    "publish_status": {}
+}

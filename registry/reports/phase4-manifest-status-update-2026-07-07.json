@@ -1,0 +1,168 @@
+﻿{
+    "generated_at":  "2026-07-07T21:47:18",
+    "action":  "recorded_phase4_conversion_and_link_status_in_manifests",
+    "update_count":  23,
+    "updates":  [
+                    {
+                        "skill":  "chart-visualization",
+                        "target_agent":  "codex",
+                        "target_state":  "converted_to_registry_link",
+                        "manifest":  "D:\\AgentSkills\\registry\\manifests\\chart-visualization.json",
+                        "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\codex\\chart-visualization-20260707-214555"
+                    },
+                    {
+                        "skill":  "literature-review",
+                        "target_agent":  "codex",
+                        "target_state":  "converted_to_registry_link",
+                        "manifest":  "D:\\AgentSkills\\registry\\manifests\\literature-review.json",
+                        "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\codex\\literature-review-20260707-214555"
+                    },
+                    {
+                        "skill":  "rebuttal-writing",
+                        "target_agent":  "codex",
+                        "target_state":  "converted_to_registry_link",
+                        "manifest":  "D:\\AgentSkills\\registry\\manifests\\rebuttal-writing.json",
+                        "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\codex\\rebuttal-writing-20260707-214555"
+                    },
+                    {
+                        "skill":  "related-work-writing",
+                        "target_agent":  "codex",
+                        "target_state":  "converted_to_registry_link",
+                        "manifest":  "D:\\AgentSkills\\registry\\manifests\\related-work-writing.json",
+                        "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\codex\\related-work-writing-20260707-214555"
+                    },
+                    {
+                        "skill":  "chart-visualization",
+                        "target_agent":  "gemini",
+                        "target_state":  "converted_to_registry_link",
+                        "manifest":  "D:\\AgentSkills\\registry\\manifests\\chart-visualization.json",
+                        "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\gemini\\chart-visualization-20260707-214555"
+                    },
+                    {
+                        "skill":  "yyh211-deep-reading-analyst",
+                        "target_agent":  "gemini",
+                        "target_state":  "converted_to_registry_link",
+                        "manifest":  "D:\\AgentSkills\\registry\\manifests\\yyh211-deep-reading-analyst.json",
+                        "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\gemini\\yyh211-deep-reading-analyst-20260707-214555"
+                    },
+                    {
+                        "skill":  "literature-review",
+                        "target_agent":  "gemini",
+                        "target_state":  "converted_to_registry_link",
+                        "manifest":  "D:\\AgentSkills\\registry\\manifests\\literature-review.json",
+                        "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\gemini\\literature-review-20260707-214555"
+                    },
+                    {
+                        "skill":  "rebuttal-writing",
+                        "target_agent":  "gemini",
+                        "target_state":  "converted_to_registry_link",
+                        "manifest":  "D:\\AgentSkills\\registry\\manifests\\rebuttal-writing.json",
+                        "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\gemini\\rebuttal-writing-20260707-214556"
+                    },
+                    {
+                        "skill":  "related-work-writing",
+                        "target_agent":  "gemini",
+                        "target_state":  "converted_to_registry_link",
+                        "manifest":  "D:\\AgentSkills\\registry\\manifests\\related-work-writing.json",
+                        "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\gemini\\related-work-writing-20260707-214556"
+                    },
+                    {
+                        "skill":  "chart-visualization",
+                        "target_agent":  "cc-switch",
+                        "target_state":  "converted_to_registry_link",
+                        "manifest":  "D:\\AgentSkills\\registry\\manifests\\chart-visualization.json",
+                        "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\cc-switch\\chart-visualization-20260707-214556"
+                    },
+                    {
+                        "skill":  "yyh211-deep-reading-analyst",
+                        "target_agent":  "cc-switch",
+                        "target_state":  "converted_to_registry_link",
+                        "manifest":  "D:\\AgentSkills\\registry\\manifests\\yyh211-deep-reading-analyst.json",
+                        "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\cc-switch\\yyh211-deep-reading-analyst-20260707-214556"
+                    },
+                    {
+                        "skill":  "literature-review",
+                        "target_agent":  "cc-switch",
+                        "target_state":  "converted_to_registry_link",
+                        "manifest":  "D:\\AgentSkills\\registry\\manifests\\literature-review.json",
+                        "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\cc-switch\\literature-review-20260707-214556"
+                    },
+                    {
+                        "skill":  "rebuttal-writing",
+                        "target_agent":  "cc-switch",
+                        "target_state":  "converted_to_registry_link",
+                        "manifest":  "D:\\AgentSkills\\registry\\manifests\\rebuttal-writing.json",
+                        "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\cc-switch\\rebuttal-writing-20260707-214556"
+                    },
+                    {
+                        "skill":  "related-work-writing",
+                        "target_agent":  "cc-switch",
+                        "target_state":  "converted_to_registry_link",
+                        "manifest":  "D:\\AgentSkills\\registry\\manifests\\related-work-writing.json",
+                        "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\cc-switch\\related-work-writing-20260707-214556"
+                    },
+                    {
+                        "skill":  "chart-visualization",
+                        "target_agent":  "agents",
+                        "target_state":  "converted_to_registry_link",
+                        "manifest":  "D:\\AgentSkills\\registry\\manifests\\chart-visualization.json",
+                        "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\agents\\chart-visualization-20260707-214556"
+                    },
+                    {
+                        "skill":  "yyh211-deep-reading-analyst",
+                        "target_agent":  "agents",
+                        "target_state":  "converted_to_registry_link",
+                        "manifest":  "D:\\AgentSkills\\registry\\manifests\\yyh211-deep-reading-analyst.json",
+                        "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\agents\\yyh211-deep-reading-analyst-20260707-214557"
+                    },
+                    {
+                        "skill":  "literature-review",
+                        "target_agent":  "agents",
+                        "target_state":  "converted_to_registry_link",
+                        "manifest":  "D:\\AgentSkills\\registry\\manifests\\literature-review.json",
+                        "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\agents\\literature-review-20260707-214557"
+                    },
+                    {
+                        "skill":  "rebuttal-writing",
+                        "target_agent":  "agents",
+                        "target_state":  "converted_to_registry_link",
+                        "manifest":  "D:\\AgentSkills\\registry\\manifests\\rebuttal-writing.json",
+                        "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\agents\\rebuttal-writing-20260707-214557"
+                    },
+                    {
+                        "skill":  "related-work-writing",
+                        "target_agent":  "agents",
+                        "target_state":  "converted_to_registry_link",
+                        "manifest":  "D:\\AgentSkills\\registry\\manifests\\related-work-writing.json",
+                        "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\agents\\related-work-writing-20260707-214557"
+                    },
+                    {
+                        "skill":  "chart-visualization",
+                        "target_agent":  "antigravity",
+                        "target_state":  "linked_published",
+                        "manifest":  "D:\\AgentSkills\\registry\\manifests\\chart-visualization.json",
+                        "backup_path":  null
+                    },
+                    {
+                        "skill":  "literature-review",
+                        "target_agent":  "antigravity",
+                        "target_state":  "linked_published",
+                        "manifest":  "D:\\AgentSkills\\registry\\manifests\\literature-review.json",
+                        "backup_path":  null
+                    },
+                    {
+                        "skill":  "rebuttal-writing",
+                        "target_agent":  "antigravity",
+                        "target_state":  "linked_published",
+                        "manifest":  "D:\\AgentSkills\\registry\\manifests\\rebuttal-writing.json",
+                        "backup_path":  null
+                    },
+                    {
+                        "skill":  "related-work-writing",
+                        "target_agent":  "antigravity",
+                        "target_state":  "linked_published",
+                        "manifest":  "D:\\AgentSkills\\registry\\manifests\\related-work-writing.json",
+                        "backup_path":  null
+                    }
+                ]
+}

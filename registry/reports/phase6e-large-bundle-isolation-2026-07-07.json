@@ -1,0 +1,83 @@
+﻿{
+    "generated_at":  "2026-07-07T22:35:00+08:00",
+    "phase":  "Phase 6E",
+    "conclusion":  "Both large bundles are intentionally kept outside normal registry skill import and recorded as external method/workflow sources.",
+    "external_project_count":  2,
+    "registry_import_count":  0,
+    "active_root_modified":  false,
+    "items":  [
+                  {
+                      "generated_at":  "2026-07-07T22:35:00+08:00",
+                      "name":  "paper-framework-figure-studio-pro",
+                      "phase":  "Phase 6E",
+                      "source_path":  "C:\\Users\\red kite\\.gemini\\config\\skills\\paper-framework-figure-studio-pro",
+                      "source_agent":  [
+                                           "gemini"
+                                       ],
+                      "source_exists":  true,
+                      "has_skill_md":  true,
+                      "skill_md_sha256":  "04cc6733ddbbbf2d08193c35930365bab1df58fc6332e2ef534f384fb8e2d6b9",
+                      "classification_from_phase5":  "review-required",
+                      "priority_from_phase5":  "P2",
+                      "file_count":  4178,
+                      "script_file_count":  30,
+                      "risk_hit_file_count":  2579,
+                      "decision":  "keep_external_method_source_not_registry_skill",
+                      "registry_imported":  false,
+                      "publish_targets":  [
+
+                                          ],
+                      "allow_implicit_invocation":  false,
+                      "active_root_modified":  false,
+                      "rationale":  [
+                                        "Large multi-stage research-figure workflow, not a lightweight reusable skill import.",
+                                        "Contains extensive references, scripts, examples, assets, and release/package metadata.",
+                                        "Its useful value is method-source/governance pattern; normal registry import would create high maintenance and invocation risk.",
+                                        "Keep original source intact; extract smaller validated sub-skills later only by separate review."
+                                    ],
+                      "future_path":  [
+                                          "If needed, create a small wrapper skill with explicit trigger only.",
+                                          "Review scripts and external dependencies before any live publication.",
+                                          "Do not bulk-copy full project into registry skills directory.",
+                                          "Keep method notes in reports/external-projects until a concrete user workflow justifies extraction."
+                                      ]
+                  },
+                  {
+                      "generated_at":  "2026-07-07T22:35:00+08:00",
+                      "name":  "ppt-master",
+                      "phase":  "Phase 6E",
+                      "source_path":  "C:\\Users\\red kite\\.agents\\skills\\ppt-master",
+                      "source_agent":  [
+                                           "agents"
+                                       ],
+                      "source_exists":  true,
+                      "has_skill_md":  true,
+                      "skill_md_sha256":  "7e9aa7f9814b06277f4f0d73f5a9fac5694f6ac03b1d9508a1ff319f7aed2494",
+                      "classification_from_phase5":  "review-required",
+                      "priority_from_phase5":  "P2",
+                      "file_count":  12157,
+                      "script_file_count":  125,
+                      "risk_hit_file_count":  11942,
+                      "decision":  "keep_external_workflow_system_not_registry_skill",
+                      "registry_imported":  false,
+                      "publish_targets":  [
+
+                                          ],
+                      "allow_implicit_invocation":  false,
+                      "active_root_modified":  false,
+                      "rationale":  [
+                                        "Large PPT generation system with conversion scripts, templates, workflows, dependencies, and export pipeline.",
+                                        "Requires project lifecycle, live preview, source import, image acquisition, SVG quality gates, and PPTX export.",
+                                        "Normal registry import would mix an application-scale workflow into skill registry and increase accidental invocation risk.",
+                                        "Keep external; use as an explicit named workflow only, or extract smaller sub-skills later after separate review."
+                                    ],
+                      "future_path":  [
+                                          "If needed, create a small wrapper skill with explicit trigger only.",
+                                          "Review scripts and external dependencies before any live publication.",
+                                          "Do not bulk-copy full project into registry skills directory.",
+                                          "Keep method notes in reports/external-projects until a concrete user workflow justifies extraction."
+                                      ]
+                  }
+              ],
+    "next":  "Run final registry validation and keep P3 archive candidates untouched unless explicitly approved later."
+}

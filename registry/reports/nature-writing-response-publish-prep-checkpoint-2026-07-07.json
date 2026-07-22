@@ -1,0 +1,65 @@
+﻿{
+    "generated_at":  "2026-07-07",
+    "phase":  "Nature writing-response publish prep checkpoint",
+    "passed":  true,
+    "errors":  [
+
+               ],
+    "checks":  [
+                   {
+                       "check":  "lock_matches_registry:nature-writing",
+                       "ok":  true,
+                       "detail":  "5370b8a2884c209b36c8e04c76bcf32f99ed2a8a54e840524c27369bfed52716"
+                   },
+                   {
+                       "check":  "manifest_publish_ready_gate:nature-writing",
+                       "ok":  true,
+                       "detail":  "status=registry_imported_unpublished_description_reviewed; targets=0; implicit=False; risk=accept; descRequired=False"
+                   },
+                   {
+                       "check":  "sandbox_clean:nature-writing",
+                       "ok":  true,
+                       "detail":  "D:\\AgentSkills\\publish\\codex-sandbox\\nature-writing"
+                   },
+                   {
+                       "check":  "active_root_not_registry_controlled:nature-writing:D:\\CodexHome\\.codex\\skills",
+                       "ok":  true,
+                       "detail":  "linkType=; target="
+                   },
+                   {
+                       "check":  "active_root_not_registry_controlled:nature-writing:C:\\Users\\red kite\\.agents\\skills",
+                       "ok":  true,
+                       "detail":  "linkType=; target="
+                   },
+                   {
+                       "check":  "lock_matches_registry:nature-response",
+                       "ok":  true,
+                       "detail":  "b352de0a0f58b8994c8478793110148371de9a342a9419463806b1a4c94e9bce"
+                   },
+                   {
+                       "check":  "manifest_publish_ready_gate:nature-response",
+                       "ok":  true,
+                       "detail":  "status=registry_imported_unpublished_description_reviewed; targets=0; implicit=False; risk=accept; descRequired=False"
+                   },
+                   {
+                       "check":  "sandbox_clean:nature-response",
+                       "ok":  true,
+                       "detail":  "D:\\AgentSkills\\publish\\codex-sandbox\\nature-response"
+                   },
+                   {
+                       "check":  "active_root_not_registry_controlled:nature-response:D:\\CodexHome\\.codex\\skills",
+                       "ok":  true,
+                       "detail":  "linkType=; target="
+                   },
+                   {
+                       "check":  "active_root_not_registry_controlled:nature-response:C:\\Users\\red kite\\.agents\\skills",
+                       "ok":  true,
+                       "detail":  "linkType=; target="
+                   }
+               ],
+    "status":  {
+                   "nature_writing":  "description narrowed; scan accept; sandbox publish rollback verified; no real publish target",
+                   "nature_response":  "description narrowed; scan accept; sandbox publish rollback verified; no real publish target"
+               },
+    "next_allowed_step":  "If desired, run real Codex DryRun only; Link requires explicit decision because existing Codex targets differ from registry candidate hashes."
+}

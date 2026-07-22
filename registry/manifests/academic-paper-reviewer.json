@@ -1,0 +1,36 @@
+﻿{
+    "name":  "academic-paper-reviewer",
+    "registry_path":  "D:\\AgentSkills\\registry\\skills\\academic-paper-reviewer",
+    "canonical_source_path":  "C:\\Users\\red kite\\.agents\\skills\\academic-paper-reviewer",
+    "selected_at":  "2026-07-07",
+    "selection_reason":  "Phase 6C academic family review; imported as a family into registry, unpublished and explicit-only.",
+    "status":  "phase6c_imported_unpublished_review_required",
+    "publish_targets":  [
+
+                        ],
+    "allow_implicit_invocation":  false,
+    "categories":  [
+                       "phase6c-academic-family"
+                   ],
+    "update_policy":  "manual-only",
+    "risk":  {
+                 "level":  "review_required",
+                 "has_scripts":  false,
+                 "script_file_count":  0,
+                 "script_files":  [
+
+                                  ],
+                 "requires_manual_review":  true,
+                 "review_note":  "Large documentation-only reviewer simulation skill; no scripts/shell/destructive/write execution found, but broad trigger scope overlaps review/paper workflows."
+             },
+    "description":  "\"Multi-perspective academic paper review with dynamic reviewer personas. Simulates 5 independent reviewers (EIC + 3 peer reviewers + Devil\u0027s Advocate) with field-specific expertise. Supports full review, re-review (verification), quick assessment, methodology focus, Socratic guided, and calibration modes. Triggers on: review paper, peer review, manuscript review, referee report, review my paper, critique paper, simulate review, editorial review, calibrate reviewer, reviewer calibration, measure reviewer accuracy.\"",
+    "hashes":  {
+                   "skill_md_sha256":  "ab39e43b3a85f6dfa9bcd5d9ce298bc496e19eecc0c6ce6e13fb1c897067b51d",
+                   "directory_tree_sha256":  "1bd5b623f7d96952e8eb30095da7d3ac6e0c7bcad0e4109c9a32571e9b3c4255",
+                   "file_count":  80,
+                   "total_bytes":  802978
+               },
+    "publish_status":  {
+
+                       }
+}

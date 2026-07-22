@@ -1,0 +1,264 @@
+﻿{
+    "generated_at":  "2026-07-07T21:36:21",
+    "action":  "phase4_multiagent_allowlist_dryrun_with_temporary_publish_intent",
+    "allowlist":  [
+                      "chart-visualization",
+                      "yyh211-deep-reading-analyst",
+                      "literature-review",
+                      "rebuttal-writing",
+                      "related-work-writing"
+                  ],
+    "targets":  [
+                    "gemini",
+                    "antigravity",
+                    "cc-switch"
+                ],
+    "summaries":  [
+                      {
+                          "target_agent":  "gemini",
+                          "manifest_publish_targets_restored":  true,
+                          "result_counts":  {
+                                                "state":  "verified_existing_identical",
+                                                "count":  5
+                                            },
+                          "results":  [
+                                          {
+                                              "skill":  "chart-visualization",
+                                              "target_agent":  "gemini",
+                                              "mode":  "DryRun",
+                                              "target_state":  "verified_existing_identical",
+                                              "action":  "no_change",
+                                              "hash_match":  true,
+                                              "registry_controlled":  false,
+                                              "link_created_by_registry":  false,
+                                              "target_path":  "C:\\Users\\red kite\\.gemini\\config\\skills\\chart-visualization",
+                                              "reason":  "Target exists and has identical directory hash; no registry link was created.",
+                                              "log_path":  "D:\\AgentSkills\\registry\\reports\\publish-logs\\chart-visualization-gemini-DryRun-20260707-213619.json",
+                                              "diff_report":  ""
+                                          },
+                                          {
+                                              "skill":  "yyh211-deep-reading-analyst",
+                                              "target_agent":  "gemini",
+                                              "mode":  "DryRun",
+                                              "target_state":  "verified_existing_identical",
+                                              "action":  "no_change",
+                                              "hash_match":  true,
+                                              "registry_controlled":  false,
+                                              "link_created_by_registry":  false,
+                                              "target_path":  "C:\\Users\\red kite\\.gemini\\config\\skills\\yyh211-deep-reading-analyst",
+                                              "reason":  "Target exists and has identical directory hash; no registry link was created.",
+                                              "log_path":  "D:\\AgentSkills\\registry\\reports\\publish-logs\\yyh211-deep-reading-analyst-gemini-DryRun-20260707-213619.json",
+                                              "diff_report":  ""
+                                          },
+                                          {
+                                              "skill":  "literature-review",
+                                              "target_agent":  "gemini",
+                                              "mode":  "DryRun",
+                                              "target_state":  "verified_existing_identical",
+                                              "action":  "no_change",
+                                              "hash_match":  true,
+                                              "registry_controlled":  false,
+                                              "link_created_by_registry":  false,
+                                              "target_path":  "C:\\Users\\red kite\\.gemini\\config\\skills\\literature-review",
+                                              "reason":  "Target exists and has identical directory hash; no registry link was created.",
+                                              "log_path":  "D:\\AgentSkills\\registry\\reports\\publish-logs\\literature-review-gemini-DryRun-20260707-213619.json",
+                                              "diff_report":  ""
+                                          },
+                                          {
+                                              "skill":  "rebuttal-writing",
+                                              "target_agent":  "gemini",
+                                              "mode":  "DryRun",
+                                              "target_state":  "verified_existing_identical",
+                                              "action":  "no_change",
+                                              "hash_match":  true,
+                                              "registry_controlled":  false,
+                                              "link_created_by_registry":  false,
+                                              "target_path":  "C:\\Users\\red kite\\.gemini\\config\\skills\\rebuttal-writing",
+                                              "reason":  "Target exists and has identical directory hash; no registry link was created.",
+                                              "log_path":  "D:\\AgentSkills\\registry\\reports\\publish-logs\\rebuttal-writing-gemini-DryRun-20260707-213620.json",
+                                              "diff_report":  ""
+                                          },
+                                          {
+                                              "skill":  "related-work-writing",
+                                              "target_agent":  "gemini",
+                                              "mode":  "DryRun",
+                                              "target_state":  "verified_existing_identical",
+                                              "action":  "no_change",
+                                              "hash_match":  true,
+                                              "registry_controlled":  false,
+                                              "link_created_by_registry":  false,
+                                              "target_path":  "C:\\Users\\red kite\\.gemini\\config\\skills\\related-work-writing",
+                                              "reason":  "Target exists and has identical directory hash; no registry link was created.",
+                                              "log_path":  "D:\\AgentSkills\\registry\\reports\\publish-logs\\related-work-writing-gemini-DryRun-20260707-213620.json",
+                                              "diff_report":  ""
+                                          }
+                                      ]
+                      },
+                      {
+                          "target_agent":  "antigravity",
+                          "manifest_publish_targets_restored":  true,
+                          "result_counts":  [
+                                                {
+                                                    "state":  "staged",
+                                                    "count":  4
+                                                },
+                                                {
+                                                    "state":  "verified_existing_identical",
+                                                    "count":  1
+                                                }
+                                            ],
+                          "results":  [
+                                          {
+                                              "skill":  "chart-visualization",
+                                              "target_agent":  "antigravity",
+                                              "mode":  "DryRun",
+                                              "target_state":  "staged",
+                                              "action":  "would_create_junction",
+                                              "hash_match":  true,
+                                              "registry_controlled":  false,
+                                              "link_created_by_registry":  false,
+                                              "target_path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\chart-visualization",
+                                              "reason":  "Target does not exist; Link mode would create a per-skill Junction.",
+                                              "log_path":  "D:\\AgentSkills\\registry\\reports\\publish-logs\\chart-visualization-antigravity-DryRun-20260707-213620.json",
+                                              "diff_report":  ""
+                                          },
+                                          {
+                                              "skill":  "yyh211-deep-reading-analyst",
+                                              "target_agent":  "antigravity",
+                                              "mode":  "DryRun",
+                                              "target_state":  "verified_existing_identical",
+                                              "action":  "no_change",
+                                              "hash_match":  true,
+                                              "registry_controlled":  false,
+                                              "link_created_by_registry":  false,
+                                              "target_path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\yyh211-deep-reading-analyst",
+                                              "reason":  "Target exists and has identical directory hash; no registry link was created.",
+                                              "log_path":  "D:\\AgentSkills\\registry\\reports\\publish-logs\\yyh211-deep-reading-analyst-antigravity-DryRun-20260707-213620.json",
+                                              "diff_report":  ""
+                                          },
+                                          {
+                                              "skill":  "literature-review",
+                                              "target_agent":  "antigravity",
+                                              "mode":  "DryRun",
+                                              "target_state":  "staged",
+                                              "action":  "would_create_junction",
+                                              "hash_match":  true,
+                                              "registry_controlled":  false,
+                                              "link_created_by_registry":  false,
+                                              "target_path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\literature-review",
+                                              "reason":  "Target does not exist; Link mode would create a per-skill Junction.",
+                                              "log_path":  "D:\\AgentSkills\\registry\\reports\\publish-logs\\literature-review-antigravity-DryRun-20260707-213620.json",
+                                              "diff_report":  ""
+                                          },
+                                          {
+                                              "skill":  "rebuttal-writing",
+                                              "target_agent":  "antigravity",
+                                              "mode":  "DryRun",
+                                              "target_state":  "staged",
+                                              "action":  "would_create_junction",
+                                              "hash_match":  true,
+                                              "registry_controlled":  false,
+                                              "link_created_by_registry":  false,
+                                              "target_path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\rebuttal-writing",
+                                              "reason":  "Target does not exist; Link mode would create a per-skill Junction.",
+                                              "log_path":  "D:\\AgentSkills\\registry\\reports\\publish-logs\\rebuttal-writing-antigravity-DryRun-20260707-213620.json",
+                                              "diff_report":  ""
+                                          },
+                                          {
+                                              "skill":  "related-work-writing",
+                                              "target_agent":  "antigravity",
+                                              "mode":  "DryRun",
+                                              "target_state":  "staged",
+                                              "action":  "would_create_junction",
+                                              "hash_match":  true,
+                                              "registry_controlled":  false,
+                                              "link_created_by_registry":  false,
+                                              "target_path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\related-work-writing",
+                                              "reason":  "Target does not exist; Link mode would create a per-skill Junction.",
+                                              "log_path":  "D:\\AgentSkills\\registry\\reports\\publish-logs\\related-work-writing-antigravity-DryRun-20260707-213620.json",
+                                              "diff_report":  ""
+                                          }
+                                      ]
+                      },
+                      {
+                          "target_agent":  "cc-switch",
+                          "manifest_publish_targets_restored":  true,
+                          "result_counts":  {
+                                                "state":  "verified_existing_identical",
+                                                "count":  5
+                                            },
+                          "results":  [
+                                          {
+                                              "skill":  "chart-visualization",
+                                              "target_agent":  "cc-switch",
+                                              "mode":  "DryRun",
+                                              "target_state":  "verified_existing_identical",
+                                              "action":  "no_change",
+                                              "hash_match":  true,
+                                              "registry_controlled":  false,
+                                              "link_created_by_registry":  false,
+                                              "target_path":  "C:\\Users\\red kite\\.cc-switch\\skills\\chart-visualization",
+                                              "reason":  "Target exists and has identical directory hash; no registry link was created.",
+                                              "log_path":  "D:\\AgentSkills\\registry\\reports\\publish-logs\\chart-visualization-cc-switch-DryRun-20260707-213620.json",
+                                              "diff_report":  ""
+                                          },
+                                          {
+                                              "skill":  "yyh211-deep-reading-analyst",
+                                              "target_agent":  "cc-switch",
+                                              "mode":  "DryRun",
+                                              "target_state":  "verified_existing_identical",
+                                              "action":  "no_change",
+                                              "hash_match":  true,
+                                              "registry_controlled":  false,
+                                              "link_created_by_registry":  false,
+                                              "target_path":  "C:\\Users\\red kite\\.cc-switch\\skills\\yyh211-deep-reading-analyst",
+                                              "reason":  "Target exists and has identical directory hash; no registry link was created.",
+                                              "log_path":  "D:\\AgentSkills\\registry\\reports\\publish-logs\\yyh211-deep-reading-analyst-cc-switch-DryRun-20260707-213620.json",
+                                              "diff_report":  ""
+                                          },
+                                          {
+                                              "skill":  "literature-review",
+                                              "target_agent":  "cc-switch",
+                                              "mode":  "DryRun",
+                                              "target_state":  "verified_existing_identical",
+                                              "action":  "no_change",
+                                              "hash_match":  true,
+                                              "registry_controlled":  false,
+                                              "link_created_by_registry":  false,
+                                              "target_path":  "C:\\Users\\red kite\\.cc-switch\\skills\\literature-review",
+                                              "reason":  "Target exists and has identical directory hash; no registry link was created.",
+                                              "log_path":  "D:\\AgentSkills\\registry\\reports\\publish-logs\\literature-review-cc-switch-DryRun-20260707-213620.json",
+                                              "diff_report":  ""
+                                          },
+                                          {
+                                              "skill":  "rebuttal-writing",
+                                              "target_agent":  "cc-switch",
+                                              "mode":  "DryRun",
+                                              "target_state":  "verified_existing_identical",
+                                              "action":  "no_change",
+                                              "hash_match":  true,
+                                              "registry_controlled":  false,
+                                              "link_created_by_registry":  false,
+                                              "target_path":  "C:\\Users\\red kite\\.cc-switch\\skills\\rebuttal-writing",
+                                              "reason":  "Target exists and has identical directory hash; no registry link was created.",
+                                              "log_path":  "D:\\AgentSkills\\registry\\reports\\publish-logs\\rebuttal-writing-cc-switch-DryRun-20260707-213620.json",
+                                              "diff_report":  ""
+                                          },
+                                          {
+                                              "skill":  "related-work-writing",
+                                              "target_agent":  "cc-switch",
+                                              "mode":  "DryRun",
+                                              "target_state":  "verified_existing_identical",
+                                              "action":  "no_change",
+                                              "hash_match":  true,
+                                              "registry_controlled":  false,
+                                              "link_created_by_registry":  false,
+                                              "target_path":  "C:\\Users\\red kite\\.cc-switch\\skills\\related-work-writing",
+                                              "reason":  "Target exists and has identical directory hash; no registry link was created.",
+                                              "log_path":  "D:\\AgentSkills\\registry\\reports\\publish-logs\\related-work-writing-cc-switch-DryRun-20260707-213621.json",
+                                              "diff_report":  ""
+                                          }
+                                      ]
+                      }
+                  ]
+}

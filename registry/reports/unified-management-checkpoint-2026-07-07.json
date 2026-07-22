@@ -1,0 +1,216 @@
+﻿{
+    "generated_at":  "2026-07-07",
+    "phase":  "Skill registry unified management checkpoint",
+    "passed":  true,
+    "errors":  [
+
+               ],
+    "registry_skill_count":  11,
+    "registry_skills":  [
+                            "chart-visualization",
+                            "k-dense-ai-scientific-critical-thinking",
+                            "literature-review",
+                            "nature-data",
+                            "nature-paper2ppt",
+                            "nature-reader",
+                            "nature-response",
+                            "nature-writing",
+                            "rebuttal-writing",
+                            "related-work-writing",
+                            "yyh211-deep-reading-analyst"
+                        ],
+    "checks":  [
+                   {
+                       "check":  "registry_expected:chart-visualization",
+                       "ok":  true,
+                       "detail":  ""
+                   },
+                   {
+                       "check":  "registry_expected:k-dense-ai-scientific-critical-thinking",
+                       "ok":  true,
+                       "detail":  ""
+                   },
+                   {
+                       "check":  "registry_expected:literature-review",
+                       "ok":  true,
+                       "detail":  ""
+                   },
+                   {
+                       "check":  "registry_expected:nature-data",
+                       "ok":  true,
+                       "detail":  ""
+                   },
+                   {
+                       "check":  "registry_expected:nature-paper2ppt",
+                       "ok":  true,
+                       "detail":  ""
+                   },
+                   {
+                       "check":  "registry_expected:nature-reader",
+                       "ok":  true,
+                       "detail":  ""
+                   },
+                   {
+                       "check":  "registry_expected:nature-response",
+                       "ok":  true,
+                       "detail":  ""
+                   },
+                   {
+                       "check":  "registry_expected:nature-writing",
+                       "ok":  true,
+                       "detail":  ""
+                   },
+                   {
+                       "check":  "registry_expected:rebuttal-writing",
+                       "ok":  true,
+                       "detail":  ""
+                   },
+                   {
+                       "check":  "registry_expected:related-work-writing",
+                       "ok":  true,
+                       "detail":  ""
+                   },
+                   {
+                       "check":  "registry_expected:yyh211-deep-reading-analyst",
+                       "ok":  true,
+                       "detail":  ""
+                   },
+                   {
+                       "check":  "registry_excluded:nature-polishing",
+                       "ok":  true,
+                       "detail":  ""
+                   },
+                   {
+                       "check":  "registry_excluded:nature-citation",
+                       "ok":  true,
+                       "detail":  ""
+                   },
+                   {
+                       "check":  "registry_excluded:nature-figure",
+                       "ok":  true,
+                       "detail":  ""
+                   },
+                   {
+                       "check":  "registry_excluded:nature-academic-search",
+                       "ok":  true,
+                       "detail":  ""
+                   },
+                   {
+                       "check":  "lock_hash:k-dense-ai-scientific-critical-thinking",
+                       "ok":  true,
+                       "detail":  "16530ca98c0750a3b1e57668d6497c9dc90b5bc4abeec7916b73bee560618fe5"
+                   },
+                   {
+                       "check":  "lock_hash:yyh211-deep-reading-analyst",
+                       "ok":  true,
+                       "detail":  "a4617d459d44b1f99265ee43cd479ca903c942f0c9eb518c69bae9fc3aa75c5b"
+                   },
+                   {
+                       "check":  "lock_hash:chart-visualization",
+                       "ok":  true,
+                       "detail":  "52da2785a5cc68ca9bc72998ae6a71dc1054a7e88ed86f8048aecf3db643e6c5"
+                   },
+                   {
+                       "check":  "lock_hash:literature-review",
+                       "ok":  true,
+                       "detail":  "24dbf67661934b574e64f7387f7dae6152fe1ab90e6f62036a996aa09420e2f3"
+                   },
+                   {
+                       "check":  "lock_hash:rebuttal-writing",
+                       "ok":  true,
+                       "detail":  "ffeeaa277e80ec636b90a43a4a581be6074f6d60b6bb8f2507f8988aefa71005"
+                   },
+                   {
+                       "check":  "lock_hash:related-work-writing",
+                       "ok":  true,
+                       "detail":  "bff16c8f498ba73e971ceaf51a094cf54b4fc754f7a6fa06256abb06152f2983"
+                   },
+                   {
+                       "check":  "lock_hash:nature-writing",
+                       "ok":  true,
+                       "detail":  "4e14c67a84e56e0640300163a145db952173d7b4539b577b1beb77eef2ece8e8"
+                   },
+                   {
+                       "check":  "lock_hash:nature-response",
+                       "ok":  true,
+                       "detail":  "bf07c08a2d1233c79e5677b3e801e33607262ab1c99ff3c2a19064ce5e5204cb"
+                   },
+                   {
+                       "check":  "lock_hash:nature-data",
+                       "ok":  true,
+                       "detail":  "e8537df60deb2944e4b94c9567d1589b2c888265680a707fd7d88fbfd7556fbb"
+                   },
+                   {
+                       "check":  "lock_hash:nature-reader",
+                       "ok":  true,
+                       "detail":  "49d780bd43de051c20a2a6b890ecba3e8c1b162b9f6712de9ad425b0ebe39f06"
+                   },
+                   {
+                       "check":  "lock_hash:nature-paper2ppt",
+                       "ok":  true,
+                       "detail":  "eea4596ebd25fbabac271c8dcef6a04742343c1b95f5a5dec728868c58f605fb"
+                   },
+                   {
+                       "check":  "nature_unpublished_gate:nature-writing",
+                       "ok":  true,
+                       "detail":  "status=registry_imported_unpublished; targets=0; implicit=False; risk=accept"
+                   },
+                   {
+                       "check":  "nature_unpublished_gate:nature-response",
+                       "ok":  true,
+                       "detail":  "status=registry_imported_unpublished; targets=0; implicit=False; risk=accept"
+                   },
+                   {
+                       "check":  "nature_unpublished_gate:nature-data",
+                       "ok":  true,
+                       "detail":  "status=registry_imported_unpublished; targets=0; implicit=False; risk=accept"
+                   },
+                   {
+                       "check":  "nature_unpublished_gate:nature-reader",
+                       "ok":  true,
+                       "detail":  "status=registry_imported_unpublished; targets=0; implicit=False; risk=accept"
+                   },
+                   {
+                       "check":  "nature_unpublished_gate:nature-paper2ppt",
+                       "ok":  true,
+                       "detail":  "status=registry_imported_unpublished; targets=0; implicit=False; risk=accept"
+                   },
+                   {
+                       "check":  "exclusion_report:nature-polishing",
+                       "ok":  true,
+                       "detail":  "D:\\AgentSkills\\registry\\reports\\diffs\\nature-polishing-selective-merge-plan-2026-07-07.md"
+                   },
+                   {
+                       "check":  "exclusion_report:nature-citation",
+                       "ok":  true,
+                       "detail":  "D:\\AgentSkills\\registry\\reports\\diffs\\nature-citation-isolation-decision-2026-07-07.md"
+                   },
+                   {
+                       "check":  "exclusion_report:nature-figure",
+                       "ok":  true,
+                       "detail":  "D:\\AgentSkills\\registry\\reports\\diffs\\nature-figure-isolation-decision-2026-07-07.md"
+                   },
+                   {
+                       "check":  "exclusion_report:nature-academic-search",
+                       "ok":  true,
+                       "detail":  "D:\\AgentSkills\\registry\\reports\\diffs\\nature-academic-search-isolation-decision-2026-07-07.md"
+                   }
+               ],
+    "next_boundary":  {
+                          "publish":  "No real agent publish until descriptions are reviewed and targets explicitly set.",
+                          "remaining_review_required":  [
+                                                            "k-dense-ai-scientific-critical-thinking",
+                                                            "nature-polishing",
+                                                            "nature-citation",
+                                                            "nature-figure",
+                                                            "nature-academic-search"
+                                                        ],
+                          "low_risk_unpublished":  [
+                                                       "nature-writing",
+                                                       "nature-response",
+                                                       "nature-data",
+                                                       "nature-reader",
+                                                       "nature-paper2ppt"
+                                                   ]
+                      }
+}

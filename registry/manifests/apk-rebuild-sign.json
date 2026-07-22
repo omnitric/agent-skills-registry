@@ -1,0 +1,33 @@
+{
+    "name": "apk-rebuild-sign",
+    "registry_path": "D:\\AgentSkills\\registry\\skills\\apk-rebuild-sign",
+    "canonical_source_path": "C:\\Users\\red kite\\.qoderworkcn\\skills\\apk-rebuild-sign",
+    "selected_at": "2026-07-19",
+    "selection_reason": "Imported qoderwork Android reversing skills into registry under safe principles.",
+    "status": "imported_unpublished",
+    "publish_targets": [
+        "antigravity",
+        "gemini"
+    ],
+    "allow_implicit_invocation": false,
+    "categories": [
+        "android-reversing"
+    ],
+    "update_policy": "manual-only",
+    "risk": {
+        "level": "accept",
+        "has_scripts": false,
+        "script_file_count": 0,
+        "script_files": [],
+        "requires_manual_review": false,
+        "review_note": "Pure documentation and local configuration guidance."
+    },
+    "description": "APK反编译修改后重打包签名的完整流水线，包含中文路径规避、zipalign对齐、apksigner签名、resources.arsc对齐要求。当完成smali补丁后需要构建可安装的APK时调用。",
+    "hashes": {
+        "skill_md_sha256": "6a311f6a51c32ad1c8286d80280faed02313aae0a7d752bdc9c286999501f27c",
+        "directory_tree_sha256": "be50940e927b514b0ae7e88c9952876529c97340904e0e23e99f1c817ca92a7f",
+        "file_count": 1,
+        "total_bytes": 3640
+    },
+    "publish_status": {}
+}

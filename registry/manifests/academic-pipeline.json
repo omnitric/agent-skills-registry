@@ -1,0 +1,36 @@
+﻿{
+    "name":  "academic-pipeline",
+    "registry_path":  "D:\\AgentSkills\\registry\\skills\\academic-pipeline",
+    "canonical_source_path":  "C:\\Users\\red kite\\.agents\\skills\\academic-pipeline",
+    "selected_at":  "2026-07-07",
+    "selection_reason":  "Phase 6C academic family review; imported as a family into registry, unpublished and explicit-only.",
+    "status":  "phase6c_imported_unpublished_review_required",
+    "publish_targets":  [
+
+                        ],
+    "allow_implicit_invocation":  false,
+    "categories":  [
+                       "phase6c-academic-family"
+                   ],
+    "update_policy":  "manual-only",
+    "risk":  {
+                 "level":  "review_required",
+                 "has_scripts":  false,
+                 "script_file_count":  0,
+                 "script_files":  [
+
+                                  ],
+                 "requires_manual_review":  true,
+                 "review_note":  "Documentation-only orchestrator depending on deep-research, academic-paper, and academic-paper-reviewer; no scripts/shell/destructive/write execution found, but must remain explicit-only because it coordinates broad workflows."
+             },
+    "description":  "\"Orchestrator for the full academic research pipeline: research -\u003e write -\u003e integrity check -\u003e review -\u003e revise -\u003e re-review -\u003e re-revise -\u003e final integrity check -\u003e finalize. Coordinates deep-research, academic-paper, and academic-paper-reviewer into a seamless 10-stage workflow with mandatory integrity verification, two-stage peer review, and reproducible quality gates. Triggers on: academic pipeline, research to paper, full paper workflow, paper pipeline, end-to-end paper, research-to-publication, complete paper workflow.\"",
+    "hashes":  {
+                   "skill_md_sha256":  "0ec6cd999fd6a1482358ddbd355dba76440202451140a156e0a98faa3b327ab0",
+                   "directory_tree_sha256":  "cf99dda0d1d7ff7e99f22f771a3cc82fd4b7b8e022d81266c556843b76cc8478",
+                   "file_count":  84,
+                   "total_bytes":  947263
+               },
+    "publish_status":  {
+
+                       }
+}

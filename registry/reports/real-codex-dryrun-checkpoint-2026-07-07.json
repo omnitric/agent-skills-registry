@@ -1,0 +1,25 @@
+﻿{
+    "generated_at":  "2026-07-07",
+    "phase":  "Real Codex DryRun checkpoint",
+    "passed":  true,
+    "errors":  [
+
+               ],
+    "checks":  [
+                   {
+                       "check":  "real_codex_not_registry_controlled:nature-writing",
+                       "ok":  true,
+                       "detail":  "linkType=; target="
+                   },
+                   {
+                       "check":  "real_codex_not_registry_controlled:nature-response",
+                       "ok":  true,
+                       "detail":  "linkType=; target="
+                   }
+               ],
+    "result":  "DryRun blocked hash mismatches as expected; no link/copy/overwrite occurred; temporary publish targets cleared.",
+    "reports":  [
+                    "D:\\AgentSkills\\registry\\reports\\real-codex-dryrun-nature-writing-response-2026-07-07.json",
+                    "D:\\AgentSkills\\registry\\reports\\post-real-codex-dryrun-cleanup-2026-07-07.json"
+                ]
+}

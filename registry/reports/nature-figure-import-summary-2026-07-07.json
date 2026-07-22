@@ -1,0 +1,13 @@
+﻿{
+    "generated_at":  "2026-07-07",
+    "phase":  "nature-figure script review import",
+    "status":  "registry_imported_unpublished_script_reviewed",
+    "registry_path":  "D:\\AgentSkills\\registry\\skills\\nature-figure",
+    "manifest":  "D:\\AgentSkills\\registry\\manifests\\nature-figure.json",
+    "manual_review":  "D:\\AgentSkills\\registry\\reports\\scans\\nature-figure-manual-review-2026-07-07.md",
+    "scan_report":  "D:\\AgentSkills\\registry\\reports\\scans\\nature-figure-scan-after-manual-review-2026-07-07.json",
+    "hash":  "e146e733a76153ac8c12c31f80fe1bae7ba630400af20afc80934fdeee0676b1",
+    "scripts":  24,
+    "active_roots_modified":  false,
+    "publish_targets_created":  0
+}

@@ -1,0 +1,50 @@
+﻿{
+    "generated_at":  "2026-07-07T21:58:09",
+    "action":  "phase5_import_p1_light_reviewed_skills_unpublished",
+    "imported_count":  4,
+    "skipped":  [
+                    {
+                        "skill":  "image-refiner",
+                        "decision":  "keep-external",
+                        "reason":  "Gemini-specific tool references vision.inspect_image/drawing.modify_command; not portable registry skill"
+                    }
+                ],
+    "results":  [
+                    {
+                        "skill":  "ai-research-writing",
+                        "source":  "D:\\CodexHome\\.codex\\skills\\ai-research-writing",
+                        "registry_path":  "D:\\AgentSkills\\registry\\skills\\ai-research-writing",
+                        "manifest":  "D:\\AgentSkills\\registry\\manifests\\ai-research-writing.json",
+                        "hash":  "d1283bef6827f5ac778988e1e7a253e20a938f24da738f68c6ddbf5dd7cf6614",
+                        "file_count":  2,
+                        "total_bytes":  13312
+                    },
+                    {
+                        "skill":  "code-review-quality",
+                        "source":  "D:\\CodexHome\\.codex\\skills\\code-review-quality",
+                        "registry_path":  "D:\\AgentSkills\\registry\\skills\\code-review-quality",
+                        "manifest":  "D:\\AgentSkills\\registry\\manifests\\code-review-quality.json",
+                        "hash":  "0c23ddec3a4b7293ee3ed832240a2c76672eec09519df61f963b79a9ca9533a0",
+                        "file_count":  3,
+                        "total_bytes":  17318
+                    },
+                    {
+                        "skill":  "academic-paper-writer",
+                        "source":  "D:\\CodexHome\\.codex\\skills\\meleantonio-awesome-econ-ai-stuff-academic-paper-writer",
+                        "registry_path":  "D:\\AgentSkills\\registry\\skills\\academic-paper-writer",
+                        "manifest":  "D:\\AgentSkills\\registry\\manifests\\academic-paper-writer.json",
+                        "hash":  "5261b53482e56f9a5482027a7bbb4a071ea7924218af0a42ffa20abf74e6bb44",
+                        "file_count":  2,
+                        "total_bytes":  15460
+                    },
+                    {
+                        "skill":  "pdf",
+                        "source":  "D:\\CodexHome\\.codex\\skills\\pdf",
+                        "registry_path":  "D:\\AgentSkills\\registry\\skills\\pdf",
+                        "manifest":  "D:\\AgentSkills\\registry\\manifests\\pdf.json",
+                        "hash":  "ed26038d320db0a6c411b3b2129c37c1a05880f835069cd0f583a0cb37da3e64",
+                        "file_count":  4,
+                        "total_bytes":  14824
+                    }
+                ]
+}

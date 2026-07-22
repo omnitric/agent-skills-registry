@@ -1,0 +1,75 @@
+﻿{
+    "generated_at":  "2026-07-07",
+    "phase":  "Phase 2C",
+    "notes":  [
+                  "Safe publisher supports DryRun and Link only.",
+                  "No copy, replace, force, delete, or sync-all behavior is supported.",
+                  "Existing identical targets are recorded as verified_existing_identical, not registry-controlled publication.",
+                  "Rollback refuses to remove targets not recorded as registry-created links."
+              ],
+    "states":  [
+                   {
+                       "name":  "k-dense-ai-scientific-critical-thinking",
+                       "risk_level":  "review_required",
+                       "publish_targets":  "",
+                       "codex_state":  null,
+                       "registry_controlled":  false
+                   },
+                   {
+                       "name":  "yyh211-deep-reading-analyst",
+                       "risk_level":  "accept",
+                       "publish_targets":  "",
+                       "codex_state":  null,
+                       "registry_controlled":  false
+                   },
+                   {
+                       "name":  "chart-visualization",
+                       "risk_level":  "accept",
+                       "publish_targets":  "",
+                       "codex_state":  null,
+                       "registry_controlled":  false
+                   },
+                   {
+                       "name":  "literature-review",
+                       "risk_level":  "accept",
+                       "publish_targets":  "",
+                       "codex_state":  null,
+                       "registry_controlled":  false
+                   },
+                   {
+                       "name":  "rebuttal-writing",
+                       "risk_level":  "accept",
+                       "publish_targets":  "codex",
+                       "codex_state":  "verified_existing_identical",
+                       "registry_controlled":  false
+                   },
+                   {
+                       "name":  "related-work-writing",
+                       "risk_level":  "accept",
+                       "publish_targets":  "codex",
+                       "codex_state":  "verified_existing_identical",
+                       "registry_controlled":  false
+                   }
+               ],
+    "blocked_publish_test":  {
+                                 "logged_at":  "2026-07-07T15:43:39",
+                                 "phase":  "Phase 2C safe publish",
+                                 "skill":  "k-dense-ai-scientific-critical-thinking",
+                                 "target_agent":  "codex",
+                                 "mode":  "DryRun",
+                                 "registry_path":  "D:\\AgentSkills\\registry\\skills\\k-dense-ai-scientific-critical-thinking",
+                                 "target_root":  "D:\\CodexHome\\.codex\\skills",
+                                 "target_path":  "D:\\CodexHome\\.codex\\skills\\k-dense-ai-scientific-critical-thinking",
+                                 "locked_hash":  "16530ca98c0750a3b1e57668d6497c9dc90b5bc4abeec7916b73bee560618fe5",
+                                 "registry_hash":  "16530ca98c0750a3b1e57668d6497c9dc90b5bc4abeec7916b73bee560618fe5",
+                                 "target_hash":  "",
+                                 "hash_match":  false,
+                                 "target_state":  "blocked_policy",
+                                 "action":  "blocked",
+                                 "reason":  "manifest risk level is \u0027review_required\u0027, not accept.",
+                                 "registry_controlled":  false,
+                                 "link_created_by_registry":  false,
+                                 "diff_report":  "",
+                                 "log_path":  "D:\\AgentSkills\\registry\\reports\\publish-logs\\k-dense-ai-scientific-critical-thinking-codex-DryRun-20260707-154339.json"
+                             }
+}

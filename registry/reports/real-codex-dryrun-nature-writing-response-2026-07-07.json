@@ -1,0 +1,52 @@
+﻿{
+    "generated_at":  "2026-07-07",
+    "phase":  "Real Codex DryRun for narrowed nature skills",
+    "target_agent":  "codex",
+    "expected":  "blocked_hash_mismatch because real Codex targets already exist with older/different active variants",
+    "results":  [
+                    {
+                        "logged_at":  "2026-07-07T17:08:27",
+                        "phase":  "Phase 2C safe publish",
+                        "skill":  "nature-writing",
+                        "target_agent":  "codex",
+                        "mode":  "DryRun",
+                        "registry_path":  "D:\\AgentSkills\\registry\\skills\\nature-writing",
+                        "target_root":  "D:\\CodexHome\\.codex\\skills",
+                        "target_path":  "D:\\CodexHome\\.codex\\skills\\nature-writing",
+                        "locked_hash":  "5370b8a2884c209b36c8e04c76bcf32f99ed2a8a54e840524c27369bfed52716",
+                        "registry_hash":  "5370b8a2884c209b36c8e04c76bcf32f99ed2a8a54e840524c27369bfed52716",
+                        "target_hash":  "4e14c67a84e56e0640300163a145db952173d7b4539b577b1beb77eef2ece8e8",
+                        "hash_match":  false,
+                        "target_state":  "blocked_hash_mismatch",
+                        "action":  "blocked",
+                        "reason":  "Target exists but hash differs; refusing to overwrite.",
+                        "registry_controlled":  false,
+                        "link_created_by_registry":  false,
+                        "diff_report":  "D:\\AgentSkills\\registry\\reports\\diffs\\nature-writing-codex-hash-mismatch-20260707-170827.json",
+                        "log_path":  "D:\\AgentSkills\\registry\\reports\\publish-logs\\nature-writing-codex-DryRun-20260707-170827.json"
+                    },
+                    {
+                        "logged_at":  "2026-07-07T17:08:27",
+                        "phase":  "Phase 2C safe publish",
+                        "skill":  "nature-response",
+                        "target_agent":  "codex",
+                        "mode":  "DryRun",
+                        "registry_path":  "D:\\AgentSkills\\registry\\skills\\nature-response",
+                        "target_root":  "D:\\CodexHome\\.codex\\skills",
+                        "target_path":  "D:\\CodexHome\\.codex\\skills\\nature-response",
+                        "locked_hash":  "b352de0a0f58b8994c8478793110148371de9a342a9419463806b1a4c94e9bce",
+                        "registry_hash":  "b352de0a0f58b8994c8478793110148371de9a342a9419463806b1a4c94e9bce",
+                        "target_hash":  "bf07c08a2d1233c79e5677b3e801e33607262ab1c99ff3c2a19064ce5e5204cb",
+                        "hash_match":  false,
+                        "target_state":  "blocked_hash_mismatch",
+                        "action":  "blocked",
+                        "reason":  "Target exists but hash differs; refusing to overwrite.",
+                        "registry_controlled":  false,
+                        "link_created_by_registry":  false,
+                        "diff_report":  "D:\\AgentSkills\\registry\\reports\\diffs\\nature-response-codex-hash-mismatch-20260707-170827.json",
+                        "log_path":  "D:\\AgentSkills\\registry\\reports\\publish-logs\\nature-response-codex-DryRun-20260707-170827.json"
+                    }
+                ],
+    "active_roots_modified":  false,
+    "link_created":  false
+}

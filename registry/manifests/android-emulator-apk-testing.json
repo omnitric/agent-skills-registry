@@ -1,0 +1,35 @@
+{
+  "name": "android-emulator-apk-testing",
+  "registry_path": "D:\\AgentSkills\\registry\\skills\\android-emulator-apk-testing",
+  "canonical_source_path": "C:\\Users\\red kite\\.qoderworkcn\\skills\\android-emulator-apk-testing",
+  "selected_at": "2026-07-19",
+  "selection_reason": "Imported qoderwork Android reversing skills into registry under safe principles.",
+  "status": "imported_unpublished",
+  "publish_targets": [
+    "antigravity",
+    "gemini"
+  ],
+  "allow_implicit_invocation": false,
+  "categories": [
+    "android-reversing"
+  ],
+  "update_policy": "manual-only",
+  "risk": {
+    "level": "accept",
+    "has_scripts": false,
+    "script_file_count": 0,
+    "script_files": [],
+    "requires_manual_review": false,
+    "review_note": "Pure documentation and local configuration guidance."
+  },
+  "description": "Android模拟器上测试破解APK的排查流程：启动AVD、中文DNS配置、ABI兼容性检查、UIAutomator精确定位（dump→Python解析bounds→计算中心坐标→tap）、键盘遮挡处理、API36 screencap语法、adb root访问app数据目录、logcat崩溃诊断、截图对比。当需要在模拟器上安装和测试破解版APK时调用。",
+  "hashes": {
+    "skill_md_sha256": "c830fb03ebab92ea18a83ef438d235aa52ae08c6d2dcf027c14e5bca243afe9d",
+    "directory_tree_sha256": "369e64518422422144018fba722bbc4a65b208919a92652113bec6004b5c6b27",
+    "file_count": 1,
+    "total_bytes": 7535
+  },
+  "publish_status": {},
+  "last_updated": "2026-07-21",
+  "update_note": "v1.1.0: 补充UIAutomator精确导航pipeline、键盘遮挡处理、API36 screencap语法、adb root访问app数据目录、常见陷阱汇总"
+}

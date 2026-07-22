@@ -1,0 +1,36 @@
+﻿{
+    "name":  "academic-paper",
+    "registry_path":  "D:\\AgentSkills\\registry\\skills\\academic-paper",
+    "canonical_source_path":  "C:\\Users\\red kite\\.agents\\skills\\academic-paper",
+    "selected_at":  "2026-07-07",
+    "selection_reason":  "Phase 6C academic family review; imported as a family into registry, unpublished and explicit-only.",
+    "status":  "phase6c_imported_unpublished_review_required",
+    "publish_targets":  [
+
+                        ],
+    "allow_implicit_invocation":  false,
+    "categories":  [
+                       "phase6c-academic-family"
+                   ],
+    "update_policy":  "manual-only",
+    "risk":  {
+                 "level":  "review_required",
+                 "has_scripts":  false,
+                 "script_file_count":  0,
+                 "script_files":  [
+
+                                  ],
+                 "requires_manual_review":  true,
+                 "review_note":  "Large documentation-only academic writing pipeline; no scripts/shell/destructive/write execution found, but broad trigger scope overlaps with existing writing/research skills."
+             },
+    "description":  "\"12-agent academic paper writing pipeline. 10 modes (full/plan/outline/revision/revision-coach/abstract/lit-review/format-convert/citation-check/disclosure). 6 paper types, 5 citation formats, bilingual abstracts, LaTeX/DOCX-via-Pandoc/PDF output. Style Calibration + Writing Quality Check + Anti-Patterns with IRON RULE markers. Triggers: write paper, academic paper, guide my paper, parse reviews, AI disclosure, 寫論文, 學術論文, 引導我寫論文, 審查意見.\"",
+    "hashes":  {
+                   "skill_md_sha256":  "39a57ca196c2f8d3a987de02d20262df3d37ffab5c9d3412057fcc2c5a0d32a2",
+                   "directory_tree_sha256":  "c9e3ccee77ad0393e438fcb8d8ca85b86f540d5a7c793800ac9ec70a90f05a9d",
+                   "file_count":  114,
+                   "total_bytes":  1339139
+               },
+    "publish_status":  {
+
+                       }
+}

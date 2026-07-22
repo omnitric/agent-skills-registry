@@ -1,0 +1,14 @@
+﻿{
+    "generated_at":  "2026-07-07T22:13:31",
+    "action":  "phase6b_import_deep_research_unpublished_review_required",
+    "skill":  "deep-research",
+    "source":  "D:\\CodexHome\\.codex\\skills\\deep-research",
+    "registry_path":  "D:\\AgentSkills\\registry\\skills\\deep-research",
+    "manifest":  "D:\\AgentSkills\\registry\\manifests\\deep-research.json",
+    "risk_level":  "review_required",
+    "hash":  "759bf7cc3d374baf99e8e77bf9f0b7f3fadff2d6de2cacc3fdbdc90f7d2fd01e",
+    "file_count":  25,
+    "total_bytes":  198642,
+    "script_file_count":  10,
+    "decision":  "imported_unpublished_explicit_only_review_required"
+}

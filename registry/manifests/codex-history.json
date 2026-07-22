@@ -1,0 +1,40 @@
+﻿{
+    "name":  "codex-history",
+    "registry_path":  "D:\\AgentSkills\\registry\\skills\\codex-history",
+    "canonical_source_path":  "D:\\CodexHome\\.codex\\skills\\sworddust-codex-history",
+    "selected_at":  "2026-07-07",
+    "selection_reason":  "Phase 6 P2 first-batch review; imported into registry unpublished without modifying active roots.",
+    "status":  "phase6_imported_unpublished_review_required",
+    "publish_targets":  [
+
+                        ],
+    "allow_implicit_invocation":  false,
+    "categories":  [
+                       "phase6-p2"
+                   ],
+    "update_policy":  "manual-only",
+    "risk":  {
+                 "level":  "review_required",
+                 "has_scripts":  true,
+                 "script_file_count":  5,
+                 "script_files":  [
+                                      "scripts\\formatters.js",
+                                      "scripts\\history-cli.js",
+                                      "scripts\\history-core.js",
+                                      "scripts\\pack-skill.js",
+                                      "test\\unit-skill-history-cli.test.js"
+                                  ],
+                 "requires_manual_review":  true,
+                 "review_note":  "Useful but can archive/recover/delete Codex history by session id; keep registry-managed but require explicit approval before live publish."
+             },
+    "description":  "在 Codex 对话中管理本机历史会话，支持 list、preview、archive、recover、delete，并同步清理 history.jsonl。",
+    "hashes":  {
+                   "skill_md_sha256":  "f004430f05746eac79dd28ffa73114b20fb713d912aeba166407ea486b94e2c9",
+                   "directory_tree_sha256":  "271bfec869249aa885556aa73738e64af62b551d15a79d00e4154dec708fddb8",
+                   "file_count":  15,
+                   "total_bytes":  65563
+               },
+    "publish_status":  {
+
+                       }
+}

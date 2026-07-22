@@ -1,0 +1,103 @@
+﻿{
+    "generated_at":  "2026-07-07T22:06:10",
+    "phase":  "Phase 6",
+    "conclusion":  "P2 first batch imported into registry unpublished; large/high-risk bundles deferred.",
+    "imported":  [
+                     {
+                         "skill":  "diagram-to-image",
+                         "source":  "D:\\CodexHome\\.codex\\skills\\sugarforever-01coder-agent-skills-diagram-to-image",
+                         "registry_path":  "D:\\AgentSkills\\registry\\skills\\diagram-to-image",
+                         "risk_level":  "accept",
+                         "manifest":  "D:\\AgentSkills\\registry\\manifests\\diagram-to-image.json",
+                         "hash":  "1efa8e7f7b5a226e24f2148c31b97c1147f8c1656475ae66b8acabe193cbc692",
+                         "file_count":  2,
+                         "total_bytes":  14196,
+                         "script_file_count":  1
+                     },
+                     {
+                         "skill":  "playwright",
+                         "source":  "D:\\CodexHome\\.codex\\skills\\playwright",
+                         "registry_path":  "D:\\AgentSkills\\registry\\skills\\playwright",
+                         "risk_level":  "accept",
+                         "manifest":  "D:\\AgentSkills\\registry\\manifests\\playwright.json",
+                         "hash":  "fa0f44c2920481a7aa4efca9e48ae64ebf5795c398db1a764f169b811206b16c",
+                         "file_count":  9,
+                         "total_bytes":  22850,
+                         "script_file_count":  1
+                     },
+                     {
+                         "skill":  "scipilot-figure-skill",
+                         "source":  "D:\\CodexHome\\.codex\\skills\\scipilot-figure-skill",
+                         "registry_path":  "D:\\AgentSkills\\registry\\skills\\scipilot-figure-skill",
+                         "risk_level":  "accept",
+                         "manifest":  "D:\\AgentSkills\\registry\\manifests\\scipilot-figure-skill.json",
+                         "hash":  "872042ec9d5048d466aab043394e13e026d7b004749aa7cfe477f9fe5489f357",
+                         "file_count":  18,
+                         "total_bytes":  177188,
+                         "script_file_count":  6
+                     },
+                     {
+                         "skill":  "storage-analyzer",
+                         "source":  "D:\\CodexHome\\.codex\\skills\\storage-analyzer",
+                         "registry_path":  "D:\\AgentSkills\\registry\\skills\\storage-analyzer",
+                         "risk_level":  "review_required",
+                         "manifest":  "D:\\AgentSkills\\registry\\manifests\\storage-analyzer.json",
+                         "hash":  "4c480f3a79542ebba8eab2f1b9e40e9272394b83877ad3e118a3b44005682110",
+                         "file_count":  7,
+                         "total_bytes":  64828,
+                         "script_file_count":  3
+                     },
+                     {
+                         "skill":  "codex-history",
+                         "source":  "D:\\CodexHome\\.codex\\skills\\sworddust-codex-history",
+                         "registry_path":  "D:\\AgentSkills\\registry\\skills\\codex-history",
+                         "risk_level":  "review_required",
+                         "manifest":  "D:\\AgentSkills\\registry\\manifests\\codex-history.json",
+                         "hash":  "271bfec869249aa885556aa73738e64af62b551d15a79d00e4154dec708fddb8",
+                         "file_count":  15,
+                         "total_bytes":  65563,
+                         "script_file_count":  5
+                     }
+                 ],
+    "deferred":  [
+                     {
+                         "skill":  "deep-research",
+                         "reason":  "script-bearing research pipeline; review as separate network/evidence workflow"
+                     },
+                     {
+                         "skill":  "academic-paper/academic-paper-reviewer/academic-pipeline",
+                         "reason":  "large academic suite; review as family, not individually"
+                     },
+                     {
+                         "skill":  "paper-framework-figure-studio-pro/ppt-master",
+                         "reason":  "very large bundles; require separate audit"
+                     },
+                     {
+                         "skill":  "hatch-pet/section-polish-pipeline/bytedance-deer-flow-find-skills",
+                         "reason":  "script-bearing or orchestrator skills; later batch"
+                     }
+                 ],
+    "validation":  {
+                       "registry_skill_count":  23,
+                       "manifest_count":  23,
+                       "lock_entry_count":  23,
+                       "hash_mismatch_count":  0,
+                       "publish_targets_nonempty_count":  0,
+                       "risk_counts":  [
+                                           {
+                                               "risk":  "accept",
+                                               "count":  20
+                                           },
+                                           {
+                                               "risk":  "review_required",
+                                               "count":  3
+                                           }
+                                       ]
+                   },
+    "next_batch_recommendation":  [
+                                      "Review deep-research as a standalone network/evidence pipeline before import/publish decisions.",
+                                      "Review academic-paper, academic-paper-reviewer, and academic-pipeline as one family because their triggers and responsibilities overlap.",
+                                      "Do not import paper-framework-figure-studio-pro or ppt-master until a separate large-bundle audit is planned.",
+                                      "Treat storage-analyzer and codex-history as registry-managed but review-required; no live publication without explicit approval."
+                                  ]
+}

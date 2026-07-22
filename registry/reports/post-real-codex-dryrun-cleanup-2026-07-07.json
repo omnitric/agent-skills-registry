@@ -1,0 +1,30 @@
+﻿{
+    "generated_at":  "2026-07-07",
+    "phase":  "Post real Codex DryRun cleanup",
+    "passed":  true,
+    "errors":  [
+
+               ],
+    "checks":  [
+                   {
+                       "check":  "publish_targets_cleared:nature-writing",
+                       "ok":  true,
+                       "detail":  ""
+                   },
+                   {
+                       "check":  "lock_targets_cleared:nature-writing",
+                       "ok":  true,
+                       "detail":  ""
+                   },
+                   {
+                       "check":  "publish_targets_cleared:nature-response",
+                       "ok":  true,
+                       "detail":  ""
+                   },
+                   {
+                       "check":  "lock_targets_cleared:nature-response",
+                       "ok":  true,
+                       "detail":  ""
+                   }
+               ]
+}

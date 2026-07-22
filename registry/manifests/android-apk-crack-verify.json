@@ -1,0 +1,33 @@
+{
+    "name": "android-apk-crack-verify",
+    "registry_path": "D:\\AgentSkills\\registry\\skills\\android-apk-crack-verify",
+    "canonical_source_path": "C:\\Users\\red kite\\.qoderworkcn\\skills\\android-apk-crack-verify",
+    "selected_at": "2026-07-19",
+    "selection_reason": "Imported qoderwork Android reversing skills into registry under safe principles.",
+    "status": "imported_unpublished",
+    "publish_targets": [
+        "antigravity",
+        "gemini"
+    ],
+    "allow_implicit_invocation": false,
+    "categories": [
+        "android-reversing"
+    ],
+    "update_policy": "manual-only",
+    "risk": {
+        "level": "accept",
+        "has_scripts": false,
+        "script_file_count": 0,
+        "script_files": [],
+        "requires_manual_review": false,
+        "review_note": "Pure documentation and local configuration guidance."
+    },
+    "description": "Android APK破解验证流程：在AVD模拟器上对比原版与破解版，通过截图对比验证VIP解锁、登录绕过、广告移除是否生效，包含崩溃诊断和功能逐项测试。当需要验证破解是否成功、测试破解版功能完整性时调用。",
+    "hashes": {
+        "skill_md_sha256": "506e5fc8d1bf480874f2daf1b6c464c7b60260b48ce8078a20b5c99f1a8c7887",
+        "directory_tree_sha256": "52ffa6dd2aba89ff7805c3dba688ee976b2aa3eeb5d2f590f48970ea86d55caa",
+        "file_count": 1,
+        "total_bytes": 4295
+    },
+    "publish_status": {}
+}

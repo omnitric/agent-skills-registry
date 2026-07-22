@@ -1,0 +1,35 @@
+﻿{
+  "name": "project-handoff",
+  "registry_path": "D:\\AgentSkills\\registry\\skills\\project-handoff",
+  "canonical_source_path": "C:\\Users\\red kite\\.qoderworkcn\\skills\\project-handoff",
+  "selected_at": "2026-07-21",
+  "selection_reason": "Cross-agent project handoff skill; designed for multi-agent collaboration. Scan accept, no scripts.",
+  "status": "imported_published",
+  "publish_targets": [
+    "codex",
+    "gemini",
+    "antigravity",
+    "cc-switch"
+  ],
+  "allow_implicit_invocation": true,
+  "categories": [
+    "agent-collaboration",
+    "project-memory"
+  ],
+  "update_policy": "manual-only",
+  "risk": {
+    "level": "accept",
+    "has_scripts": false,
+    "script_file_count": 0,
+    "requires_manual_review": false,
+    "review_note": "documentation-only skill with markdown templates; no executable code"
+  },
+  "description": "为任意软件项目生成结构化交接文档（.agent/ 目录），通过代码审计、架构提取、隐性约束挖掘，输出 STATE/HANDOFF/DECISIONS 三文件 + AGENTS.md 入场协议，供任何 agent 无缝接手。",
+  "hashes": {
+    "skill_md_sha256": "4bf067cf4e713467035c22e64bd6e20f8169d87eeea9f0a3bf3101335ad542d9",
+    "directory_tree_sha256": "7d8754922840ca29c76c5e2492c30e4b9811afadbdc9cbab6a20b560ad5a0afb",
+    "file_count": 5,
+    "total_bytes": 19737
+  },
+  "publish_status": {}
+}

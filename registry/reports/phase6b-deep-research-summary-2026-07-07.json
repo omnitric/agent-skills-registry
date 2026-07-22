@@ -1,0 +1,32 @@
+﻿{
+    "generated_at":  "2026-07-07T22:14:22",
+    "phase":  "Phase 6B",
+    "conclusion":  "deep-research imported into registry unpublished and review-required.",
+    "decision":  {
+                     "skill":  "deep-research",
+                     "risk_level":  "review_required",
+                     "allow_implicit_invocation":  false,
+                     "publish_targets":  [
+
+                                         ],
+                     "rationale":  "No shell/destructive hits, but scripts write local research artifacts and can verify DOI/URL over network. Keep explicit-only and unpublished until network/output policy is accepted."
+                 },
+    "validation":  {
+                       "registry_skill_count":  24,
+                       "manifest_count":  24,
+                       "lock_entry_count":  24,
+                       "hash_mismatch_count":  0,
+                       "publish_targets_nonempty_count":  0,
+                       "risk_counts":  [
+                                           {
+                                               "risk":  "accept",
+                                               "count":  20
+                                           },
+                                           {
+                                               "risk":  "review_required",
+                                               "count":  4
+                                           }
+                                       ]
+                   },
+    "next_recommendation":  "Phase 6C should review academic-paper, academic-paper-reviewer, and academic-pipeline as one family; do not import the orchestration skill separately before trigger overlap is resolved."
+}

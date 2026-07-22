@@ -1,0 +1,33 @@
+﻿{
+    "name":  "academic-paper-writer",
+    "registry_path":  "D:\\AgentSkills\\registry\\skills\\academic-paper-writer",
+    "canonical_source_path":  "D:\\CodexHome\\.codex\\skills\\meleantonio-awesome-econ-ai-stuff-academic-paper-writer",
+    "selected_at":  "2026-07-07",
+    "selection_reason":  "Phase 5 P1 light review accepted; imported into registry unpublished without modifying active roots.",
+    "status":  "phase5_imported_unpublished_light_reviewed",
+    "publish_targets":  [
+
+                        ],
+    "allow_implicit_invocation":  false,
+    "categories":  [
+                       "phase5-p1"
+                   ],
+    "update_policy":  "manual-only",
+    "risk":  {
+                 "level":  "accept",
+                 "has_scripts":  false,
+                 "script_file_count":  0,
+                 "requires_manual_review":  false,
+                 "review_note":  "documentation-only economics paper writing skill; URL risk hits are source links"
+             },
+    "description":  "Draft economics papers with proper structure and academic style",
+    "hashes":  {
+                   "skill_md_sha256":  "8ead215dcea41d3d8e8fd9e17914a0e0b11328640ab2bea7f6ec81f0c6706601",
+                   "directory_tree_sha256":  "5261b53482e56f9a5482027a7bbb4a071ea7924218af0a42ffa20abf74e6bb44",
+                   "file_count":  2,
+                   "total_bytes":  15460
+               },
+    "publish_status":  {
+
+                       }
+}

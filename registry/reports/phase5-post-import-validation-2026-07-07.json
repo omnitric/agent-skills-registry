@@ -1,0 +1,198 @@
+﻿{
+    "generated_at":  "2026-07-07T21:58:49",
+    "registry_skill_count":  18,
+    "manifest_count":  18,
+    "lock_entry_count":  18,
+    "missing_lock_count":  0,
+    "missing_manifest_count":  0,
+    "hash_mismatch_count":  0,
+    "publish_targets_nonempty":  [
+
+                                 ],
+    "phase5_imported":  [
+                            {
+                                "skill":  "academic-paper-writer",
+                                "risk_level":  "accept",
+                                "publish_targets_count":  0
+                            },
+                            {
+                                "skill":  "ai-research-writing",
+                                "risk_level":  "accept",
+                                "publish_targets_count":  0
+                            },
+                            {
+                                "skill":  "code-review-quality",
+                                "risk_level":  "accept",
+                                "publish_targets_count":  0
+                            },
+                            {
+                                "skill":  "pdf",
+                                "risk_level":  "accept",
+                                "publish_targets_count":  0
+                            }
+                        ],
+    "audit":  [
+                  {
+                      "skill":  "academic-paper-writer",
+                      "has_lock":  true,
+                      "has_manifest":  true,
+                      "hash_match":  true,
+                      "risk_level":  "accept",
+                      "publish_targets_count":  0,
+                      "status":  "phase5_imported_unpublished_light_reviewed"
+                  },
+                  {
+                      "skill":  "ai-research-writing",
+                      "has_lock":  true,
+                      "has_manifest":  true,
+                      "hash_match":  true,
+                      "risk_level":  "accept",
+                      "publish_targets_count":  0,
+                      "status":  "phase5_imported_unpublished_light_reviewed"
+                  },
+                  {
+                      "skill":  "chart-visualization",
+                      "has_lock":  true,
+                      "has_manifest":  true,
+                      "hash_match":  true,
+                      "risk_level":  "accept",
+                      "publish_targets_count":  0,
+                      "status":  "staged"
+                  },
+                  {
+                      "skill":  "code-review-quality",
+                      "has_lock":  true,
+                      "has_manifest":  true,
+                      "hash_match":  true,
+                      "risk_level":  "accept",
+                      "publish_targets_count":  0,
+                      "status":  "phase5_imported_unpublished_light_reviewed"
+                  },
+                  {
+                      "skill":  "k-dense-ai-scientific-critical-thinking",
+                      "has_lock":  true,
+                      "has_manifest":  true,
+                      "hash_match":  true,
+                      "risk_level":  "review_required",
+                      "publish_targets_count":  0,
+                      "status":  "staged"
+                  },
+                  {
+                      "skill":  "literature-review",
+                      "has_lock":  true,
+                      "has_manifest":  true,
+                      "hash_match":  true,
+                      "risk_level":  "accept",
+                      "publish_targets_count":  0,
+                      "status":  "staged"
+                  },
+                  {
+                      "skill":  "nature-citation",
+                      "has_lock":  true,
+                      "has_manifest":  true,
+                      "hash_match":  true,
+                      "risk_level":  "accept",
+                      "publish_targets_count":  0,
+                      "status":  "registry_imported_unpublished_script_reviewed"
+                  },
+                  {
+                      "skill":  "nature-data",
+                      "has_lock":  true,
+                      "has_manifest":  true,
+                      "hash_match":  true,
+                      "risk_level":  "accept",
+                      "publish_targets_count":  0,
+                      "status":  "registry_imported_unpublished"
+                  },
+                  {
+                      "skill":  "nature-figure",
+                      "has_lock":  true,
+                      "has_manifest":  true,
+                      "hash_match":  true,
+                      "risk_level":  "accept",
+                      "publish_targets_count":  0,
+                      "status":  "registry_imported_unpublished_script_reviewed"
+                  },
+                  {
+                      "skill":  "nature-paper2ppt",
+                      "has_lock":  true,
+                      "has_manifest":  true,
+                      "hash_match":  true,
+                      "risk_level":  "accept",
+                      "publish_targets_count":  0,
+                      "status":  "registry_imported_unpublished"
+                  },
+                  {
+                      "skill":  "nature-polishing",
+                      "has_lock":  true,
+                      "has_manifest":  true,
+                      "hash_match":  true,
+                      "risk_level":  "accept",
+                      "publish_targets_count":  0,
+                      "status":  "registry_imported_unpublished_description_reviewed"
+                  },
+                  {
+                      "skill":  "nature-reader",
+                      "has_lock":  true,
+                      "has_manifest":  true,
+                      "hash_match":  true,
+                      "risk_level":  "accept",
+                      "publish_targets_count":  0,
+                      "status":  "registry_imported_unpublished"
+                  },
+                  {
+                      "skill":  "nature-response",
+                      "has_lock":  true,
+                      "has_manifest":  true,
+                      "hash_match":  true,
+                      "risk_level":  "accept",
+                      "publish_targets_count":  0,
+                      "status":  "registry_imported_unpublished_description_reviewed"
+                  },
+                  {
+                      "skill":  "nature-writing",
+                      "has_lock":  true,
+                      "has_manifest":  true,
+                      "hash_match":  true,
+                      "risk_level":  "accept",
+                      "publish_targets_count":  0,
+                      "status":  "registry_imported_unpublished_description_reviewed"
+                  },
+                  {
+                      "skill":  "pdf",
+                      "has_lock":  true,
+                      "has_manifest":  true,
+                      "hash_match":  true,
+                      "risk_level":  "accept",
+                      "publish_targets_count":  0,
+                      "status":  "phase5_imported_unpublished_light_reviewed"
+                  },
+                  {
+                      "skill":  "rebuttal-writing",
+                      "has_lock":  true,
+                      "has_manifest":  true,
+                      "hash_match":  true,
+                      "risk_level":  "accept",
+                      "publish_targets_count":  0,
+                      "status":  "staged"
+                  },
+                  {
+                      "skill":  "related-work-writing",
+                      "has_lock":  true,
+                      "has_manifest":  true,
+                      "hash_match":  true,
+                      "risk_level":  "accept",
+                      "publish_targets_count":  0,
+                      "status":  "staged"
+                  },
+                  {
+                      "skill":  "yyh211-deep-reading-analyst",
+                      "has_lock":  true,
+                      "has_manifest":  true,
+                      "hash_match":  true,
+                      "risk_level":  "accept",
+                      "publish_targets_count":  0,
+                      "status":  "staged"
+                  }
+              ]
+}

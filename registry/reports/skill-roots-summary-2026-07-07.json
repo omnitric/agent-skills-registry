@@ -1,0 +1,44 @@
+﻿[
+    {
+        "root":  "D:\\CodexHome\\.codex\\skills",
+        "exists":  true,
+        "linkType":  null,
+        "target":  "",
+        "skillCount":  54
+    },
+    {
+        "root":  "C:\\Users\\red kite\\.gemini\\config\\skills",
+        "exists":  true,
+        "linkType":  null,
+        "target":  "",
+        "skillCount":  28
+    },
+    {
+        "root":  "C:\\Users\\red kite\\.agents\\skills",
+        "exists":  true,
+        "linkType":  null,
+        "target":  "",
+        "skillCount":  21
+    },
+    {
+        "root":  "C:\\Users\\red kite\\.cc-switch\\skills",
+        "exists":  true,
+        "linkType":  null,
+        "target":  "",
+        "skillCount":  15
+    },
+    {
+        "root":  "C:\\Users\\red kite\\.codex\\skills",
+        "exists":  true,
+        "linkType":  null,
+        "target":  "",
+        "skillCount":  15
+    },
+    {
+        "root":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills",
+        "exists":  true,
+        "linkType":  null,
+        "target":  "",
+        "skillCount":  37
+    }
+]

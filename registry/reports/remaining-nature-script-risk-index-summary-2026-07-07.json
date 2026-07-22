@@ -1,0 +1,22 @@
+﻿{
+    "generated_at":  "2026-07-07",
+    "phase":  "script risk indexing for remaining nature skills",
+    "results":  [
+                    {
+                        "skill":  "nature-figure",
+                        "script_count":  24,
+                        "report_json":  "D:\\AgentSkills\\registry\\reports\\scans\\nature-figure-script-risk-index-2026-07-07.json",
+                        "report_md":  "D:\\AgentSkills\\registry\\reports\\scans\\nature-figure-script-risk-index-2026-07-07.md",
+                        "risk_bearing_files":  23
+                    },
+                    {
+                        "skill":  "nature-academic-search",
+                        "script_count":  20,
+                        "report_json":  "D:\\AgentSkills\\registry\\reports\\scans\\nature-academic-search-script-risk-index-2026-07-07.json",
+                        "report_md":  "D:\\AgentSkills\\registry\\reports\\scans\\nature-academic-search-script-risk-index-2026-07-07.md",
+                        "risk_bearing_files":  12
+                    }
+                ],
+    "active_roots_modified":  false,
+    "registry_imports_created":  0
+}

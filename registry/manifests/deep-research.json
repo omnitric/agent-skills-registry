@@ -1,0 +1,46 @@
+﻿{
+    "name":  "deep-research",
+    "registry_path":  "D:\\AgentSkills\\registry\\skills\\deep-research",
+    "canonical_source_path":  "D:\\CodexHome\\.codex\\skills\\deep-research",
+    "selected_at":  "2026-07-07",
+    "selection_reason":  "Phase 6B deep-research review: valuable network/evidence research pipeline; imported into registry unpublished and review-required.",
+    "status":  "phase6b_imported_unpublished_review_required",
+    "publish_targets":  [
+
+                        ],
+    "allow_implicit_invocation":  false,
+    "categories":  [
+                       "phase6b-p2",
+                       "research-pipeline"
+                   ],
+    "update_policy":  "manual-only",
+    "risk":  {
+                 "level":  "review_required",
+                 "has_scripts":  true,
+                 "script_file_count":  10,
+                 "script_files":  [
+                                      "scripts\\citation_manager.py",
+                                      "scripts\\evidence_store.py",
+                                      "scripts\\extract_claims.py",
+                                      "scripts\\md_to_html.py",
+                                      "scripts\\research_engine.py",
+                                      "scripts\\source_evaluator.py",
+                                      "scripts\\validate_report.py",
+                                      "scripts\\verify_citations.py",
+                                      "scripts\\verify_claim_support.py",
+                                      "scripts\\verify_html.py"
+                                  ],
+                 "requires_manual_review":  true,
+                 "review_note":  "No shell/destructive script hits. Writes local research artifacts and can perform DOI/url verification. Keep explicit-only and unpublished until network/output policy is accepted."
+             },
+    "description":  "Use when the user needs multi-source research with citation tracking, evidence persistence, and structured report generation. Triggers on \"deep research\", \"comprehensive analysis\", \"research report\", \"compare X vs Y\", \"analyze trends\", or \"state of the art\". Not for simple lookups, debugging, or questions answerable with 1-2 searches.",
+    "hashes":  {
+                   "skill_md_sha256":  "69f74e4a0630e54e62fc8588fbbf87dd57a5c8a09c5c9e476afff5814565c28b",
+                   "directory_tree_sha256":  "759bf7cc3d374baf99e8e77bf9f0b7f3fadff2d6de2cacc3fdbdc90f7d2fd01e",
+                   "file_count":  25,
+                   "total_bytes":  198642
+               },
+    "publish_status":  {
+
+                       }
+}

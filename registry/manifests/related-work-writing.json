@@ -1,0 +1,143 @@
+﻿{
+    "name":  "related-work-writing",
+    "registry_path":  "D:\\AgentSkills\\registry\\skills\\related-work-writing",
+    "canonical_source_path":  "C:\\Users\\red kite\\.agents\\skills\\related-work-writing",
+    "selected_at":  "2026-07-07",
+    "selection_reason":  "P0 candidate with identical SKILL.md and identical full directory hash across discovered copies; copied non-destructively from preferred source root.",
+    "status":  "staged",
+    "publish_targets":  [
+
+                        ],
+    "categories":  [
+                       "pending-classification"
+                   ],
+    "update_policy":  "manual-only",
+    "risk":  {
+                 "level":  "accept",
+                 "has_scripts":  true,
+                 "script_file_count":  0,
+                 "script_files":  [
+                                      "SKILL.md",
+                                      "references/related-work-prompts.md"
+                                  ],
+                 "requires_manual_review":  false
+             },
+    "hashes":  {
+                   "skill_md_sha256":  "ef45040ec75bd01c532ec8615c5e47a1e0b7b392d313b176d493684926805297",
+                   "directory_tree_sha256":  "bff16c8f498ba73e971ceaf51a094cf54b4fc754f7a6fa06256abb06152f2983",
+                   "file_count":  2,
+                   "total_bytes":  7022
+               },
+    "source_copies":  [
+                          {
+                              "root":  "D:\\CodexHome\\.codex\\skills",
+                              "path":  "D:\\CodexHome\\.codex\\skills\\related-work-writing",
+                              "folder_name":  "related-work-writing",
+                              "skill_md_sha256":  "ef45040ec75bd01c532ec8615c5e47a1e0b7b392d313b176d493684926805297",
+                              "directory_tree_sha256":  "bff16c8f498ba73e971ceaf51a094cf54b4fc754f7a6fa06256abb06152f2983",
+                              "script_file_count":  2
+                          },
+                          {
+                              "root":  "D:\\CodexHome\\.codex\\skills",
+                              "path":  "D:\\CodexHome\\.codex\\skills\\related-work-writing.bak_20260603_183559",
+                              "folder_name":  "related-work-writing.bak_20260603_183559",
+                              "skill_md_sha256":  "ef45040ec75bd01c532ec8615c5e47a1e0b7b392d313b176d493684926805297",
+                              "directory_tree_sha256":  "bff16c8f498ba73e971ceaf51a094cf54b4fc754f7a6fa06256abb06152f2983",
+                              "script_file_count":  2
+                          },
+                          {
+                              "root":  "C:\\Users\\red kite\\.gemini\\config\\skills",
+                              "path":  "C:\\Users\\red kite\\.gemini\\config\\skills\\related-work-writing",
+                              "folder_name":  "related-work-writing",
+                              "skill_md_sha256":  "ef45040ec75bd01c532ec8615c5e47a1e0b7b392d313b176d493684926805297",
+                              "directory_tree_sha256":  "bff16c8f498ba73e971ceaf51a094cf54b4fc754f7a6fa06256abb06152f2983",
+                              "script_file_count":  2
+                          },
+                          {
+                              "root":  "C:\\Users\\red kite\\.agents\\skills",
+                              "path":  "C:\\Users\\red kite\\.agents\\skills\\related-work-writing",
+                              "folder_name":  "related-work-writing",
+                              "skill_md_sha256":  "ef45040ec75bd01c532ec8615c5e47a1e0b7b392d313b176d493684926805297",
+                              "directory_tree_sha256":  "bff16c8f498ba73e971ceaf51a094cf54b4fc754f7a6fa06256abb06152f2983",
+                              "script_file_count":  2
+                          },
+                          {
+                              "root":  "C:\\Users\\red kite\\.cc-switch\\skills",
+                              "path":  "C:\\Users\\red kite\\.cc-switch\\skills\\related-work-writing",
+                              "folder_name":  "related-work-writing",
+                              "skill_md_sha256":  "ef45040ec75bd01c532ec8615c5e47a1e0b7b392d313b176d493684926805297",
+                              "directory_tree_sha256":  "bff16c8f498ba73e971ceaf51a094cf54b4fc754f7a6fa06256abb06152f2983",
+                              "script_file_count":  2
+                          },
+                          {
+                              "root":  "C:\\Users\\red kite\\.codex\\skills",
+                              "path":  "C:\\Users\\red kite\\.codex\\skills\\related-work-writing",
+                              "folder_name":  "related-work-writing",
+                              "skill_md_sha256":  "ef45040ec75bd01c532ec8615c5e47a1e0b7b392d313b176d493684926805297",
+                              "directory_tree_sha256":  "bff16c8f498ba73e971ceaf51a094cf54b4fc754f7a6fa06256abb06152f2983",
+                              "script_file_count":  2
+                          }
+                      ],
+    "publish_status":  {
+                           "codex":  {
+                                         "target_state":  "converted_to_registry_link",
+                                         "registry_controlled":  true,
+                                         "link_created_by_registry":  true,
+                                         "hash_match":  true,
+                                         "action":  "move_backup_create_junction",
+                                         "target_path":  "D:\\CodexHome\\.codex\\skills\\related-work-writing",
+                                         "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\codex\\related-work-writing-20260707-214555",
+                                         "checked_at":  "2026-07-07",
+                                         "log":  "D:\\AgentSkills\\registry\\reports\\convert-logs\\related-work-writing-codex-Convert-20260707-214555.json",
+                                         "source_report":  "D:\\AgentSkills\\registry\\reports\\bulk-conversion-logs\\approved-bulk-conversion-20260707-214557.json"
+                                     },
+                           "gemini":  {
+                                          "target_state":  "converted_to_registry_link",
+                                          "registry_controlled":  true,
+                                          "link_created_by_registry":  true,
+                                          "hash_match":  true,
+                                          "action":  "move_backup_create_junction",
+                                          "target_path":  "C:\\Users\\red kite\\.gemini\\config\\skills\\related-work-writing",
+                                          "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\gemini\\related-work-writing-20260707-214556",
+                                          "checked_at":  "2026-07-07",
+                                          "log":  "D:\\AgentSkills\\registry\\reports\\convert-logs\\related-work-writing-gemini-Convert-20260707-214556.json",
+                                          "source_report":  "D:\\AgentSkills\\registry\\reports\\bulk-conversion-logs\\approved-bulk-conversion-20260707-214557.json"
+                                      },
+                           "cc-switch":  {
+                                             "target_state":  "converted_to_registry_link",
+                                             "registry_controlled":  true,
+                                             "link_created_by_registry":  true,
+                                             "hash_match":  true,
+                                             "action":  "move_backup_create_junction",
+                                             "target_path":  "C:\\Users\\red kite\\.cc-switch\\skills\\related-work-writing",
+                                             "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\cc-switch\\related-work-writing-20260707-214556",
+                                             "checked_at":  "2026-07-07",
+                                             "log":  "D:\\AgentSkills\\registry\\reports\\convert-logs\\related-work-writing-cc-switch-Convert-20260707-214556.json",
+                                             "source_report":  "D:\\AgentSkills\\registry\\reports\\bulk-conversion-logs\\approved-bulk-conversion-20260707-214557.json"
+                                         },
+                           "agents":  {
+                                          "target_state":  "converted_to_registry_link",
+                                          "registry_controlled":  true,
+                                          "link_created_by_registry":  true,
+                                          "hash_match":  true,
+                                          "action":  "move_backup_create_junction",
+                                          "target_path":  "C:\\Users\\red kite\\.agents\\skills\\related-work-writing",
+                                          "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\agents\\related-work-writing-20260707-214557",
+                                          "checked_at":  "2026-07-07",
+                                          "log":  "D:\\AgentSkills\\registry\\reports\\convert-logs\\related-work-writing-agents-Convert-20260707-214557.json",
+                                          "source_report":  "D:\\AgentSkills\\registry\\reports\\bulk-conversion-logs\\approved-bulk-conversion-20260707-214557.json"
+                                      },
+                           "antigravity":  {
+                                               "target_state":  "linked_published",
+                                               "registry_controlled":  true,
+                                               "link_created_by_registry":  true,
+                                               "hash_match":  true,
+                                               "action":  "create_junction",
+                                               "target_path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\related-work-writing",
+                                               "backup_path":  null,
+                                               "checked_at":  "2026-07-07",
+                                               "log":  "D:\\AgentSkills\\registry\\reports\\publish-logs\\related-work-writing-antigravity-Link-20260707-213717.json",
+                                               "source_report":  "D:\\AgentSkills\\registry\\reports\\phase4-antigravity-link-publish-2026-07-07.json"
+                                           }
+                       }
+}

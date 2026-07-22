@@ -1,0 +1,56 @@
+﻿[
+    {
+        "name":  "k-dense-ai-scientific-critical-thinking",
+        "hashMatches":  true,
+        "fileCount":  9,
+        "scriptFileCount":  2,
+        "keywordHitCount":  36,
+        "disposition":  "review_required",
+        "scanReport":  "D:\\AgentSkills\\registry\\reports\\scans\\k-dense-ai-scientific-critical-thinking-scan-2026-07-07.json"
+    },
+    {
+        "name":  "yyh211-deep-reading-analyst",
+        "hashMatches":  true,
+        "fileCount":  11,
+        "scriptFileCount":  0,
+        "keywordHitCount":  0,
+        "disposition":  "accept",
+        "scanReport":  "D:\\AgentSkills\\registry\\reports\\scans\\yyh211-deep-reading-analyst-scan-2026-07-07.json"
+    },
+    {
+        "name":  "chart-visualization",
+        "hashMatches":  true,
+        "fileCount":  1,
+        "scriptFileCount":  0,
+        "keywordHitCount":  0,
+        "disposition":  "accept",
+        "scanReport":  "D:\\AgentSkills\\registry\\reports\\scans\\chart-visualization-scan-2026-07-07.json"
+    },
+    {
+        "name":  "literature-review",
+        "hashMatches":  true,
+        "fileCount":  7,
+        "scriptFileCount":  3,
+        "keywordHitCount":  9,
+        "disposition":  "review_required",
+        "scanReport":  "D:\\AgentSkills\\registry\\reports\\scans\\literature-review-scan-2026-07-07.json"
+    },
+    {
+        "name":  "rebuttal-writing",
+        "hashMatches":  true,
+        "fileCount":  2,
+        "scriptFileCount":  0,
+        "keywordHitCount":  0,
+        "disposition":  "accept",
+        "scanReport":  "D:\\AgentSkills\\registry\\reports\\scans\\rebuttal-writing-scan-2026-07-07.json"
+    },
+    {
+        "name":  "related-work-writing",
+        "hashMatches":  true,
+        "fileCount":  2,
+        "scriptFileCount":  0,
+        "keywordHitCount":  0,
+        "disposition":  "accept",
+        "scanReport":  "D:\\AgentSkills\\registry\\reports\\scans\\related-work-writing-scan-2026-07-07.json"
+    }
+]

@@ -1,0 +1,15 @@
+﻿{
+    "accept":  [
+                   "yyh211-deep-reading-analyst",
+                   "chart-visualization",
+                   "literature-review",
+                   "rebuttal-writing",
+                   "related-work-writing"
+               ],
+    "review_required":  [
+                            "k-dense-ai-scientific-critical-thinking"
+                        ],
+    "codex_published":  [
+                            "related-work-writing"
+                        ]
+}

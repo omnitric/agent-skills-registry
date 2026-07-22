@@ -1,0 +1,33 @@
+﻿{
+    "name":  "ai-research-writing",
+    "registry_path":  "D:\\AgentSkills\\registry\\skills\\ai-research-writing",
+    "canonical_source_path":  "D:\\CodexHome\\.codex\\skills\\ai-research-writing",
+    "selected_at":  "2026-07-07",
+    "selection_reason":  "Phase 5 P1 light review accepted; imported into registry unpublished without modifying active roots.",
+    "status":  "phase5_imported_unpublished_light_reviewed",
+    "publish_targets":  [
+
+                        ],
+    "allow_implicit_invocation":  false,
+    "categories":  [
+                       "phase5-p1"
+                   ],
+    "update_policy":  "manual-only",
+    "risk":  {
+                 "level":  "accept",
+                 "has_scripts":  false,
+                 "script_file_count":  0,
+                 "requires_manual_review":  false,
+                 "review_note":  "documentation-only skill; URL risk hit is source attribution false positive"
+             },
+    "description":  "Use when the user asks for AI research paper writing help, including Chinese-English academic translation, LaTeX polishing, Chinese paper polishing, shortening/expanding, logic checks, removing AI-like wording, figure/table captions, experiment analysis, architecture figure prompts, or reviewer-style manuscript critique. Derived from Leey21/awesome-ai-research-writing.",
+    "hashes":  {
+                   "skill_md_sha256":  "eebb1d0f6037c7a4604d21b4521998eed8eb25851bf139f9f4c885b476cbaaf2",
+                   "directory_tree_sha256":  "d1283bef6827f5ac778988e1e7a253e20a938f24da738f68c6ddbf5dd7cf6614",
+                   "file_count":  2,
+                   "total_bytes":  13312
+               },
+    "publish_status":  {
+
+                       }
+}

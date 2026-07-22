@@ -1,0 +1,66 @@
+﻿{
+    "name":  "nature-writing",
+    "registry_path":  "D:\\AgentSkills\\registry\\skills\\nature-writing",
+    "canonical_source_path":  "D:\\CodexHome\\.codex\\skills\\nature-writing",
+    "selected_at":  "2026-07-07",
+    "selection_reason":  "Phase 3B canonical decision chose CodexHome router/static-layer variant; Phase 3D imported from staging after hash and scan validation.",
+    "status":  "registry_imported_unpublished_description_reviewed",
+    "canonical_decision":  "D:\\AgentSkills\\registry\\reports\\diffs\\nature-writing-canonical-decision-2026-07-07.md",
+    "diff_report":  "D:\\AgentSkills\\registry\\reports\\diffs\\nature-writing-diff-2026-07-07.json",
+    "publish_targets":  [
+
+                        ],
+    "allow_implicit_invocation":  false,
+    "categories":  [
+                       "academic",
+                       "nature",
+                       "phase3d-candidate"
+                   ],
+    "update_policy":  "manual-only",
+    "risk":  {
+                 "level":  "accept",
+                 "has_scripts":  false,
+                 "script_file_count":  0,
+                 "script_files":  [
+
+                                  ],
+                 "requires_manual_review":  false
+             },
+    "hashes":  {
+                   "skill_md_sha256":  "f2d00e9dd45c5398f58e147daf928a5ceb72f4a18b0f05d0b816e8eb89e71386",
+                   "directory_tree_sha256":  "5370b8a2884c209b36c8e04c76bcf32f99ed2a8a54e840524c27369bfed52716",
+                   "file_count":  65,
+                   "total_bytes":  152575
+               },
+    "publish_status":  {
+                           "codex-sandbox":  {
+                                                 "target_state":  "sandbox_validated_rolled_back",
+                                                 "registry_controlled":  false,
+                                                 "link_created_by_registry":  true,
+                                                 "hash_match":  true,
+                                                 "action":  "remove_link",
+                                                 "checked_at":  "2026-07-07"
+                                             }
+                       },
+    "gates":  {
+                  "description_review_required":  false,
+                  "allow_implicit_invocation":  false,
+                  "publish_requires_explicit_target":  true,
+                  "active_roots_untouched":  true
+              },
+    "description_review":  {
+                               "reviewed_at":  "2026-07-07",
+                               "status":  "narrowed",
+                               "allow_implicit_invocation":  false,
+                               "scan_report":  "D:\\AgentSkills\\registry\\reports\\scans\\nature-writing-scan-after-description-review-2026-07-07.json",
+                               "note":  "Frontmatter description was narrowed to reduce broad academic-writing over-triggering. Real publish still requires explicit target."
+                           },
+    "real_codex_dryrun":  {
+                              "checked_at":  "2026-07-07",
+                              "target_state":  "blocked_hash_mismatch",
+                              "registry_controlled":  false,
+                              "link_created_by_registry":  false,
+                              "action":  "blocked",
+                              "report":  "D:\\AgentSkills\\registry\\reports\\real-codex-dryrun-nature-writing-response-2026-07-07.json"
+                          }
+}

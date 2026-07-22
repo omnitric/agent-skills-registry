@@ -1,0 +1,1416 @@
+﻿[
+    {
+        "root":  "D:\\CodexHome\\.codex\\skills",
+        "exists":  true,
+        "linkType":  null,
+        "target":  "",
+        "skillCount":  54,
+        "skills":  [
+                       {
+                           "name":  ".system",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\.system",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  false
+                       },
+                       {
+                           "name":  "ai-research-writing",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\ai-research-writing",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "bytedance-deer-flow-find-skills",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\bytedance-deer-flow-find-skills",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "chart-visualization",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\chart-visualization",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "code-review-quality",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\code-review-quality",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "codex-primary-runtime",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\codex-primary-runtime",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  false
+                       },
+                       {
+                           "name":  "deep-research",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\deep-research",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "hatch-pet",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\hatch-pet",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "k-dense-ai-scientific-critical-thinking",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\k-dense-ai-scientific-critical-thinking",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "k-dense-ai-scientific-critical-thinking.bak_20260603_183559",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\k-dense-ai-scientific-critical-thinking.bak_20260603_183559",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "literature-review",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\literature-review",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "literature-review.bak_20260603_183559",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\literature-review.bak_20260603_183559",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "meleantonio-awesome-econ-ai-stuff-academic-paper-writer",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\meleantonio-awesome-econ-ai-stuff-academic-paper-writer",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-academic-search",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\nature-academic-search",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-academic-search.bak_20260603_183559",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\nature-academic-search.bak_20260603_183559",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-academic-search.githubbak_20260603_184758",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\nature-academic-search.githubbak_20260603_184758",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-citation",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\nature-citation",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-citation.bak_20260603_183559",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\nature-citation.bak_20260603_183559",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-citation.githubbak_20260603_184758",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\nature-citation.githubbak_20260603_184758",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-data",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\nature-data",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-data.bak_20260603_183559",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\nature-data.bak_20260603_183559",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-data.githubbak_20260603_190929",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\nature-data.githubbak_20260603_190929",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-figure",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\nature-figure",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-figure.bak_20260603_183559",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\nature-figure.bak_20260603_183559",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-figure.githubbak_20260603_190929",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\nature-figure.githubbak_20260603_190929",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-paper2ppt",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\nature-paper2ppt",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-paper2ppt.bak_20260603_183559",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\nature-paper2ppt.bak_20260603_183559",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-paper2ppt.githubbak_20260603_190929",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\nature-paper2ppt.githubbak_20260603_190929",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-polishing",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\nature-polishing",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-polishing.bak_20260603_183559",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\nature-polishing.bak_20260603_183559",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-polishing.githubbak_20260603_184758",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\nature-polishing.githubbak_20260603_184758",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-reader",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\nature-reader",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-reader.bak_20260603_183559",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\nature-reader.bak_20260603_183559",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-reader.githubbak_20260603_184758",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\nature-reader.githubbak_20260603_184758",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-response",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\nature-response",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-response.bak_20260603_183559",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\nature-response.bak_20260603_183559",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-response.githubbak_20260603_184758",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\nature-response.githubbak_20260603_184758",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-writing",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\nature-writing",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-writing.bak_20260603_183559",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\nature-writing.bak_20260603_183559",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-writing.githubbak_20260603_184758",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\nature-writing.githubbak_20260603_184758",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "pdf",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\pdf",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "playwright",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\playwright",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "rebuttal-writing",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\rebuttal-writing",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "rebuttal-writing.bak_20260603_183559",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\rebuttal-writing.bak_20260603_183559",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "related-work-writing",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\related-work-writing",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "related-work-writing.bak_20260603_183559",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\related-work-writing.bak_20260603_183559",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "scipilot-figure-skill",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\scipilot-figure-skill",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "section-polish-pipeline",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\section-polish-pipeline",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "storage-analyzer",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\storage-analyzer",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "sugarforever-01coder-agent-skills-diagram-to-image",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\sugarforever-01coder-agent-skills-diagram-to-image",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "sworddust-codex-history",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\sworddust-codex-history",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "yyh211-deep-reading-analyst",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\yyh211-deep-reading-analyst",
+                           "mode":  "d----l",
+                           "linkType":  "Junction",
+                           "target":  "C:\\Users\\red kite\\.agents\\skills\\yyh211-deep-reading-analyst",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "_backup_nature_skills_20260514_185535",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\_backup_nature_skills_20260514_185535",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  false
+                       },
+                       {
+                           "name":  "_backup_pdf_playwright_20260514_191227",
+                           "fullName":  "D:\\CodexHome\\.codex\\skills\\_backup_pdf_playwright_20260514_191227",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  false
+                       }
+                   ]
+    },
+    {
+        "root":  "C:\\Users\\red kite\\.gemini\\config\\skills",
+        "exists":  true,
+        "linkType":  null,
+        "target":  "",
+        "skillCount":  28,
+        "skills":  [
+                       {
+                           "name":  "ai-research-writing",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\config\\skills\\ai-research-writing",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "bytedance-deer-flow-find-skills",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\config\\skills\\bytedance-deer-flow-find-skills",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "chart-visualization",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\config\\skills\\chart-visualization",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "code-review-quality",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\config\\skills\\code-review-quality",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "deep-research",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\config\\skills\\deep-research",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "hatch-pet",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\config\\skills\\hatch-pet",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "image-refiner",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\config\\skills\\image-refiner",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "k-dense-ai-scientific-critical-thinking",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\config\\skills\\k-dense-ai-scientific-critical-thinking",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "literature-review",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\config\\skills\\literature-review",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "meleantonio-awesome-econ-ai-stuff-academic-paper-writer",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\config\\skills\\meleantonio-awesome-econ-ai-stuff-academic-paper-writer",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-academic-search",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\config\\skills\\nature-academic-search",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-citation",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\config\\skills\\nature-citation",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-data",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\config\\skills\\nature-data",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-figure",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\config\\skills\\nature-figure",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-paper2ppt",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\config\\skills\\nature-paper2ppt",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-polishing",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\config\\skills\\nature-polishing",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-reader",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\config\\skills\\nature-reader",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-response",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\config\\skills\\nature-response",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-writing",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\config\\skills\\nature-writing",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "paper-framework-figure-studio-pro",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\config\\skills\\paper-framework-figure-studio-pro",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "pdf",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\config\\skills\\pdf",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "playwright",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\config\\skills\\playwright",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "rebuttal-writing",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\config\\skills\\rebuttal-writing",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "related-work-writing",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\config\\skills\\related-work-writing",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "section-polish-pipeline",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\config\\skills\\section-polish-pipeline",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "sugarforever-01coder-agent-skills-diagram-to-image",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\config\\skills\\sugarforever-01coder-agent-skills-diagram-to-image",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "sworddust-codex-history",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\config\\skills\\sworddust-codex-history",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "yyh211-deep-reading-analyst",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\config\\skills\\yyh211-deep-reading-analyst",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       }
+                   ]
+    },
+    {
+        "root":  "C:\\Users\\red kite\\.agents\\skills",
+        "exists":  true,
+        "linkType":  null,
+        "target":  "",
+        "skillCount":  21,
+        "skills":  [
+                       {
+                           "name":  "academic-paper",
+                           "fullName":  "C:\\Users\\red kite\\.agents\\skills\\academic-paper",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "academic-paper-reviewer",
+                           "fullName":  "C:\\Users\\red kite\\.agents\\skills\\academic-paper-reviewer",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "academic-pipeline",
+                           "fullName":  "C:\\Users\\red kite\\.agents\\skills\\academic-pipeline",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "chart-visualization",
+                           "fullName":  "C:\\Users\\red kite\\.agents\\skills\\chart-visualization",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "deep-research",
+                           "fullName":  "C:\\Users\\red kite\\.agents\\skills\\deep-research",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "k-dense-ai-scientific-critical-thinking",
+                           "fullName":  "C:\\Users\\red kite\\.agents\\skills\\k-dense-ai-scientific-critical-thinking",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "literature-review",
+                           "fullName":  "C:\\Users\\red kite\\.agents\\skills\\literature-review",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-academic-search",
+                           "fullName":  "C:\\Users\\red kite\\.agents\\skills\\nature-academic-search",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-citation",
+                           "fullName":  "C:\\Users\\red kite\\.agents\\skills\\nature-citation",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-data",
+                           "fullName":  "C:\\Users\\red kite\\.agents\\skills\\nature-data",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-figure",
+                           "fullName":  "C:\\Users\\red kite\\.agents\\skills\\nature-figure",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-paper2ppt",
+                           "fullName":  "C:\\Users\\red kite\\.agents\\skills\\nature-paper2ppt",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-polishing",
+                           "fullName":  "C:\\Users\\red kite\\.agents\\skills\\nature-polishing",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-reader",
+                           "fullName":  "C:\\Users\\red kite\\.agents\\skills\\nature-reader",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-response",
+                           "fullName":  "C:\\Users\\red kite\\.agents\\skills\\nature-response",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-writing",
+                           "fullName":  "C:\\Users\\red kite\\.agents\\skills\\nature-writing",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "ppt-master",
+                           "fullName":  "C:\\Users\\red kite\\.agents\\skills\\ppt-master",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "rebuttal-writing",
+                           "fullName":  "C:\\Users\\red kite\\.agents\\skills\\rebuttal-writing",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "related-work-writing",
+                           "fullName":  "C:\\Users\\red kite\\.agents\\skills\\related-work-writing",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "shared-academic",
+                           "fullName":  "C:\\Users\\red kite\\.agents\\skills\\shared-academic",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  false
+                       },
+                       {
+                           "name":  "yyh211-deep-reading-analyst",
+                           "fullName":  "C:\\Users\\red kite\\.agents\\skills\\yyh211-deep-reading-analyst",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       }
+                   ]
+    },
+    {
+        "root":  "C:\\Users\\red kite\\.cc-switch\\skills",
+        "exists":  true,
+        "linkType":  null,
+        "target":  "",
+        "skillCount":  15,
+        "skills":  [
+                       {
+                           "name":  "chart-visualization",
+                           "fullName":  "C:\\Users\\red kite\\.cc-switch\\skills\\chart-visualization",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "k-dense-ai-scientific-critical-thinking",
+                           "fullName":  "C:\\Users\\red kite\\.cc-switch\\skills\\k-dense-ai-scientific-critical-thinking",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "literature-review",
+                           "fullName":  "C:\\Users\\red kite\\.cc-switch\\skills\\literature-review",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-academic-search",
+                           "fullName":  "C:\\Users\\red kite\\.cc-switch\\skills\\nature-academic-search",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-citation",
+                           "fullName":  "C:\\Users\\red kite\\.cc-switch\\skills\\nature-citation",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-data",
+                           "fullName":  "C:\\Users\\red kite\\.cc-switch\\skills\\nature-data",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-figure",
+                           "fullName":  "C:\\Users\\red kite\\.cc-switch\\skills\\nature-figure",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-paper2ppt",
+                           "fullName":  "C:\\Users\\red kite\\.cc-switch\\skills\\nature-paper2ppt",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-polishing",
+                           "fullName":  "C:\\Users\\red kite\\.cc-switch\\skills\\nature-polishing",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-reader",
+                           "fullName":  "C:\\Users\\red kite\\.cc-switch\\skills\\nature-reader",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-response",
+                           "fullName":  "C:\\Users\\red kite\\.cc-switch\\skills\\nature-response",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-writing",
+                           "fullName":  "C:\\Users\\red kite\\.cc-switch\\skills\\nature-writing",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "rebuttal-writing",
+                           "fullName":  "C:\\Users\\red kite\\.cc-switch\\skills\\rebuttal-writing",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "related-work-writing",
+                           "fullName":  "C:\\Users\\red kite\\.cc-switch\\skills\\related-work-writing",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "yyh211-deep-reading-analyst",
+                           "fullName":  "C:\\Users\\red kite\\.cc-switch\\skills\\yyh211-deep-reading-analyst",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       }
+                   ]
+    },
+    {
+        "root":  "C:\\Users\\red kite\\.codex\\skills",
+        "exists":  true,
+        "linkType":  null,
+        "target":  "",
+        "skillCount":  15,
+        "skills":  [
+                       {
+                           "name":  "chart-visualization",
+                           "fullName":  "C:\\Users\\red kite\\.codex\\skills\\chart-visualization",
+                           "mode":  "d----l",
+                           "linkType":  "SymbolicLink",
+                           "target":  "C:\\Users\\red kite\\.cc-switch\\skills\\chart-visualization",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "k-dense-ai-scientific-critical-thinking",
+                           "fullName":  "C:\\Users\\red kite\\.codex\\skills\\k-dense-ai-scientific-critical-thinking",
+                           "mode":  "d----l",
+                           "linkType":  "SymbolicLink",
+                           "target":  "C:\\Users\\red kite\\.cc-switch\\skills\\k-dense-ai-scientific-critical-thinking",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "literature-review",
+                           "fullName":  "C:\\Users\\red kite\\.codex\\skills\\literature-review",
+                           "mode":  "d----l",
+                           "linkType":  "SymbolicLink",
+                           "target":  "C:\\Users\\red kite\\.cc-switch\\skills\\literature-review",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-academic-search",
+                           "fullName":  "C:\\Users\\red kite\\.codex\\skills\\nature-academic-search",
+                           "mode":  "d----l",
+                           "linkType":  "SymbolicLink",
+                           "target":  "C:\\Users\\red kite\\.cc-switch\\skills\\nature-academic-search",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-citation",
+                           "fullName":  "C:\\Users\\red kite\\.codex\\skills\\nature-citation",
+                           "mode":  "d----l",
+                           "linkType":  "SymbolicLink",
+                           "target":  "C:\\Users\\red kite\\.cc-switch\\skills\\nature-citation",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-data",
+                           "fullName":  "C:\\Users\\red kite\\.codex\\skills\\nature-data",
+                           "mode":  "d----l",
+                           "linkType":  "SymbolicLink",
+                           "target":  "C:\\Users\\red kite\\.cc-switch\\skills\\nature-data",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-figure",
+                           "fullName":  "C:\\Users\\red kite\\.codex\\skills\\nature-figure",
+                           "mode":  "d----l",
+                           "linkType":  "SymbolicLink",
+                           "target":  "C:\\Users\\red kite\\.cc-switch\\skills\\nature-figure",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-paper2ppt",
+                           "fullName":  "C:\\Users\\red kite\\.codex\\skills\\nature-paper2ppt",
+                           "mode":  "d----l",
+                           "linkType":  "SymbolicLink",
+                           "target":  "C:\\Users\\red kite\\.cc-switch\\skills\\nature-paper2ppt",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-polishing",
+                           "fullName":  "C:\\Users\\red kite\\.codex\\skills\\nature-polishing",
+                           "mode":  "d----l",
+                           "linkType":  "SymbolicLink",
+                           "target":  "C:\\Users\\red kite\\.cc-switch\\skills\\nature-polishing",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-reader",
+                           "fullName":  "C:\\Users\\red kite\\.codex\\skills\\nature-reader",
+                           "mode":  "d----l",
+                           "linkType":  "SymbolicLink",
+                           "target":  "C:\\Users\\red kite\\.cc-switch\\skills\\nature-reader",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-response",
+                           "fullName":  "C:\\Users\\red kite\\.codex\\skills\\nature-response",
+                           "mode":  "d----l",
+                           "linkType":  "SymbolicLink",
+                           "target":  "C:\\Users\\red kite\\.cc-switch\\skills\\nature-response",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-writing",
+                           "fullName":  "C:\\Users\\red kite\\.codex\\skills\\nature-writing",
+                           "mode":  "d----l",
+                           "linkType":  "SymbolicLink",
+                           "target":  "C:\\Users\\red kite\\.cc-switch\\skills\\nature-writing",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "rebuttal-writing",
+                           "fullName":  "C:\\Users\\red kite\\.codex\\skills\\rebuttal-writing",
+                           "mode":  "d----l",
+                           "linkType":  "SymbolicLink",
+                           "target":  "C:\\Users\\red kite\\.cc-switch\\skills\\rebuttal-writing",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "related-work-writing",
+                           "fullName":  "C:\\Users\\red kite\\.codex\\skills\\related-work-writing",
+                           "mode":  "d----l",
+                           "linkType":  "SymbolicLink",
+                           "target":  "C:\\Users\\red kite\\.cc-switch\\skills\\related-work-writing",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "yyh211-deep-reading-analyst",
+                           "fullName":  "C:\\Users\\red kite\\.codex\\skills\\yyh211-deep-reading-analyst",
+                           "mode":  "d----l",
+                           "linkType":  "SymbolicLink",
+                           "target":  "C:\\Users\\red kite\\.cc-switch\\skills\\yyh211-deep-reading-analyst",
+                           "hasSkillMd":  true
+                       }
+                   ]
+    },
+    {
+        "root":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills",
+        "exists":  true,
+        "linkType":  null,
+        "target":  "",
+        "skillCount":  37,
+        "skills":  [
+                       {
+                           "name":  "advanced-evaluation",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\advanced-evaluation",
+                           "mode":  "d----l",
+                           "linkType":  "Junction",
+                           "target":  "C:\\Users\\red kite\\.agents\\skills\\advanced-evaluation",
+                           "hasSkillMd":  false
+                       },
+                       {
+                           "name":  "algorithmic-art",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\algorithmic-art",
+                           "mode":  "d----l",
+                           "linkType":  "Junction",
+                           "target":  "C:\\Users\\red kite\\.agents\\skills\\algorithmic-art",
+                           "hasSkillMd":  false
+                       },
+                       {
+                           "name":  "baoyu-article-illustrator",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\baoyu-article-illustrator",
+                           "mode":  "d----l",
+                           "linkType":  "Junction",
+                           "target":  "C:\\Users\\red kite\\.agents\\skills\\baoyu-article-illustrator",
+                           "hasSkillMd":  false
+                       },
+                       {
+                           "name":  "baoyu-comic",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\baoyu-comic",
+                           "mode":  "d----l",
+                           "linkType":  "Junction",
+                           "target":  "C:\\Users\\red kite\\.agents\\skills\\baoyu-comic",
+                           "hasSkillMd":  false
+                       },
+                       {
+                           "name":  "baoyu-compress-image",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\baoyu-compress-image",
+                           "mode":  "d----l",
+                           "linkType":  "Junction",
+                           "target":  "C:\\Users\\red kite\\.agents\\skills\\baoyu-compress-image",
+                           "hasSkillMd":  false
+                       },
+                       {
+                           "name":  "baoyu-cover-image",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\baoyu-cover-image",
+                           "mode":  "d----l",
+                           "linkType":  "Junction",
+                           "target":  "C:\\Users\\red kite\\.agents\\skills\\baoyu-cover-image",
+                           "hasSkillMd":  false
+                       },
+                       {
+                           "name":  "baoyu-danger-gemini-web",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\baoyu-danger-gemini-web",
+                           "mode":  "d----l",
+                           "linkType":  "Junction",
+                           "target":  "C:\\Users\\red kite\\.agents\\skills\\baoyu-danger-gemini-web",
+                           "hasSkillMd":  false
+                       },
+                       {
+                           "name":  "baoyu-danger-x-to-markdown",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\baoyu-danger-x-to-markdown",
+                           "mode":  "d----l",
+                           "linkType":  "Junction",
+                           "target":  "C:\\Users\\red kite\\.agents\\skills\\baoyu-danger-x-to-markdown",
+                           "hasSkillMd":  false
+                       },
+                       {
+                           "name":  "baoyu-diagram",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\baoyu-diagram",
+                           "mode":  "d----l",
+                           "linkType":  "Junction",
+                           "target":  "C:\\Users\\red kite\\.agents\\skills\\baoyu-diagram",
+                           "hasSkillMd":  false
+                       },
+                       {
+                           "name":  "baoyu-format-markdown",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\baoyu-format-markdown",
+                           "mode":  "d----l",
+                           "linkType":  "Junction",
+                           "target":  "C:\\Users\\red kite\\.agents\\skills\\baoyu-format-markdown",
+                           "hasSkillMd":  false
+                       },
+                       {
+                           "name":  "baoyu-image-cards",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\baoyu-image-cards",
+                           "mode":  "d----l",
+                           "linkType":  "Junction",
+                           "target":  "C:\\Users\\red kite\\.agents\\skills\\baoyu-image-cards",
+                           "hasSkillMd":  false
+                       },
+                       {
+                           "name":  "baoyu-image-gen",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\baoyu-image-gen",
+                           "mode":  "d----l",
+                           "linkType":  "Junction",
+                           "target":  "C:\\Users\\red kite\\.agents\\skills\\baoyu-image-gen",
+                           "hasSkillMd":  false
+                       },
+                       {
+                           "name":  "baoyu-imagine",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\baoyu-imagine",
+                           "mode":  "d----l",
+                           "linkType":  "Junction",
+                           "target":  "C:\\Users\\red kite\\.agents\\skills\\baoyu-imagine",
+                           "hasSkillMd":  false
+                       },
+                       {
+                           "name":  "baoyu-infographic",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\baoyu-infographic",
+                           "mode":  "d----l",
+                           "linkType":  "Junction",
+                           "target":  "C:\\Users\\red kite\\.agents\\skills\\baoyu-infographic",
+                           "hasSkillMd":  false
+                       },
+                       {
+                           "name":  "baoyu-markdown-to-html",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\baoyu-markdown-to-html",
+                           "mode":  "d----l",
+                           "linkType":  "Junction",
+                           "target":  "C:\\Users\\red kite\\.agents\\skills\\baoyu-markdown-to-html",
+                           "hasSkillMd":  false
+                       },
+                       {
+                           "name":  "baoyu-post-to-wechat",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\baoyu-post-to-wechat",
+                           "mode":  "d----l",
+                           "linkType":  "Junction",
+                           "target":  "C:\\Users\\red kite\\.agents\\skills\\baoyu-post-to-wechat",
+                           "hasSkillMd":  false
+                       },
+                       {
+                           "name":  "baoyu-post-to-weibo",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\baoyu-post-to-weibo",
+                           "mode":  "d----l",
+                           "linkType":  "Junction",
+                           "target":  "C:\\Users\\red kite\\.agents\\skills\\baoyu-post-to-weibo",
+                           "hasSkillMd":  false
+                       },
+                       {
+                           "name":  "baoyu-post-to-x",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\baoyu-post-to-x",
+                           "mode":  "d----l",
+                           "linkType":  "Junction",
+                           "target":  "C:\\Users\\red kite\\.agents\\skills\\baoyu-post-to-x",
+                           "hasSkillMd":  false
+                       },
+                       {
+                           "name":  "baoyu-slide-deck",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\baoyu-slide-deck",
+                           "mode":  "d----l",
+                           "linkType":  "Junction",
+                           "target":  "C:\\Users\\red kite\\.agents\\skills\\baoyu-slide-deck",
+                           "hasSkillMd":  false
+                       },
+                       {
+                           "name":  "baoyu-translate",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\baoyu-translate",
+                           "mode":  "d----l",
+                           "linkType":  "Junction",
+                           "target":  "C:\\Users\\red kite\\.agents\\skills\\baoyu-translate",
+                           "hasSkillMd":  false
+                       },
+                       {
+                           "name":  "baoyu-url-to-markdown",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\baoyu-url-to-markdown",
+                           "mode":  "d----l",
+                           "linkType":  "Junction",
+                           "target":  "C:\\Users\\red kite\\.agents\\skills\\baoyu-url-to-markdown",
+                           "hasSkillMd":  false
+                       },
+                       {
+                           "name":  "baoyu-wechat-summary",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\baoyu-wechat-summary",
+                           "mode":  "d----l",
+                           "linkType":  "Junction",
+                           "target":  "C:\\Users\\red kite\\.agents\\skills\\baoyu-wechat-summary",
+                           "hasSkillMd":  false
+                       },
+                       {
+                           "name":  "baoyu-xhs-images",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\baoyu-xhs-images",
+                           "mode":  "d----l",
+                           "linkType":  "Junction",
+                           "target":  "C:\\Users\\red kite\\.agents\\skills\\baoyu-xhs-images",
+                           "hasSkillMd":  false
+                       },
+                       {
+                           "name":  "baoyu-youtube-transcript",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\baoyu-youtube-transcript",
+                           "mode":  "d----l",
+                           "linkType":  "Junction",
+                           "target":  "C:\\Users\\red kite\\.agents\\skills\\baoyu-youtube-transcript",
+                           "hasSkillMd":  false
+                       },
+                       {
+                           "name":  "bdi-mental-states",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\bdi-mental-states",
+                           "mode":  "d----l",
+                           "linkType":  "Junction",
+                           "target":  "C:\\Users\\red kite\\.agents\\skills\\bdi-mental-states",
+                           "hasSkillMd":  false
+                       },
+                       {
+                           "name":  "image-refiner",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\image-refiner",
+                           "mode":  "d-----",
+                           "linkType":  null,
+                           "target":  "",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "k-dense-ai-scientific-critical-thinking",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\k-dense-ai-scientific-critical-thinking",
+                           "mode":  "d----l",
+                           "linkType":  "Junction",
+                           "target":  "C:\\Users\\red kite\\.agents\\skills\\k-dense-ai-scientific-critical-thinking",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-academic-search",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\nature-academic-search",
+                           "mode":  "d----l",
+                           "linkType":  "Junction",
+                           "target":  "C:\\Users\\red kite\\.agents\\skills\\nature-academic-search",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-citation",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\nature-citation",
+                           "mode":  "d----l",
+                           "linkType":  "Junction",
+                           "target":  "C:\\Users\\red kite\\.agents\\skills\\nature-citation",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-data",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\nature-data",
+                           "mode":  "d----l",
+                           "linkType":  "Junction",
+                           "target":  "C:\\Users\\red kite\\.agents\\skills\\nature-data",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-figure",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\nature-figure",
+                           "mode":  "d----l",
+                           "linkType":  "Junction",
+                           "target":  "C:\\Users\\red kite\\.agents\\skills\\nature-figure",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-paper2ppt",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\nature-paper2ppt",
+                           "mode":  "d----l",
+                           "linkType":  "Junction",
+                           "target":  "C:\\Users\\red kite\\.agents\\skills\\nature-paper2ppt",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-polishing",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\nature-polishing",
+                           "mode":  "d----l",
+                           "linkType":  "Junction",
+                           "target":  "C:\\Users\\red kite\\.agents\\skills\\nature-polishing",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-reader",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\nature-reader",
+                           "mode":  "d----l",
+                           "linkType":  "Junction",
+                           "target":  "C:\\Users\\red kite\\.agents\\skills\\nature-reader",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-response",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\nature-response",
+                           "mode":  "d----l",
+                           "linkType":  "Junction",
+                           "target":  "C:\\Users\\red kite\\.agents\\skills\\nature-response",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "nature-writing",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\nature-writing",
+                           "mode":  "d----l",
+                           "linkType":  "Junction",
+                           "target":  "C:\\Users\\red kite\\.agents\\skills\\nature-writing",
+                           "hasSkillMd":  true
+                       },
+                       {
+                           "name":  "yyh211-deep-reading-analyst",
+                           "fullName":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\yyh211-deep-reading-analyst",
+                           "mode":  "d----l",
+                           "linkType":  "Junction",
+                           "target":  "C:\\Users\\red kite\\.agents\\skills\\yyh211-deep-reading-analyst",
+                           "hasSkillMd":  true
+                       }
+                   ]
+    }
+]

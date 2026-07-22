@@ -1,0 +1,41 @@
+﻿{
+    "generated_at":  "2026-07-07",
+    "phase":  "Phase 2D complete",
+    "real_codex_targets_checked":  [
+                                       {
+                                           "path":  "D:\\CodexHome\\.codex\\skills\\yyh211-deep-reading-analyst",
+                                           "exists":  true,
+                                           "linkType":  "Junction",
+                                           "target":  "C:\\Users\\red kite\\.agents\\skills\\yyh211-deep-reading-analyst"
+                                       },
+                                       {
+                                           "path":  "D:\\CodexHome\\.codex\\skills\\chart-visualization",
+                                           "exists":  true,
+                                           "linkType":  null,
+                                           "target":  ""
+                                       },
+                                       {
+                                           "path":  "D:\\CodexHome\\.codex\\skills\\literature-review",
+                                           "exists":  true,
+                                           "linkType":  null,
+                                           "target":  ""
+                                       },
+                                       {
+                                           "path":  "D:\\CodexHome\\.codex\\skills\\rebuttal-writing",
+                                           "exists":  true,
+                                           "linkType":  null,
+                                           "target":  ""
+                                       },
+                                       {
+                                           "path":  "D:\\CodexHome\\.codex\\skills\\related-work-writing",
+                                           "exists":  true,
+                                           "linkType":  null,
+                                           "target":  ""
+                                       }
+                                   ],
+    "sandbox_cycle_report":  "D:\\AgentSkills\\registry\\reports\\phase2d-sandbox-link-rollback-2026-07-07.json",
+    "sandbox_target_exists_after_rollback":  false,
+    "publish_tool":  "D:\\AgentSkills\\tools\\Publish-Skill.ps1",
+    "rollback_tool":  "D:\\AgentSkills\\tools\\Rollback-Skill.ps1",
+    "result":  "safe publisher link and rollback paths verified in sandbox; real Codex skill directories unchanged"
+}

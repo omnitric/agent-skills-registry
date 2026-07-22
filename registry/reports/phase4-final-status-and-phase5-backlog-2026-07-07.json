@@ -1,0 +1,45 @@
+﻿{
+    "generated_at":  "2026-07-07T21:50:29",
+    "conclusion":  "phase4_low_risk_publication_complete_phase5_backlog_identified",
+    "completed":  {
+                      "converted_existing_identical_count":  19,
+                      "linked_missing_count":  4,
+                      "registry_controlled_active_links_total":  23,
+                      "registry_link_hash_mismatch_count":  0,
+                      "registry_hash_mismatch_count":  0,
+                      "backups_missing_count":  0,
+                      "publish_targets_nonempty_count":  0
+                  },
+    "intentionally_not_published":  {
+                                        "review_required":  [
+                                                                "k-dense-ai-scientific-critical-thinking"
+                                                            ],
+                                        "nature_skills":  [
+                                                              "nature-citation",
+                                                              "nature-data",
+                                                              "nature-figure",
+                                                              "nature-paper2ppt",
+                                                              "nature-polishing",
+                                                              "nature-reader",
+                                                              "nature-response",
+                                                              "nature-writing"
+                                                          ],
+                                        "external_tool_candidate":  [
+                                                                        "nature-academic-search"
+                                                                    ]
+                                    },
+    "residual_counts":  {
+                            "active_entries_total":  174,
+                            "active_entries_in_registry":  84,
+                            "direct_registry_count":  23,
+                            "ultimate_registry_count":  30,
+                            "registry_entries_not_ultimately_registry":  54,
+                            "non_registry_entries":  90
+                        },
+    "next_recommended_action":  "Phase 5 should inventory non-registry entries, split them into keep-external / import-candidate / archive-candidate, and only then decide whether to import more skills.",
+    "source_reports":  [
+                           "D:\\AgentSkills\\registry\\reports\\phase4-link-resolution-audit-2026-07-07.json",
+                           "D:\\AgentSkills\\registry\\reports\\phase4-post-bulk-conversion-revalidation-2026-07-07.json",
+                           "D:\\AgentSkills\\registry\\reports\\bulk-conversion-logs\\approved-bulk-conversion-20260707-214557.json"
+                       ]
+}

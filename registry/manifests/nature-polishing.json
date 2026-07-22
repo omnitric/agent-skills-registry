@@ -1,0 +1,45 @@
+﻿{
+    "name":  "nature-polishing",
+    "registry_path":  "D:\\AgentSkills\\registry\\skills\\nature-polishing",
+    "canonical_source_path":  "D:\\CodexHome\\.codex\\skills\\nature-polishing",
+    "selected_at":  "2026-07-07",
+    "selection_reason":  "Selective merge: CodexHome router/static variant used as base; description narrowed to explicit polishing/translation/layout tasks to avoid overlap with writing, citation, review, and response skills.",
+    "status":  "registry_imported_unpublished_description_reviewed",
+    "canonical_decision":  "D:\\AgentSkills\\registry\\reports\\diffs\\nature-polishing-canonical-decision-2026-07-07.md",
+    "merge_plan":  "D:\\AgentSkills\\registry\\reports\\diffs\\nature-polishing-selective-merge-plan-2026-07-07.md",
+    "publish_targets":  [
+
+                        ],
+    "allow_implicit_invocation":  false,
+    "categories":  [
+                       "academic",
+                       "nature",
+                       "polishing",
+                       "layout-explicit"
+                   ],
+    "update_policy":  "manual-only",
+    "risk":  {
+                 "level":  "accept",
+                 "has_scripts":  false,
+                 "script_file_count":  0,
+                 "script_files":  [
+
+                                  ],
+                 "requires_manual_review":  false
+             },
+    "hashes":  {
+                   "skill_md_sha256":  "70cc71f2c1544e91df2492df9be8ce85fc06184e5166a180f3028666b36e2c54",
+                   "directory_tree_sha256":  "3731518dc3ebf162df42171c0091a8cc1923b9809f16383be5c0816ac19a9f62",
+                   "file_count":  29,
+                   "total_bytes":  63332
+               },
+    "publish_status":  {
+
+                       },
+    "gates":  {
+                  "description_review_required":  false,
+                  "allow_implicit_invocation":  false,
+                  "publish_requires_explicit_target":  true,
+                  "active_roots_untouched":  true
+              }
+}

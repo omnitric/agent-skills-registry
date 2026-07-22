@@ -1,0 +1,62 @@
+﻿[
+    {
+        "pattern":  "chart-visualization",
+        "copies":  5,
+        "skillMdVariants":  1,
+        "directoryVariants":  1,
+        "scriptCopies":  5,
+        "folderNames":  "chart-visualization"
+    },
+    {
+        "pattern":  "k-dense-ai-scientific-critical-thinking",
+        "copies":  7,
+        "skillMdVariants":  1,
+        "directoryVariants":  1,
+        "scriptCopies":  7,
+        "folderNames":  [
+                            "k-dense-ai-scientific-critical-thinking",
+                            "k-dense-ai-scientific-critical-thinking.bak_20260603_183559"
+                        ]
+    },
+    {
+        "pattern":  "literature-review",
+        "copies":  6,
+        "skillMdVariants":  1,
+        "directoryVariants":  1,
+        "scriptCopies":  6,
+        "folderNames":  [
+                            "literature-review",
+                            "literature-review.bak_20260603_183559"
+                        ]
+    },
+    {
+        "pattern":  "rebuttal-writing",
+        "copies":  6,
+        "skillMdVariants":  1,
+        "directoryVariants":  1,
+        "scriptCopies":  6,
+        "folderNames":  [
+                            "rebuttal-writing",
+                            "rebuttal-writing.bak_20260603_183559"
+                        ]
+    },
+    {
+        "pattern":  "related-work-writing",
+        "copies":  6,
+        "skillMdVariants":  1,
+        "directoryVariants":  1,
+        "scriptCopies":  6,
+        "folderNames":  [
+                            "related-work-writing",
+                            "related-work-writing.bak_20260603_183559"
+                        ]
+    },
+    {
+        "pattern":  "yyh211-deep-reading-analyst",
+        "copies":  6,
+        "skillMdVariants":  1,
+        "directoryVariants":  1,
+        "scriptCopies":  6,
+        "folderNames":  "yyh211-deep-reading-analyst"
+    }
+]

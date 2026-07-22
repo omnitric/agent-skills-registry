@@ -1,0 +1,50 @@
+﻿{
+    "name":  "hatch-pet",
+    "registry_path":  "D:\\AgentSkills\\registry\\skills\\hatch-pet",
+    "canonical_source_path":  "D:\\CodexHome\\.codex\\skills\\hatch-pet",
+    "selected_at":  "2026-07-07",
+    "selection_reason":  "Phase 6D medium script/orchestrator review; imported into registry unpublished and explicit-only.",
+    "status":  "phase6d_imported_unpublished_review_required",
+    "publish_targets":  [
+
+                        ],
+    "allow_implicit_invocation":  false,
+    "categories":  [
+                       "phase6d-medium-script-orchestrator"
+                   ],
+    "update_policy":  "manual-only",
+    "risk":  {
+                 "level":  "review_required",
+                 "has_scripts":  true,
+                 "script_file_count":  15,
+                 "script_files":  [
+                                      "scripts\\compose_atlas.py",
+                                      "scripts\\derive_running_left_from_running_right.py",
+                                      "scripts\\extract_strip_frames.py",
+                                      "scripts\\finalize_pet_run.py",
+                                      "scripts\\generate_pet_images.py",
+                                      "scripts\\inspect_frames.py",
+                                      "scripts\\make_contact_sheet.py",
+                                      "scripts\\package_custom_pet.py",
+                                      "scripts\\pet_job_status.py",
+                                      "scripts\\prepare_pet_run.py",
+                                      "scripts\\queue_pet_repairs.py",
+                                      "scripts\\record_imagegen_result.py",
+                                      "scripts\\render_animation_videos.py",
+                                      "scripts\\render_animation_videos.sh",
+                                      "scripts\\validate_atlas.py"
+                                  ],
+                 "requires_manual_review":  true,
+                 "review_note":  "Image-generation orchestration skill with many deterministic local scripts, fallback image generation path, local writes, and credential/network-like keywords. Registry-managed only; live publication requires separate approval."
+             },
+    "description":  "Create, repair, validate, preview, and package Codex-compatible animated pet spritesheets from character art, screenshots, generated images, or visual references. Use when a user wants to hatch a Codex pet, create a custom animated pet, or build a built-in pet asset with an 8x9 atlas, transparent unused cells, row-by-row animation prompts, QA contact sheets, preview videos, and pet.json packaging. This skill composes the installed $imagegen system skill for visual generation and uses bundled scripts for deterministic spritesheet assembly.",
+    "hashes":  {
+                   "skill_md_sha256":  "8c2a3a45a87a1a2ff6e9a93f9c672aad3bf90dd88f956a791a5944b4028bbc64",
+                   "directory_tree_sha256":  "23cc49a62e9d77e2be35c0ab770dc68cbfa51180c3010ca766e662b168a1dd43",
+                   "file_count":  21,
+                   "total_bytes":  157576
+               },
+    "publish_status":  {
+
+                       }
+}

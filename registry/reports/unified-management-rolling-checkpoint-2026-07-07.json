@@ -1,0 +1,128 @@
+﻿{
+    "generated_at":  "2026-07-07",
+    "phase":  "Unified skill management rolling checkpoint",
+    "passed":  true,
+    "registry_skill_count":  12,
+    "registry_skills":  [
+                            "chart-visualization",
+                            "k-dense-ai-scientific-critical-thinking",
+                            "literature-review",
+                            "nature-citation",
+                            "nature-data",
+                            "nature-paper2ppt",
+                            "nature-reader",
+                            "nature-response",
+                            "nature-writing",
+                            "rebuttal-writing",
+                            "related-work-writing",
+                            "yyh211-deep-reading-analyst"
+                        ],
+    "errors":  [
+
+               ],
+    "checks":  [
+                   {
+                       "check":  "lock_hash:k-dense-ai-scientific-critical-thinking",
+                       "ok":  true,
+                       "detail":  "16530ca98c0750a3b1e57668d6497c9dc90b5bc4abeec7916b73bee560618fe5"
+                   },
+                   {
+                       "check":  "lock_hash:yyh211-deep-reading-analyst",
+                       "ok":  true,
+                       "detail":  "a4617d459d44b1f99265ee43cd479ca903c942f0c9eb518c69bae9fc3aa75c5b"
+                   },
+                   {
+                       "check":  "lock_hash:chart-visualization",
+                       "ok":  true,
+                       "detail":  "52da2785a5cc68ca9bc72998ae6a71dc1054a7e88ed86f8048aecf3db643e6c5"
+                   },
+                   {
+                       "check":  "lock_hash:literature-review",
+                       "ok":  true,
+                       "detail":  "24dbf67661934b574e64f7387f7dae6152fe1ab90e6f62036a996aa09420e2f3"
+                   },
+                   {
+                       "check":  "lock_hash:rebuttal-writing",
+                       "ok":  true,
+                       "detail":  "ffeeaa277e80ec636b90a43a4a581be6074f6d60b6bb8f2507f8988aefa71005"
+                   },
+                   {
+                       "check":  "lock_hash:related-work-writing",
+                       "ok":  true,
+                       "detail":  "bff16c8f498ba73e971ceaf51a094cf54b4fc754f7a6fa06256abb06152f2983"
+                   },
+                   {
+                       "check":  "lock_hash:nature-writing",
+                       "ok":  true,
+                       "detail":  "5370b8a2884c209b36c8e04c76bcf32f99ed2a8a54e840524c27369bfed52716"
+                   },
+                   {
+                       "check":  "lock_hash:nature-response",
+                       "ok":  true,
+                       "detail":  "b352de0a0f58b8994c8478793110148371de9a342a9419463806b1a4c94e9bce"
+                   },
+                   {
+                       "check":  "lock_hash:nature-data",
+                       "ok":  true,
+                       "detail":  "e8537df60deb2944e4b94c9567d1589b2c888265680a707fd7d88fbfd7556fbb"
+                   },
+                   {
+                       "check":  "lock_hash:nature-reader",
+                       "ok":  true,
+                       "detail":  "49d780bd43de051c20a2a6b890ecba3e8c1b162b9f6712de9ad425b0ebe39f06"
+                   },
+                   {
+                       "check":  "lock_hash:nature-paper2ppt",
+                       "ok":  true,
+                       "detail":  "eea4596ebd25fbabac271c8dcef6a04742343c1b95f5a5dec728868c58f605fb"
+                   },
+                   {
+                       "check":  "lock_hash:nature-citation",
+                       "ok":  true,
+                       "detail":  "69ac9853b1272e8d1871fcdd61dd71f7187311459647775c58d72520b68bb19e"
+                   },
+                   {
+                       "check":  "remaining_report:k-dense-ai-scientific-critical-thinking",
+                       "ok":  true,
+                       "detail":  "D:\\AgentSkills\\registry\\reports\\scans\\manual-review-p0-2026-07-07.md"
+                   },
+                   {
+                       "check":  "remaining_report:nature-polishing",
+                       "ok":  true,
+                       "detail":  "D:\\AgentSkills\\registry\\reports\\diffs\\nature-polishing-selective-merge-plan-2026-07-07.md"
+                   },
+                   {
+                       "check":  "remaining_report:nature-figure",
+                       "ok":  true,
+                       "detail":  "D:\\AgentSkills\\registry\\reports\\scans\\nature-figure-script-risk-index-2026-07-07.md"
+                   },
+                   {
+                       "check":  "remaining_report:nature-academic-search",
+                       "ok":  true,
+                       "detail":  "D:\\AgentSkills\\registry\\reports\\scans\\nature-academic-search-script-risk-index-2026-07-07.md"
+                   }
+               ],
+    "remaining_work":  {
+                           "merge_required":  [
+                                                  "nature-polishing"
+                                              ],
+                           "script_review_required":  [
+                                                          "nature-figure",
+                                                          "nature-academic-search"
+                                                      ],
+                           "isolated_explicit_only":  [
+                                                          "k-dense-ai-scientific-critical-thinking"
+                                                      ],
+                           "ready_unpublished_description_reviewed":  [
+                                                                          "nature-writing",
+                                                                          "nature-response"
+                                                                      ],
+                           "imported_unpublished":  [
+                                                        "nature-data",
+                                                        "nature-reader",
+                                                        "nature-paper2ppt",
+                                                        "nature-citation"
+                                                    ]
+                       },
+    "publish_boundary":  "No real agent Link until an explicit target decision is made and the target hash state is reviewed."
+}

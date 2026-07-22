@@ -1,0 +1,41 @@
+﻿{
+    "generated_at":  "2026-07-07T22:19:25",
+    "action":  "phase6d_import_medium_script_orchestrator_unpublished_review_required",
+    "imported_count":  3,
+    "decision":  "imported_unpublished_explicit_only_review_required",
+    "results":  [
+                    {
+                        "skill":  "hatch-pet",
+                        "source":  "D:\\CodexHome\\.codex\\skills\\hatch-pet",
+                        "registry_path":  "D:\\AgentSkills\\registry\\skills\\hatch-pet",
+                        "manifest":  "D:\\AgentSkills\\registry\\manifests\\hatch-pet.json",
+                        "risk_level":  "review_required",
+                        "hash":  "23cc49a62e9d77e2be35c0ab770dc68cbfa51180c3010ca766e662b168a1dd43",
+                        "file_count":  21,
+                        "total_bytes":  157576,
+                        "script_file_count":  15
+                    },
+                    {
+                        "skill":  "section-polish-pipeline",
+                        "source":  "D:\\CodexHome\\.codex\\skills\\section-polish-pipeline",
+                        "registry_path":  "D:\\AgentSkills\\registry\\skills\\section-polish-pipeline",
+                        "manifest":  "D:\\AgentSkills\\registry\\manifests\\section-polish-pipeline.json",
+                        "risk_level":  "review_required",
+                        "hash":  "28478258bb2ba61736df724208e1b400414a169f64fe7a1d4c27745950f60913",
+                        "file_count":  15,
+                        "total_bytes":  89269,
+                        "script_file_count":  6
+                    },
+                    {
+                        "skill":  "find-skills",
+                        "source":  "D:\\CodexHome\\.codex\\skills\\bytedance-deer-flow-find-skills",
+                        "registry_path":  "D:\\AgentSkills\\registry\\skills\\find-skills",
+                        "manifest":  "D:\\AgentSkills\\registry\\manifests\\find-skills.json",
+                        "risk_level":  "review_required",
+                        "hash":  "3b1dde42da7260251879cb2831cae38878213438e7038e4856e6a5c17e01f690",
+                        "file_count":  2,
+                        "total_bytes":  6464,
+                        "script_file_count":  1
+                    }
+                ]
+}

@@ -1,0 +1,849 @@
+﻿{
+    "generated_at":  "2026-07-07T21:46:42",
+    "conclusion":  "post_bulk_conversion_revalidation",
+    "registry_skill_count":  14,
+    "registry_hash_mismatch_count":  0,
+    "manifest_publish_targets_nonempty_count":  0,
+    "manifest_publish_targets_nonempty":  [
+
+                                          ],
+    "registry_controlled_active_links_total":  23,
+    "non_registry_reparse_total":  52,
+    "registry_link_hash_mismatch_count":  0,
+    "backup_missing_count":  0,
+    "root_audit":  [
+                       {
+                           "agent":  "codex",
+                           "root":  "D:\\CodexHome\\.codex\\skills",
+                           "exists":  true,
+                           "registry_controlled_count":  4,
+                           "registry_controlled":  [
+                                                       {
+                                                           "name":  "chart-visualization",
+                                                           "target":  "D:\\AgentSkills\\registry\\skills\\chart-visualization"
+                                                       },
+                                                       {
+                                                           "name":  "literature-review",
+                                                           "target":  "D:\\AgentSkills\\registry\\skills\\literature-review"
+                                                       },
+                                                       {
+                                                           "name":  "rebuttal-writing",
+                                                           "target":  "D:\\AgentSkills\\registry\\skills\\rebuttal-writing"
+                                                       },
+                                                       {
+                                                           "name":  "related-work-writing",
+                                                           "target":  "D:\\AgentSkills\\registry\\skills\\related-work-writing"
+                                                       }
+                                                   ],
+                           "non_registry_reparse_count":  1,
+                           "non_registry_reparse":  [
+                                                        {
+                                                            "name":  "yyh211-deep-reading-analyst",
+                                                            "target":  "C:\\Users\\red kite\\.agents\\skills\\yyh211-deep-reading-analyst",
+                                                            "path":  "D:\\CodexHome\\.codex\\skills\\yyh211-deep-reading-analyst"
+                                                        }
+                                                    ]
+                       },
+                       {
+                           "agent":  "agents",
+                           "root":  "C:\\Users\\red kite\\.agents\\skills",
+                           "exists":  true,
+                           "registry_controlled_count":  5,
+                           "registry_controlled":  [
+                                                       {
+                                                           "name":  "chart-visualization",
+                                                           "target":  "D:\\AgentSkills\\registry\\skills\\chart-visualization"
+                                                       },
+                                                       {
+                                                           "name":  "literature-review",
+                                                           "target":  "D:\\AgentSkills\\registry\\skills\\literature-review"
+                                                       },
+                                                       {
+                                                           "name":  "rebuttal-writing",
+                                                           "target":  "D:\\AgentSkills\\registry\\skills\\rebuttal-writing"
+                                                       },
+                                                       {
+                                                           "name":  "related-work-writing",
+                                                           "target":  "D:\\AgentSkills\\registry\\skills\\related-work-writing"
+                                                       },
+                                                       {
+                                                           "name":  "yyh211-deep-reading-analyst",
+                                                           "target":  "D:\\AgentSkills\\registry\\skills\\yyh211-deep-reading-analyst"
+                                                       }
+                                                   ],
+                           "non_registry_reparse_count":  0,
+                           "non_registry_reparse":  [
+
+                                                    ]
+                       },
+                       {
+                           "agent":  "cc-switch",
+                           "root":  "C:\\Users\\red kite\\.cc-switch\\skills",
+                           "exists":  true,
+                           "registry_controlled_count":  5,
+                           "registry_controlled":  [
+                                                       {
+                                                           "name":  "chart-visualization",
+                                                           "target":  "D:\\AgentSkills\\registry\\skills\\chart-visualization"
+                                                       },
+                                                       {
+                                                           "name":  "literature-review",
+                                                           "target":  "D:\\AgentSkills\\registry\\skills\\literature-review"
+                                                       },
+                                                       {
+                                                           "name":  "rebuttal-writing",
+                                                           "target":  "D:\\AgentSkills\\registry\\skills\\rebuttal-writing"
+                                                       },
+                                                       {
+                                                           "name":  "related-work-writing",
+                                                           "target":  "D:\\AgentSkills\\registry\\skills\\related-work-writing"
+                                                       },
+                                                       {
+                                                           "name":  "yyh211-deep-reading-analyst",
+                                                           "target":  "D:\\AgentSkills\\registry\\skills\\yyh211-deep-reading-analyst"
+                                                       }
+                                                   ],
+                           "non_registry_reparse_count":  0,
+                           "non_registry_reparse":  [
+
+                                                    ]
+                       },
+                       {
+                           "agent":  "user-codex",
+                           "root":  "C:\\Users\\red kite\\.codex\\skills",
+                           "exists":  true,
+                           "registry_controlled_count":  0,
+                           "registry_controlled":  [
+
+                                                   ],
+                           "non_registry_reparse_count":  15,
+                           "non_registry_reparse":  [
+                                                        {
+                                                            "name":  "chart-visualization",
+                                                            "target":  "C:\\Users\\red kite\\.cc-switch\\skills\\chart-visualization",
+                                                            "path":  "C:\\Users\\red kite\\.codex\\skills\\chart-visualization"
+                                                        },
+                                                        {
+                                                            "name":  "k-dense-ai-scientific-critical-thinking",
+                                                            "target":  "C:\\Users\\red kite\\.cc-switch\\skills\\k-dense-ai-scientific-critical-thinking",
+                                                            "path":  "C:\\Users\\red kite\\.codex\\skills\\k-dense-ai-scientific-critical-thinking"
+                                                        },
+                                                        {
+                                                            "name":  "literature-review",
+                                                            "target":  "C:\\Users\\red kite\\.cc-switch\\skills\\literature-review",
+                                                            "path":  "C:\\Users\\red kite\\.codex\\skills\\literature-review"
+                                                        },
+                                                        {
+                                                            "name":  "nature-academic-search",
+                                                            "target":  "C:\\Users\\red kite\\.cc-switch\\skills\\nature-academic-search",
+                                                            "path":  "C:\\Users\\red kite\\.codex\\skills\\nature-academic-search"
+                                                        },
+                                                        {
+                                                            "name":  "nature-citation",
+                                                            "target":  "C:\\Users\\red kite\\.cc-switch\\skills\\nature-citation",
+                                                            "path":  "C:\\Users\\red kite\\.codex\\skills\\nature-citation"
+                                                        },
+                                                        {
+                                                            "name":  "nature-data",
+                                                            "target":  "C:\\Users\\red kite\\.cc-switch\\skills\\nature-data",
+                                                            "path":  "C:\\Users\\red kite\\.codex\\skills\\nature-data"
+                                                        },
+                                                        {
+                                                            "name":  "nature-figure",
+                                                            "target":  "C:\\Users\\red kite\\.cc-switch\\skills\\nature-figure",
+                                                            "path":  "C:\\Users\\red kite\\.codex\\skills\\nature-figure"
+                                                        },
+                                                        {
+                                                            "name":  "nature-paper2ppt",
+                                                            "target":  "C:\\Users\\red kite\\.cc-switch\\skills\\nature-paper2ppt",
+                                                            "path":  "C:\\Users\\red kite\\.codex\\skills\\nature-paper2ppt"
+                                                        },
+                                                        {
+                                                            "name":  "nature-polishing",
+                                                            "target":  "C:\\Users\\red kite\\.cc-switch\\skills\\nature-polishing",
+                                                            "path":  "C:\\Users\\red kite\\.codex\\skills\\nature-polishing"
+                                                        },
+                                                        {
+                                                            "name":  "nature-reader",
+                                                            "target":  "C:\\Users\\red kite\\.cc-switch\\skills\\nature-reader",
+                                                            "path":  "C:\\Users\\red kite\\.codex\\skills\\nature-reader"
+                                                        },
+                                                        {
+                                                            "name":  "nature-response",
+                                                            "target":  "C:\\Users\\red kite\\.cc-switch\\skills\\nature-response",
+                                                            "path":  "C:\\Users\\red kite\\.codex\\skills\\nature-response"
+                                                        },
+                                                        {
+                                                            "name":  "nature-writing",
+                                                            "target":  "C:\\Users\\red kite\\.cc-switch\\skills\\nature-writing",
+                                                            "path":  "C:\\Users\\red kite\\.codex\\skills\\nature-writing"
+                                                        },
+                                                        {
+                                                            "name":  "rebuttal-writing",
+                                                            "target":  "C:\\Users\\red kite\\.cc-switch\\skills\\rebuttal-writing",
+                                                            "path":  "C:\\Users\\red kite\\.codex\\skills\\rebuttal-writing"
+                                                        },
+                                                        {
+                                                            "name":  "related-work-writing",
+                                                            "target":  "C:\\Users\\red kite\\.cc-switch\\skills\\related-work-writing",
+                                                            "path":  "C:\\Users\\red kite\\.codex\\skills\\related-work-writing"
+                                                        },
+                                                        {
+                                                            "name":  "yyh211-deep-reading-analyst",
+                                                            "target":  "C:\\Users\\red kite\\.cc-switch\\skills\\yyh211-deep-reading-analyst",
+                                                            "path":  "C:\\Users\\red kite\\.codex\\skills\\yyh211-deep-reading-analyst"
+                                                        }
+                                                    ]
+                       },
+                       {
+                           "agent":  "gemini",
+                           "root":  "C:\\Users\\red kite\\.gemini\\config\\skills",
+                           "exists":  true,
+                           "registry_controlled_count":  5,
+                           "registry_controlled":  [
+                                                       {
+                                                           "name":  "chart-visualization",
+                                                           "target":  "D:\\AgentSkills\\registry\\skills\\chart-visualization"
+                                                       },
+                                                       {
+                                                           "name":  "literature-review",
+                                                           "target":  "D:\\AgentSkills\\registry\\skills\\literature-review"
+                                                       },
+                                                       {
+                                                           "name":  "rebuttal-writing",
+                                                           "target":  "D:\\AgentSkills\\registry\\skills\\rebuttal-writing"
+                                                       },
+                                                       {
+                                                           "name":  "related-work-writing",
+                                                           "target":  "D:\\AgentSkills\\registry\\skills\\related-work-writing"
+                                                       },
+                                                       {
+                                                           "name":  "yyh211-deep-reading-analyst",
+                                                           "target":  "D:\\AgentSkills\\registry\\skills\\yyh211-deep-reading-analyst"
+                                                       }
+                                                   ],
+                           "non_registry_reparse_count":  0,
+                           "non_registry_reparse":  [
+
+                                                    ]
+                       },
+                       {
+                           "agent":  "antigravity",
+                           "root":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills",
+                           "exists":  true,
+                           "registry_controlled_count":  4,
+                           "registry_controlled":  [
+                                                       {
+                                                           "name":  "chart-visualization",
+                                                           "target":  "D:\\AgentSkills\\registry\\skills\\chart-visualization"
+                                                       },
+                                                       {
+                                                           "name":  "literature-review",
+                                                           "target":  "D:\\AgentSkills\\registry\\skills\\literature-review"
+                                                       },
+                                                       {
+                                                           "name":  "rebuttal-writing",
+                                                           "target":  "D:\\AgentSkills\\registry\\skills\\rebuttal-writing"
+                                                       },
+                                                       {
+                                                           "name":  "related-work-writing",
+                                                           "target":  "D:\\AgentSkills\\registry\\skills\\related-work-writing"
+                                                       }
+                                                   ],
+                           "non_registry_reparse_count":  36,
+                           "non_registry_reparse":  [
+                                                        {
+                                                            "name":  "advanced-evaluation",
+                                                            "target":  "C:\\Users\\red kite\\.agents\\skills\\advanced-evaluation",
+                                                            "path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\advanced-evaluation"
+                                                        },
+                                                        {
+                                                            "name":  "algorithmic-art",
+                                                            "target":  "C:\\Users\\red kite\\.agents\\skills\\algorithmic-art",
+                                                            "path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\algorithmic-art"
+                                                        },
+                                                        {
+                                                            "name":  "baoyu-article-illustrator",
+                                                            "target":  "C:\\Users\\red kite\\.agents\\skills\\baoyu-article-illustrator",
+                                                            "path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\baoyu-article-illustrator"
+                                                        },
+                                                        {
+                                                            "name":  "baoyu-comic",
+                                                            "target":  "C:\\Users\\red kite\\.agents\\skills\\baoyu-comic",
+                                                            "path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\baoyu-comic"
+                                                        },
+                                                        {
+                                                            "name":  "baoyu-compress-image",
+                                                            "target":  "C:\\Users\\red kite\\.agents\\skills\\baoyu-compress-image",
+                                                            "path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\baoyu-compress-image"
+                                                        },
+                                                        {
+                                                            "name":  "baoyu-cover-image",
+                                                            "target":  "C:\\Users\\red kite\\.agents\\skills\\baoyu-cover-image",
+                                                            "path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\baoyu-cover-image"
+                                                        },
+                                                        {
+                                                            "name":  "baoyu-danger-gemini-web",
+                                                            "target":  "C:\\Users\\red kite\\.agents\\skills\\baoyu-danger-gemini-web",
+                                                            "path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\baoyu-danger-gemini-web"
+                                                        },
+                                                        {
+                                                            "name":  "baoyu-danger-x-to-markdown",
+                                                            "target":  "C:\\Users\\red kite\\.agents\\skills\\baoyu-danger-x-to-markdown",
+                                                            "path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\baoyu-danger-x-to-markdown"
+                                                        },
+                                                        {
+                                                            "name":  "baoyu-diagram",
+                                                            "target":  "C:\\Users\\red kite\\.agents\\skills\\baoyu-diagram",
+                                                            "path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\baoyu-diagram"
+                                                        },
+                                                        {
+                                                            "name":  "baoyu-format-markdown",
+                                                            "target":  "C:\\Users\\red kite\\.agents\\skills\\baoyu-format-markdown",
+                                                            "path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\baoyu-format-markdown"
+                                                        },
+                                                        {
+                                                            "name":  "baoyu-image-cards",
+                                                            "target":  "C:\\Users\\red kite\\.agents\\skills\\baoyu-image-cards",
+                                                            "path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\baoyu-image-cards"
+                                                        },
+                                                        {
+                                                            "name":  "baoyu-image-gen",
+                                                            "target":  "C:\\Users\\red kite\\.agents\\skills\\baoyu-image-gen",
+                                                            "path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\baoyu-image-gen"
+                                                        },
+                                                        {
+                                                            "name":  "baoyu-imagine",
+                                                            "target":  "C:\\Users\\red kite\\.agents\\skills\\baoyu-imagine",
+                                                            "path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\baoyu-imagine"
+                                                        },
+                                                        {
+                                                            "name":  "baoyu-infographic",
+                                                            "target":  "C:\\Users\\red kite\\.agents\\skills\\baoyu-infographic",
+                                                            "path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\baoyu-infographic"
+                                                        },
+                                                        {
+                                                            "name":  "baoyu-markdown-to-html",
+                                                            "target":  "C:\\Users\\red kite\\.agents\\skills\\baoyu-markdown-to-html",
+                                                            "path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\baoyu-markdown-to-html"
+                                                        },
+                                                        {
+                                                            "name":  "baoyu-post-to-wechat",
+                                                            "target":  "C:\\Users\\red kite\\.agents\\skills\\baoyu-post-to-wechat",
+                                                            "path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\baoyu-post-to-wechat"
+                                                        },
+                                                        {
+                                                            "name":  "baoyu-post-to-weibo",
+                                                            "target":  "C:\\Users\\red kite\\.agents\\skills\\baoyu-post-to-weibo",
+                                                            "path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\baoyu-post-to-weibo"
+                                                        },
+                                                        {
+                                                            "name":  "baoyu-post-to-x",
+                                                            "target":  "C:\\Users\\red kite\\.agents\\skills\\baoyu-post-to-x",
+                                                            "path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\baoyu-post-to-x"
+                                                        },
+                                                        {
+                                                            "name":  "baoyu-slide-deck",
+                                                            "target":  "C:\\Users\\red kite\\.agents\\skills\\baoyu-slide-deck",
+                                                            "path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\baoyu-slide-deck"
+                                                        },
+                                                        {
+                                                            "name":  "baoyu-translate",
+                                                            "target":  "C:\\Users\\red kite\\.agents\\skills\\baoyu-translate",
+                                                            "path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\baoyu-translate"
+                                                        },
+                                                        {
+                                                            "name":  "baoyu-url-to-markdown",
+                                                            "target":  "C:\\Users\\red kite\\.agents\\skills\\baoyu-url-to-markdown",
+                                                            "path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\baoyu-url-to-markdown"
+                                                        },
+                                                        {
+                                                            "name":  "baoyu-wechat-summary",
+                                                            "target":  "C:\\Users\\red kite\\.agents\\skills\\baoyu-wechat-summary",
+                                                            "path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\baoyu-wechat-summary"
+                                                        },
+                                                        {
+                                                            "name":  "baoyu-xhs-images",
+                                                            "target":  "C:\\Users\\red kite\\.agents\\skills\\baoyu-xhs-images",
+                                                            "path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\baoyu-xhs-images"
+                                                        },
+                                                        {
+                                                            "name":  "baoyu-youtube-transcript",
+                                                            "target":  "C:\\Users\\red kite\\.agents\\skills\\baoyu-youtube-transcript",
+                                                            "path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\baoyu-youtube-transcript"
+                                                        },
+                                                        {
+                                                            "name":  "bdi-mental-states",
+                                                            "target":  "C:\\Users\\red kite\\.agents\\skills\\bdi-mental-states",
+                                                            "path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\bdi-mental-states"
+                                                        },
+                                                        {
+                                                            "name":  "k-dense-ai-scientific-critical-thinking",
+                                                            "target":  "C:\\Users\\red kite\\.agents\\skills\\k-dense-ai-scientific-critical-thinking",
+                                                            "path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\k-dense-ai-scientific-critical-thinking"
+                                                        },
+                                                        {
+                                                            "name":  "nature-academic-search",
+                                                            "target":  "C:\\Users\\red kite\\.agents\\skills\\nature-academic-search",
+                                                            "path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\nature-academic-search"
+                                                        },
+                                                        {
+                                                            "name":  "nature-citation",
+                                                            "target":  "C:\\Users\\red kite\\.agents\\skills\\nature-citation",
+                                                            "path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\nature-citation"
+                                                        },
+                                                        {
+                                                            "name":  "nature-data",
+                                                            "target":  "C:\\Users\\red kite\\.agents\\skills\\nature-data",
+                                                            "path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\nature-data"
+                                                        },
+                                                        {
+                                                            "name":  "nature-figure",
+                                                            "target":  "C:\\Users\\red kite\\.agents\\skills\\nature-figure",
+                                                            "path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\nature-figure"
+                                                        },
+                                                        {
+                                                            "name":  "nature-paper2ppt",
+                                                            "target":  "C:\\Users\\red kite\\.agents\\skills\\nature-paper2ppt",
+                                                            "path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\nature-paper2ppt"
+                                                        },
+                                                        {
+                                                            "name":  "nature-polishing",
+                                                            "target":  "C:\\Users\\red kite\\.agents\\skills\\nature-polishing",
+                                                            "path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\nature-polishing"
+                                                        },
+                                                        {
+                                                            "name":  "nature-reader",
+                                                            "target":  "C:\\Users\\red kite\\.agents\\skills\\nature-reader",
+                                                            "path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\nature-reader"
+                                                        },
+                                                        {
+                                                            "name":  "nature-response",
+                                                            "target":  "C:\\Users\\red kite\\.agents\\skills\\nature-response",
+                                                            "path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\nature-response"
+                                                        },
+                                                        {
+                                                            "name":  "nature-writing",
+                                                            "target":  "C:\\Users\\red kite\\.agents\\skills\\nature-writing",
+                                                            "path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\nature-writing"
+                                                        },
+                                                        {
+                                                            "name":  "yyh211-deep-reading-analyst",
+                                                            "target":  "C:\\Users\\red kite\\.agents\\skills\\yyh211-deep-reading-analyst",
+                                                            "path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\yyh211-deep-reading-analyst"
+                                                        }
+                                                    ]
+                       }
+                   ],
+    "link_hash_audit":  [
+                            {
+                                "agent":  "codex",
+                                "skill":  "chart-visualization",
+                                "path":  "D:\\CodexHome\\.codex\\skills\\chart-visualization",
+                                "target":  "D:\\AgentSkills\\registry\\skills\\chart-visualization",
+                                "hash_match":  true,
+                                "target_hash":  "52da2785a5cc68ca9bc72998ae6a71dc1054a7e88ed86f8048aecf3db643e6c5",
+                                "locked_hash":  "52da2785a5cc68ca9bc72998ae6a71dc1054a7e88ed86f8048aecf3db643e6c5"
+                            },
+                            {
+                                "agent":  "codex",
+                                "skill":  "literature-review",
+                                "path":  "D:\\CodexHome\\.codex\\skills\\literature-review",
+                                "target":  "D:\\AgentSkills\\registry\\skills\\literature-review",
+                                "hash_match":  true,
+                                "target_hash":  "24dbf67661934b574e64f7387f7dae6152fe1ab90e6f62036a996aa09420e2f3",
+                                "locked_hash":  "24dbf67661934b574e64f7387f7dae6152fe1ab90e6f62036a996aa09420e2f3"
+                            },
+                            {
+                                "agent":  "codex",
+                                "skill":  "rebuttal-writing",
+                                "path":  "D:\\CodexHome\\.codex\\skills\\rebuttal-writing",
+                                "target":  "D:\\AgentSkills\\registry\\skills\\rebuttal-writing",
+                                "hash_match":  true,
+                                "target_hash":  "ffeeaa277e80ec636b90a43a4a581be6074f6d60b6bb8f2507f8988aefa71005",
+                                "locked_hash":  "ffeeaa277e80ec636b90a43a4a581be6074f6d60b6bb8f2507f8988aefa71005"
+                            },
+                            {
+                                "agent":  "codex",
+                                "skill":  "related-work-writing",
+                                "path":  "D:\\CodexHome\\.codex\\skills\\related-work-writing",
+                                "target":  "D:\\AgentSkills\\registry\\skills\\related-work-writing",
+                                "hash_match":  true,
+                                "target_hash":  "bff16c8f498ba73e971ceaf51a094cf54b4fc754f7a6fa06256abb06152f2983",
+                                "locked_hash":  "bff16c8f498ba73e971ceaf51a094cf54b4fc754f7a6fa06256abb06152f2983"
+                            },
+                            {
+                                "agent":  "agents",
+                                "skill":  "chart-visualization",
+                                "path":  "C:\\Users\\red kite\\.agents\\skills\\chart-visualization",
+                                "target":  "D:\\AgentSkills\\registry\\skills\\chart-visualization",
+                                "hash_match":  true,
+                                "target_hash":  "52da2785a5cc68ca9bc72998ae6a71dc1054a7e88ed86f8048aecf3db643e6c5",
+                                "locked_hash":  "52da2785a5cc68ca9bc72998ae6a71dc1054a7e88ed86f8048aecf3db643e6c5"
+                            },
+                            {
+                                "agent":  "agents",
+                                "skill":  "literature-review",
+                                "path":  "C:\\Users\\red kite\\.agents\\skills\\literature-review",
+                                "target":  "D:\\AgentSkills\\registry\\skills\\literature-review",
+                                "hash_match":  true,
+                                "target_hash":  "24dbf67661934b574e64f7387f7dae6152fe1ab90e6f62036a996aa09420e2f3",
+                                "locked_hash":  "24dbf67661934b574e64f7387f7dae6152fe1ab90e6f62036a996aa09420e2f3"
+                            },
+                            {
+                                "agent":  "agents",
+                                "skill":  "rebuttal-writing",
+                                "path":  "C:\\Users\\red kite\\.agents\\skills\\rebuttal-writing",
+                                "target":  "D:\\AgentSkills\\registry\\skills\\rebuttal-writing",
+                                "hash_match":  true,
+                                "target_hash":  "ffeeaa277e80ec636b90a43a4a581be6074f6d60b6bb8f2507f8988aefa71005",
+                                "locked_hash":  "ffeeaa277e80ec636b90a43a4a581be6074f6d60b6bb8f2507f8988aefa71005"
+                            },
+                            {
+                                "agent":  "agents",
+                                "skill":  "related-work-writing",
+                                "path":  "C:\\Users\\red kite\\.agents\\skills\\related-work-writing",
+                                "target":  "D:\\AgentSkills\\registry\\skills\\related-work-writing",
+                                "hash_match":  true,
+                                "target_hash":  "bff16c8f498ba73e971ceaf51a094cf54b4fc754f7a6fa06256abb06152f2983",
+                                "locked_hash":  "bff16c8f498ba73e971ceaf51a094cf54b4fc754f7a6fa06256abb06152f2983"
+                            },
+                            {
+                                "agent":  "agents",
+                                "skill":  "yyh211-deep-reading-analyst",
+                                "path":  "C:\\Users\\red kite\\.agents\\skills\\yyh211-deep-reading-analyst",
+                                "target":  "D:\\AgentSkills\\registry\\skills\\yyh211-deep-reading-analyst",
+                                "hash_match":  true,
+                                "target_hash":  "a4617d459d44b1f99265ee43cd479ca903c942f0c9eb518c69bae9fc3aa75c5b",
+                                "locked_hash":  "a4617d459d44b1f99265ee43cd479ca903c942f0c9eb518c69bae9fc3aa75c5b"
+                            },
+                            {
+                                "agent":  "cc-switch",
+                                "skill":  "chart-visualization",
+                                "path":  "C:\\Users\\red kite\\.cc-switch\\skills\\chart-visualization",
+                                "target":  "D:\\AgentSkills\\registry\\skills\\chart-visualization",
+                                "hash_match":  true,
+                                "target_hash":  "52da2785a5cc68ca9bc72998ae6a71dc1054a7e88ed86f8048aecf3db643e6c5",
+                                "locked_hash":  "52da2785a5cc68ca9bc72998ae6a71dc1054a7e88ed86f8048aecf3db643e6c5"
+                            },
+                            {
+                                "agent":  "cc-switch",
+                                "skill":  "literature-review",
+                                "path":  "C:\\Users\\red kite\\.cc-switch\\skills\\literature-review",
+                                "target":  "D:\\AgentSkills\\registry\\skills\\literature-review",
+                                "hash_match":  true,
+                                "target_hash":  "24dbf67661934b574e64f7387f7dae6152fe1ab90e6f62036a996aa09420e2f3",
+                                "locked_hash":  "24dbf67661934b574e64f7387f7dae6152fe1ab90e6f62036a996aa09420e2f3"
+                            },
+                            {
+                                "agent":  "cc-switch",
+                                "skill":  "rebuttal-writing",
+                                "path":  "C:\\Users\\red kite\\.cc-switch\\skills\\rebuttal-writing",
+                                "target":  "D:\\AgentSkills\\registry\\skills\\rebuttal-writing",
+                                "hash_match":  true,
+                                "target_hash":  "ffeeaa277e80ec636b90a43a4a581be6074f6d60b6bb8f2507f8988aefa71005",
+                                "locked_hash":  "ffeeaa277e80ec636b90a43a4a581be6074f6d60b6bb8f2507f8988aefa71005"
+                            },
+                            {
+                                "agent":  "cc-switch",
+                                "skill":  "related-work-writing",
+                                "path":  "C:\\Users\\red kite\\.cc-switch\\skills\\related-work-writing",
+                                "target":  "D:\\AgentSkills\\registry\\skills\\related-work-writing",
+                                "hash_match":  true,
+                                "target_hash":  "bff16c8f498ba73e971ceaf51a094cf54b4fc754f7a6fa06256abb06152f2983",
+                                "locked_hash":  "bff16c8f498ba73e971ceaf51a094cf54b4fc754f7a6fa06256abb06152f2983"
+                            },
+                            {
+                                "agent":  "cc-switch",
+                                "skill":  "yyh211-deep-reading-analyst",
+                                "path":  "C:\\Users\\red kite\\.cc-switch\\skills\\yyh211-deep-reading-analyst",
+                                "target":  "D:\\AgentSkills\\registry\\skills\\yyh211-deep-reading-analyst",
+                                "hash_match":  true,
+                                "target_hash":  "a4617d459d44b1f99265ee43cd479ca903c942f0c9eb518c69bae9fc3aa75c5b",
+                                "locked_hash":  "a4617d459d44b1f99265ee43cd479ca903c942f0c9eb518c69bae9fc3aa75c5b"
+                            },
+                            {
+                                "agent":  "gemini",
+                                "skill":  "chart-visualization",
+                                "path":  "C:\\Users\\red kite\\.gemini\\config\\skills\\chart-visualization",
+                                "target":  "D:\\AgentSkills\\registry\\skills\\chart-visualization",
+                                "hash_match":  true,
+                                "target_hash":  "52da2785a5cc68ca9bc72998ae6a71dc1054a7e88ed86f8048aecf3db643e6c5",
+                                "locked_hash":  "52da2785a5cc68ca9bc72998ae6a71dc1054a7e88ed86f8048aecf3db643e6c5"
+                            },
+                            {
+                                "agent":  "gemini",
+                                "skill":  "literature-review",
+                                "path":  "C:\\Users\\red kite\\.gemini\\config\\skills\\literature-review",
+                                "target":  "D:\\AgentSkills\\registry\\skills\\literature-review",
+                                "hash_match":  true,
+                                "target_hash":  "24dbf67661934b574e64f7387f7dae6152fe1ab90e6f62036a996aa09420e2f3",
+                                "locked_hash":  "24dbf67661934b574e64f7387f7dae6152fe1ab90e6f62036a996aa09420e2f3"
+                            },
+                            {
+                                "agent":  "gemini",
+                                "skill":  "rebuttal-writing",
+                                "path":  "C:\\Users\\red kite\\.gemini\\config\\skills\\rebuttal-writing",
+                                "target":  "D:\\AgentSkills\\registry\\skills\\rebuttal-writing",
+                                "hash_match":  true,
+                                "target_hash":  "ffeeaa277e80ec636b90a43a4a581be6074f6d60b6bb8f2507f8988aefa71005",
+                                "locked_hash":  "ffeeaa277e80ec636b90a43a4a581be6074f6d60b6bb8f2507f8988aefa71005"
+                            },
+                            {
+                                "agent":  "gemini",
+                                "skill":  "related-work-writing",
+                                "path":  "C:\\Users\\red kite\\.gemini\\config\\skills\\related-work-writing",
+                                "target":  "D:\\AgentSkills\\registry\\skills\\related-work-writing",
+                                "hash_match":  true,
+                                "target_hash":  "bff16c8f498ba73e971ceaf51a094cf54b4fc754f7a6fa06256abb06152f2983",
+                                "locked_hash":  "bff16c8f498ba73e971ceaf51a094cf54b4fc754f7a6fa06256abb06152f2983"
+                            },
+                            {
+                                "agent":  "gemini",
+                                "skill":  "yyh211-deep-reading-analyst",
+                                "path":  "C:\\Users\\red kite\\.gemini\\config\\skills\\yyh211-deep-reading-analyst",
+                                "target":  "D:\\AgentSkills\\registry\\skills\\yyh211-deep-reading-analyst",
+                                "hash_match":  true,
+                                "target_hash":  "a4617d459d44b1f99265ee43cd479ca903c942f0c9eb518c69bae9fc3aa75c5b",
+                                "locked_hash":  "a4617d459d44b1f99265ee43cd479ca903c942f0c9eb518c69bae9fc3aa75c5b"
+                            },
+                            {
+                                "agent":  "antigravity",
+                                "skill":  "chart-visualization",
+                                "path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\chart-visualization",
+                                "target":  "D:\\AgentSkills\\registry\\skills\\chart-visualization",
+                                "hash_match":  true,
+                                "target_hash":  "52da2785a5cc68ca9bc72998ae6a71dc1054a7e88ed86f8048aecf3db643e6c5",
+                                "locked_hash":  "52da2785a5cc68ca9bc72998ae6a71dc1054a7e88ed86f8048aecf3db643e6c5"
+                            },
+                            {
+                                "agent":  "antigravity",
+                                "skill":  "literature-review",
+                                "path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\literature-review",
+                                "target":  "D:\\AgentSkills\\registry\\skills\\literature-review",
+                                "hash_match":  true,
+                                "target_hash":  "24dbf67661934b574e64f7387f7dae6152fe1ab90e6f62036a996aa09420e2f3",
+                                "locked_hash":  "24dbf67661934b574e64f7387f7dae6152fe1ab90e6f62036a996aa09420e2f3"
+                            },
+                            {
+                                "agent":  "antigravity",
+                                "skill":  "rebuttal-writing",
+                                "path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\rebuttal-writing",
+                                "target":  "D:\\AgentSkills\\registry\\skills\\rebuttal-writing",
+                                "hash_match":  true,
+                                "target_hash":  "ffeeaa277e80ec636b90a43a4a581be6074f6d60b6bb8f2507f8988aefa71005",
+                                "locked_hash":  "ffeeaa277e80ec636b90a43a4a581be6074f6d60b6bb8f2507f8988aefa71005"
+                            },
+                            {
+                                "agent":  "antigravity",
+                                "skill":  "related-work-writing",
+                                "path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\related-work-writing",
+                                "target":  "D:\\AgentSkills\\registry\\skills\\related-work-writing",
+                                "hash_match":  true,
+                                "target_hash":  "bff16c8f498ba73e971ceaf51a094cf54b4fc754f7a6fa06256abb06152f2983",
+                                "locked_hash":  "bff16c8f498ba73e971ceaf51a094cf54b4fc754f7a6fa06256abb06152f2983"
+                            }
+                        ],
+    "backup_audit":  [
+                         {
+                             "skill":  "chart-visualization",
+                             "agent":  "codex",
+                             "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\codex\\chart-visualization-20260707-214555",
+                             "backup_exists":  true
+                         },
+                         {
+                             "skill":  "literature-review",
+                             "agent":  "codex",
+                             "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\codex\\literature-review-20260707-214555",
+                             "backup_exists":  true
+                         },
+                         {
+                             "skill":  "rebuttal-writing",
+                             "agent":  "codex",
+                             "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\codex\\rebuttal-writing-20260707-214555",
+                             "backup_exists":  true
+                         },
+                         {
+                             "skill":  "related-work-writing",
+                             "agent":  "codex",
+                             "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\codex\\related-work-writing-20260707-214555",
+                             "backup_exists":  true
+                         },
+                         {
+                             "skill":  "chart-visualization",
+                             "agent":  "gemini",
+                             "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\gemini\\chart-visualization-20260707-214555",
+                             "backup_exists":  true
+                         },
+                         {
+                             "skill":  "yyh211-deep-reading-analyst",
+                             "agent":  "gemini",
+                             "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\gemini\\yyh211-deep-reading-analyst-20260707-214555",
+                             "backup_exists":  true
+                         },
+                         {
+                             "skill":  "literature-review",
+                             "agent":  "gemini",
+                             "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\gemini\\literature-review-20260707-214555",
+                             "backup_exists":  true
+                         },
+                         {
+                             "skill":  "rebuttal-writing",
+                             "agent":  "gemini",
+                             "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\gemini\\rebuttal-writing-20260707-214556",
+                             "backup_exists":  true
+                         },
+                         {
+                             "skill":  "related-work-writing",
+                             "agent":  "gemini",
+                             "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\gemini\\related-work-writing-20260707-214556",
+                             "backup_exists":  true
+                         },
+                         {
+                             "skill":  "chart-visualization",
+                             "agent":  "cc-switch",
+                             "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\cc-switch\\chart-visualization-20260707-214556",
+                             "backup_exists":  true
+                         },
+                         {
+                             "skill":  "yyh211-deep-reading-analyst",
+                             "agent":  "cc-switch",
+                             "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\cc-switch\\yyh211-deep-reading-analyst-20260707-214556",
+                             "backup_exists":  true
+                         },
+                         {
+                             "skill":  "literature-review",
+                             "agent":  "cc-switch",
+                             "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\cc-switch\\literature-review-20260707-214556",
+                             "backup_exists":  true
+                         },
+                         {
+                             "skill":  "rebuttal-writing",
+                             "agent":  "cc-switch",
+                             "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\cc-switch\\rebuttal-writing-20260707-214556",
+                             "backup_exists":  true
+                         },
+                         {
+                             "skill":  "related-work-writing",
+                             "agent":  "cc-switch",
+                             "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\cc-switch\\related-work-writing-20260707-214556",
+                             "backup_exists":  true
+                         },
+                         {
+                             "skill":  "chart-visualization",
+                             "agent":  "agents",
+                             "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\agents\\chart-visualization-20260707-214556",
+                             "backup_exists":  true
+                         },
+                         {
+                             "skill":  "yyh211-deep-reading-analyst",
+                             "agent":  "agents",
+                             "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\agents\\yyh211-deep-reading-analyst-20260707-214557",
+                             "backup_exists":  true
+                         },
+                         {
+                             "skill":  "literature-review",
+                             "agent":  "agents",
+                             "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\agents\\literature-review-20260707-214557",
+                             "backup_exists":  true
+                         },
+                         {
+                             "skill":  "rebuttal-writing",
+                             "agent":  "agents",
+                             "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\agents\\rebuttal-writing-20260707-214557",
+                             "backup_exists":  true
+                         },
+                         {
+                             "skill":  "related-work-writing",
+                             "agent":  "agents",
+                             "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\agents\\related-work-writing-20260707-214557",
+                             "backup_exists":  true
+                         }
+                     ],
+    "registry_hash_audit":  [
+                                {
+                                    "skill":  "chart-visualization",
+                                    "matches":  true,
+                                    "current_hash":  "52da2785a5cc68ca9bc72998ae6a71dc1054a7e88ed86f8048aecf3db643e6c5",
+                                    "locked_hash":  "52da2785a5cc68ca9bc72998ae6a71dc1054a7e88ed86f8048aecf3db643e6c5"
+                                },
+                                {
+                                    "skill":  "k-dense-ai-scientific-critical-thinking",
+                                    "matches":  true,
+                                    "current_hash":  "16530ca98c0750a3b1e57668d6497c9dc90b5bc4abeec7916b73bee560618fe5",
+                                    "locked_hash":  "16530ca98c0750a3b1e57668d6497c9dc90b5bc4abeec7916b73bee560618fe5"
+                                },
+                                {
+                                    "skill":  "literature-review",
+                                    "matches":  true,
+                                    "current_hash":  "24dbf67661934b574e64f7387f7dae6152fe1ab90e6f62036a996aa09420e2f3",
+                                    "locked_hash":  "24dbf67661934b574e64f7387f7dae6152fe1ab90e6f62036a996aa09420e2f3"
+                                },
+                                {
+                                    "skill":  "nature-citation",
+                                    "matches":  true,
+                                    "current_hash":  "69ac9853b1272e8d1871fcdd61dd71f7187311459647775c58d72520b68bb19e",
+                                    "locked_hash":  "69ac9853b1272e8d1871fcdd61dd71f7187311459647775c58d72520b68bb19e"
+                                },
+                                {
+                                    "skill":  "nature-data",
+                                    "matches":  true,
+                                    "current_hash":  "e8537df60deb2944e4b94c9567d1589b2c888265680a707fd7d88fbfd7556fbb",
+                                    "locked_hash":  "e8537df60deb2944e4b94c9567d1589b2c888265680a707fd7d88fbfd7556fbb"
+                                },
+                                {
+                                    "skill":  "nature-figure",
+                                    "matches":  true,
+                                    "current_hash":  "e146e733a76153ac8c12c31f80fe1bae7ba630400af20afc80934fdeee0676b1",
+                                    "locked_hash":  "e146e733a76153ac8c12c31f80fe1bae7ba630400af20afc80934fdeee0676b1"
+                                },
+                                {
+                                    "skill":  "nature-paper2ppt",
+                                    "matches":  true,
+                                    "current_hash":  "eea4596ebd25fbabac271c8dcef6a04742343c1b95f5a5dec728868c58f605fb",
+                                    "locked_hash":  "eea4596ebd25fbabac271c8dcef6a04742343c1b95f5a5dec728868c58f605fb"
+                                },
+                                {
+                                    "skill":  "nature-polishing",
+                                    "matches":  true,
+                                    "current_hash":  "3731518dc3ebf162df42171c0091a8cc1923b9809f16383be5c0816ac19a9f62",
+                                    "locked_hash":  "3731518dc3ebf162df42171c0091a8cc1923b9809f16383be5c0816ac19a9f62"
+                                },
+                                {
+                                    "skill":  "nature-reader",
+                                    "matches":  true,
+                                    "current_hash":  "49d780bd43de051c20a2a6b890ecba3e8c1b162b9f6712de9ad425b0ebe39f06",
+                                    "locked_hash":  "49d780bd43de051c20a2a6b890ecba3e8c1b162b9f6712de9ad425b0ebe39f06"
+                                },
+                                {
+                                    "skill":  "nature-response",
+                                    "matches":  true,
+                                    "current_hash":  "b352de0a0f58b8994c8478793110148371de9a342a9419463806b1a4c94e9bce",
+                                    "locked_hash":  "b352de0a0f58b8994c8478793110148371de9a342a9419463806b1a4c94e9bce"
+                                },
+                                {
+                                    "skill":  "nature-writing",
+                                    "matches":  true,
+                                    "current_hash":  "5370b8a2884c209b36c8e04c76bcf32f99ed2a8a54e840524c27369bfed52716",
+                                    "locked_hash":  "5370b8a2884c209b36c8e04c76bcf32f99ed2a8a54e840524c27369bfed52716"
+                                },
+                                {
+                                    "skill":  "rebuttal-writing",
+                                    "matches":  true,
+                                    "current_hash":  "ffeeaa277e80ec636b90a43a4a581be6074f6d60b6bb8f2507f8988aefa71005",
+                                    "locked_hash":  "ffeeaa277e80ec636b90a43a4a581be6074f6d60b6bb8f2507f8988aefa71005"
+                                },
+                                {
+                                    "skill":  "related-work-writing",
+                                    "matches":  true,
+                                    "current_hash":  "bff16c8f498ba73e971ceaf51a094cf54b4fc754f7a6fa06256abb06152f2983",
+                                    "locked_hash":  "bff16c8f498ba73e971ceaf51a094cf54b4fc754f7a6fa06256abb06152f2983"
+                                },
+                                {
+                                    "skill":  "yyh211-deep-reading-analyst",
+                                    "matches":  true,
+                                    "current_hash":  "a4617d459d44b1f99265ee43cd479ca903c942f0c9eb518c69bae9fc3aa75c5b",
+                                    "locked_hash":  "a4617d459d44b1f99265ee43cd479ca903c942f0c9eb518c69bae9fc3aa75c5b"
+                                }
+                            ]
+}

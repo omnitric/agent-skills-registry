@@ -1,0 +1,112 @@
+﻿{
+    "generated_at":  "2026-07-08T00:25:00+08:00",
+    "title":  "Unified Skill Registry Final Status",
+    "conclusion":  "Phase 6E and final active-target audit passed. Registry is consistent; selected high-value skills are centralized; large application-scale bundles are external records; remaining archive candidates are classified but untouched.",
+    "registry":  {
+                     "skill_count":  30,
+                     "manifest_count":  30,
+                     "lock_entry_count":  30,
+                     "missing_lock_count":  0,
+                     "missing_manifest_count":  0,
+                     "lock_hash_mismatch_count":  0,
+                     "manifest_hash_mismatch_count":  0,
+                     "manifest_publish_targets_nonempty_count":  0,
+                     "lock_publish_targets_nonempty_count":  0,
+                     "risk_counts":  [
+                                         {
+                                             "risk":  "review_required",
+                                             "count":  10
+                                         },
+                                         {
+                                             "risk":  "accept",
+                                             "count":  20
+                                         }
+                                     ]
+                 },
+    "active_targets":  {
+                           "historical_publish_status_records":  26,
+                           "live_registry_controlled_targets":  23,
+                           "live_hash_mismatch_count":  0,
+                           "live_missing_count":  0,
+                           "backup_missing_count":  0,
+                           "rollback_or_sandbox_removed_records":  3,
+                           "note":  "Missing/non-registry-controlled counts in raw active-target audit are rollback/sandbox removal records, not live publication failures."
+                       },
+    "external_projects":  [
+                              {
+                                  "name":  "paper-framework-figure-studio-pro",
+                                  "decision":  "keep_external_method_source_not_registry_skill",
+                                  "registry_imported":  false,
+                                  "active_root_modified":  false,
+                                  "file_count":  4178,
+                                  "script_file_count":  30
+                              },
+                              {
+                                  "name":  "ppt-master",
+                                  "decision":  "keep_external_workflow_system_not_registry_skill",
+                                  "registry_imported":  false,
+                                  "active_root_modified":  false,
+                                  "file_count":  12157,
+                                  "script_file_count":  125
+                              }
+                          ],
+    "backlog":  {
+                    "phase5_unique_skill_count":  72,
+                    "phase5_final_class_counts":  [
+                                                      {
+                                                          "class":  "archive-candidate",
+                                                          "count":  51
+                                                      },
+                                                      {
+                                                          "class":  "import-candidate",
+                                                          "count":  1
+                                                      },
+                                                      {
+                                                          "class":  "import-candidate-needs-light-review",
+                                                          "count":  4
+                                                      },
+                                                      {
+                                                          "class":  "keep-external",
+                                                          "count":  1
+                                                      },
+                                                      {
+                                                          "class":  "keep-system",
+                                                          "count":  1
+                                                      },
+                                                      {
+                                                          "class":  "review-required",
+                                                          "count":  14
+                                                      }
+                                                  ],
+                    "phase5_priority_counts":  [
+                                                   {
+                                                       "priority":  "P0",
+                                                       "count":  2
+                                                   },
+                                                   {
+                                                       "priority":  "P1",
+                                                       "count":  5
+                                                   },
+                                                   {
+                                                       "priority":  "P2",
+                                                       "count":  14
+                                                   },
+                                                   {
+                                                       "priority":  "P3",
+                                                       "count":  51
+                                                   }
+                                               ],
+                    "archive_candidates_left_untouched":  51,
+                    "review_required_large_bundles_resolved_as_external":  [
+                                                                               "paper-framework-figure-studio-pro",
+                                                                               "ppt-master"
+                                                                           ],
+                    "note":  "P3 archive candidates are intentionally not deleted or converted in this run; they remain a recoverable backlog, not a registry consistency failure."
+                },
+    "reports":  {
+                    "phase6e_validation":  "D:\\AgentSkills\\registry\\reports\\phase6e-post-isolation-validation-2026-07-08.json",
+                    "active_target_audit":  "D:\\AgentSkills\\registry\\reports\\phase7-active-target-audit-2026-07-08.json",
+                    "lock_normalization":  "D:\\AgentSkills\\registry\\reports\\phase6e-lock-publish-target-normalization-2026-07-08.json",
+                    "large_bundle_isolation":  "D:\\AgentSkills\\registry\\reports\\phase6e-large-bundle-isolation-2026-07-07.md"
+                }
+}

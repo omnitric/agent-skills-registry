@@ -1,0 +1,36 @@
+﻿{
+    "name":  "diagram-to-image",
+    "registry_path":  "D:\\AgentSkills\\registry\\skills\\diagram-to-image",
+    "canonical_source_path":  "D:\\CodexHome\\.codex\\skills\\sugarforever-01coder-agent-skills-diagram-to-image",
+    "selected_at":  "2026-07-07",
+    "selection_reason":  "Phase 6 P2 first-batch review; imported into registry unpublished without modifying active roots.",
+    "status":  "phase6_imported_unpublished_script_reviewed",
+    "publish_targets":  [
+
+                        ],
+    "allow_implicit_invocation":  false,
+    "categories":  [
+                       "phase6-p2"
+                   ],
+    "update_policy":  "manual-only",
+    "risk":  {
+                 "level":  "accept",
+                 "has_scripts":  true,
+                 "script_file_count":  1,
+                 "script_files":  [
+                                      "scripts\\table_to_image.py"
+                                  ],
+                 "requires_manual_review":  false,
+                 "review_note":  "Single local table image script; no shell/network/credential/destructive/write risk hits in script scan. Mermaid conversion depends on external CLI by user command, no auto publish."
+             },
+    "description":  "Convert Mermaid diagrams and Markdown tables to images (PNG/SVG) for platforms that don\u0027t support rich formatting. Use when user asks to \"convert to image\", \"export as PNG\", \"make this an image\", or has content for X/Twitter that needs visual exports.",
+    "hashes":  {
+                   "skill_md_sha256":  "4dc3ccedad459179dd772ed4e538d175cbb6a405b2f7413ffe18f4ce9590512c",
+                   "directory_tree_sha256":  "1efa8e7f7b5a226e24f2148c31b97c1147f8c1656475ae66b8acabe193cbc692",
+                   "file_count":  2,
+                   "total_bytes":  14196
+               },
+    "publish_status":  {
+
+                       }
+}

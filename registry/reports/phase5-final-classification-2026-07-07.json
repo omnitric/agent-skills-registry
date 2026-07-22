@@ -1,0 +1,1221 @@
+﻿{
+    "generated_at":  "2026-07-07T21:56:22",
+    "source_inventory":  "D:\\AgentSkills\\registry\\reports\\phase5-nonregistry-inventory-2026-07-07.json",
+    "unique_skill_count":  72,
+    "final_class_counts":  [
+                               {
+                                   "class":  "archive-candidate",
+                                   "count":  51
+                               },
+                               {
+                                   "class":  "import-candidate",
+                                   "count":  1
+                               },
+                               {
+                                   "class":  "import-candidate-needs-light-review",
+                                   "count":  4
+                               },
+                               {
+                                   "class":  "keep-external",
+                                   "count":  1
+                               },
+                               {
+                                   "class":  "keep-system",
+                                   "count":  1
+                               },
+                               {
+                                   "class":  "review-required",
+                                   "count":  14
+                               }
+                           ],
+    "priority_counts":  [
+                            {
+                                "priority":  "P0",
+                                "count":  2
+                            },
+                            {
+                                "priority":  "P1",
+                                "count":  5
+                            },
+                            {
+                                "priority":  "P2",
+                                "count":  14
+                            },
+                            {
+                                "priority":  "P3",
+                                "count":  51
+                            }
+                        ],
+    "items":  [
+                  {
+                      "skill":  ".system",
+                      "final_class":  "keep-system",
+                      "priority":  "P0",
+                      "reason":  "Codex system skill folder; not a personal registry skill",
+                      "preliminary_class":  "archive-candidate",
+                      "agents":  [
+                                     "codex"
+                                 ],
+                      "primary_path":  "D:\\CodexHome\\.codex\\skills\\.system",
+                      "has_skill_md":  false,
+                      "description":  "",
+                      "file_count":  50,
+                      "script_file_count":  14,
+                      "risk_hit_file_count":  32
+                  },
+                  {
+                      "skill":  "_backup_nature_skills_20260514_185535",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "backup/snapshot variant; canonical skill already exists or should be handled separately",
+                      "preliminary_class":  "archive-candidate",
+                      "agents":  [
+                                     "codex"
+                                 ],
+                      "primary_path":  "D:\\CodexHome\\.codex\\skills\\_backup_nature_skills_20260514_185535",
+                      "has_skill_md":  false,
+                      "description":  "",
+                      "file_count":  11,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  6
+                  },
+                  {
+                      "skill":  "_backup_pdf_playwright_20260514_191227",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "backup/snapshot variant; canonical skill already exists or should be handled separately",
+                      "preliminary_class":  "archive-candidate",
+                      "agents":  [
+                                     "codex"
+                                 ],
+                      "primary_path":  "D:\\CodexHome\\.codex\\skills\\_backup_pdf_playwright_20260514_191227",
+                      "has_skill_md":  false,
+                      "description":  "",
+                      "file_count":  13,
+                      "script_file_count":  1,
+                      "risk_hit_file_count":  6
+                  },
+                  {
+                      "skill":  "academic-paper",
+                      "final_class":  "review-required",
+                      "priority":  "P2",
+                      "reason":  "scripts or multiple risk hits require manual inspection",
+                      "preliminary_class":  "review-required",
+                      "agents":  [
+                                     "agents"
+                                 ],
+                      "primary_path":  "C:\\Users\\red kite\\.agents\\skills\\academic-paper",
+                      "has_skill_md":  true,
+                      "description":  "\"12-agent academic paper writing pipeline. 10 modes (full/plan/outline/revision/revision-coach/abstract/lit-review/format-convert/citation-check/disclosure). 6 paper types, 5 citation formats, bilingual abstracts, LaTeX/DOCX-via-Pandoc/PDF output. Style Calibration + Writing Quality Check + Anti-Patterns with IRON RULE markers. Triggers: write paper, academic paper, guide my paper, parse reviews, AI disclosure, 寫論文, 學術論文, 引導我寫論文, 審查意見.\"",
+                      "file_count":  114,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  59
+                  },
+                  {
+                      "skill":  "academic-paper-reviewer",
+                      "final_class":  "review-required",
+                      "priority":  "P2",
+                      "reason":  "scripts or multiple risk hits require manual inspection",
+                      "preliminary_class":  "review-required",
+                      "agents":  [
+                                     "agents"
+                                 ],
+                      "primary_path":  "C:\\Users\\red kite\\.agents\\skills\\academic-paper-reviewer",
+                      "has_skill_md":  true,
+                      "description":  "\"Multi-perspective academic paper review with dynamic reviewer personas. Simulates 5 independent reviewers (EIC + 3 peer reviewers + Devil\u0027s Advocate) with field-specific expertise. Supports full review, re-review (verification), quick assessment, methodology focus, Socratic guided, and calibration modes. Triggers on: review paper, peer review, manuscript review, referee report, review my paper, critique paper, simulate review, editorial review, calibrate reviewer, reviewer calibration, measure reviewer accuracy.\"",
+                      "file_count":  80,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  44
+                  },
+                  {
+                      "skill":  "academic-pipeline",
+                      "final_class":  "review-required",
+                      "priority":  "P2",
+                      "reason":  "scripts or multiple risk hits require manual inspection",
+                      "preliminary_class":  "review-required",
+                      "agents":  [
+                                     "agents"
+                                 ],
+                      "primary_path":  "C:\\Users\\red kite\\.agents\\skills\\academic-pipeline",
+                      "has_skill_md":  true,
+                      "description":  "\"Orchestrator for the full academic research pipeline: research -\u003e write -\u003e integrity check -\u003e review -\u003e revise -\u003e re-review -\u003e re-revise -\u003e final integrity check -\u003e finalize. Coordinates deep-research, academic-paper, and academic-paper-reviewer into a seamless 10-stage workflow with mandatory integrity verification, two-stage peer review, and reproducible quality gates. Triggers on: academic pipeline, research to paper, full paper workflow, paper pipeline, end-to-end paper, research-to-publication, complete paper workflow.\"",
+                      "file_count":  84,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  51
+                  },
+                  {
+                      "skill":  "advanced-evaluation",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "missing SKILL.md or resolved source path; likely stale/broken link or container folder",
+                      "preliminary_class":  "archive-candidate",
+                      "agents":  [
+                                     "antigravity"
+                                 ],
+                      "primary_path":  null,
+                      "has_skill_md":  false,
+                      "description":  "",
+                      "file_count":  0,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  0
+                  },
+                  {
+                      "skill":  "ai-research-writing",
+                      "final_class":  "import-candidate-needs-light-review",
+                      "priority":  "P1",
+                      "reason":  "documentation-only or low-hit skill; review trigger scope before import",
+                      "preliminary_class":  "import-candidate-needs-review",
+                      "agents":  [
+                                     "codex",
+                                     "gemini"
+                                 ],
+                      "primary_path":  "D:\\CodexHome\\.codex\\skills\\ai-research-writing",
+                      "has_skill_md":  true,
+                      "description":  "Use when the user asks for AI research paper writing help, including Chinese-English academic translation, LaTeX polishing, Chinese paper polishing, shortening/expanding, logic checks, removing AI-like wording, figure/table captions, experiment analysis, architecture figure prompts, or reviewer-style manuscript critique. Derived from Leey21/awesome-ai-research-writing.",
+                      "file_count":  2,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  1
+                  },
+                  {
+                      "skill":  "algorithmic-art",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "missing SKILL.md or resolved source path; likely stale/broken link or container folder",
+                      "preliminary_class":  "archive-candidate",
+                      "agents":  [
+                                     "antigravity"
+                                 ],
+                      "primary_path":  null,
+                      "has_skill_md":  false,
+                      "description":  "",
+                      "file_count":  0,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  0
+                  },
+                  {
+                      "skill":  "baoyu-article-illustrator",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "missing SKILL.md or resolved source path; likely stale/broken link or container folder",
+                      "preliminary_class":  "archive-candidate",
+                      "agents":  [
+                                     "antigravity"
+                                 ],
+                      "primary_path":  null,
+                      "has_skill_md":  false,
+                      "description":  "",
+                      "file_count":  0,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  0
+                  },
+                  {
+                      "skill":  "baoyu-comic",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "missing SKILL.md or resolved source path; likely stale/broken link or container folder",
+                      "preliminary_class":  "archive-candidate",
+                      "agents":  [
+                                     "antigravity"
+                                 ],
+                      "primary_path":  null,
+                      "has_skill_md":  false,
+                      "description":  "",
+                      "file_count":  0,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  0
+                  },
+                  {
+                      "skill":  "baoyu-compress-image",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "missing SKILL.md or resolved source path; likely stale/broken link or container folder",
+                      "preliminary_class":  "archive-candidate",
+                      "agents":  [
+                                     "antigravity"
+                                 ],
+                      "primary_path":  null,
+                      "has_skill_md":  false,
+                      "description":  "",
+                      "file_count":  0,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  0
+                  },
+                  {
+                      "skill":  "baoyu-cover-image",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "missing SKILL.md or resolved source path; likely stale/broken link or container folder",
+                      "preliminary_class":  "archive-candidate",
+                      "agents":  [
+                                     "antigravity"
+                                 ],
+                      "primary_path":  null,
+                      "has_skill_md":  false,
+                      "description":  "",
+                      "file_count":  0,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  0
+                  },
+                  {
+                      "skill":  "baoyu-danger-gemini-web",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "missing SKILL.md or resolved source path; likely stale/broken link or container folder",
+                      "preliminary_class":  "archive-candidate",
+                      "agents":  [
+                                     "antigravity"
+                                 ],
+                      "primary_path":  null,
+                      "has_skill_md":  false,
+                      "description":  "",
+                      "file_count":  0,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  0
+                  },
+                  {
+                      "skill":  "baoyu-danger-x-to-markdown",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "missing SKILL.md or resolved source path; likely stale/broken link or container folder",
+                      "preliminary_class":  "archive-candidate",
+                      "agents":  [
+                                     "antigravity"
+                                 ],
+                      "primary_path":  null,
+                      "has_skill_md":  false,
+                      "description":  "",
+                      "file_count":  0,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  0
+                  },
+                  {
+                      "skill":  "baoyu-diagram",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "missing SKILL.md or resolved source path; likely stale/broken link or container folder",
+                      "preliminary_class":  "archive-candidate",
+                      "agents":  [
+                                     "antigravity"
+                                 ],
+                      "primary_path":  null,
+                      "has_skill_md":  false,
+                      "description":  "",
+                      "file_count":  0,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  0
+                  },
+                  {
+                      "skill":  "baoyu-format-markdown",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "missing SKILL.md or resolved source path; likely stale/broken link or container folder",
+                      "preliminary_class":  "archive-candidate",
+                      "agents":  [
+                                     "antigravity"
+                                 ],
+                      "primary_path":  null,
+                      "has_skill_md":  false,
+                      "description":  "",
+                      "file_count":  0,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  0
+                  },
+                  {
+                      "skill":  "baoyu-image-cards",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "missing SKILL.md or resolved source path; likely stale/broken link or container folder",
+                      "preliminary_class":  "archive-candidate",
+                      "agents":  [
+                                     "antigravity"
+                                 ],
+                      "primary_path":  null,
+                      "has_skill_md":  false,
+                      "description":  "",
+                      "file_count":  0,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  0
+                  },
+                  {
+                      "skill":  "baoyu-image-gen",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "missing SKILL.md or resolved source path; likely stale/broken link or container folder",
+                      "preliminary_class":  "archive-candidate",
+                      "agents":  [
+                                     "antigravity"
+                                 ],
+                      "primary_path":  null,
+                      "has_skill_md":  false,
+                      "description":  "",
+                      "file_count":  0,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  0
+                  },
+                  {
+                      "skill":  "baoyu-imagine",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "missing SKILL.md or resolved source path; likely stale/broken link or container folder",
+                      "preliminary_class":  "archive-candidate",
+                      "agents":  [
+                                     "antigravity"
+                                 ],
+                      "primary_path":  null,
+                      "has_skill_md":  false,
+                      "description":  "",
+                      "file_count":  0,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  0
+                  },
+                  {
+                      "skill":  "baoyu-infographic",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "missing SKILL.md or resolved source path; likely stale/broken link or container folder",
+                      "preliminary_class":  "archive-candidate",
+                      "agents":  [
+                                     "antigravity"
+                                 ],
+                      "primary_path":  null,
+                      "has_skill_md":  false,
+                      "description":  "",
+                      "file_count":  0,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  0
+                  },
+                  {
+                      "skill":  "baoyu-markdown-to-html",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "missing SKILL.md or resolved source path; likely stale/broken link or container folder",
+                      "preliminary_class":  "archive-candidate",
+                      "agents":  [
+                                     "antigravity"
+                                 ],
+                      "primary_path":  null,
+                      "has_skill_md":  false,
+                      "description":  "",
+                      "file_count":  0,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  0
+                  },
+                  {
+                      "skill":  "baoyu-post-to-wechat",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "missing SKILL.md or resolved source path; likely stale/broken link or container folder",
+                      "preliminary_class":  "archive-candidate",
+                      "agents":  [
+                                     "antigravity"
+                                 ],
+                      "primary_path":  null,
+                      "has_skill_md":  false,
+                      "description":  "",
+                      "file_count":  0,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  0
+                  },
+                  {
+                      "skill":  "baoyu-post-to-weibo",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "missing SKILL.md or resolved source path; likely stale/broken link or container folder",
+                      "preliminary_class":  "archive-candidate",
+                      "agents":  [
+                                     "antigravity"
+                                 ],
+                      "primary_path":  null,
+                      "has_skill_md":  false,
+                      "description":  "",
+                      "file_count":  0,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  0
+                  },
+                  {
+                      "skill":  "baoyu-post-to-x",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "missing SKILL.md or resolved source path; likely stale/broken link or container folder",
+                      "preliminary_class":  "archive-candidate",
+                      "agents":  [
+                                     "antigravity"
+                                 ],
+                      "primary_path":  null,
+                      "has_skill_md":  false,
+                      "description":  "",
+                      "file_count":  0,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  0
+                  },
+                  {
+                      "skill":  "baoyu-slide-deck",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "missing SKILL.md or resolved source path; likely stale/broken link or container folder",
+                      "preliminary_class":  "archive-candidate",
+                      "agents":  [
+                                     "antigravity"
+                                 ],
+                      "primary_path":  null,
+                      "has_skill_md":  false,
+                      "description":  "",
+                      "file_count":  0,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  0
+                  },
+                  {
+                      "skill":  "baoyu-translate",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "missing SKILL.md or resolved source path; likely stale/broken link or container folder",
+                      "preliminary_class":  "archive-candidate",
+                      "agents":  [
+                                     "antigravity"
+                                 ],
+                      "primary_path":  null,
+                      "has_skill_md":  false,
+                      "description":  "",
+                      "file_count":  0,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  0
+                  },
+                  {
+                      "skill":  "baoyu-url-to-markdown",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "missing SKILL.md or resolved source path; likely stale/broken link or container folder",
+                      "preliminary_class":  "archive-candidate",
+                      "agents":  [
+                                     "antigravity"
+                                 ],
+                      "primary_path":  null,
+                      "has_skill_md":  false,
+                      "description":  "",
+                      "file_count":  0,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  0
+                  },
+                  {
+                      "skill":  "baoyu-wechat-summary",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "missing SKILL.md or resolved source path; likely stale/broken link or container folder",
+                      "preliminary_class":  "archive-candidate",
+                      "agents":  [
+                                     "antigravity"
+                                 ],
+                      "primary_path":  null,
+                      "has_skill_md":  false,
+                      "description":  "",
+                      "file_count":  0,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  0
+                  },
+                  {
+                      "skill":  "baoyu-xhs-images",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "missing SKILL.md or resolved source path; likely stale/broken link or container folder",
+                      "preliminary_class":  "archive-candidate",
+                      "agents":  [
+                                     "antigravity"
+                                 ],
+                      "primary_path":  null,
+                      "has_skill_md":  false,
+                      "description":  "",
+                      "file_count":  0,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  0
+                  },
+                  {
+                      "skill":  "baoyu-youtube-transcript",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "missing SKILL.md or resolved source path; likely stale/broken link or container folder",
+                      "preliminary_class":  "archive-candidate",
+                      "agents":  [
+                                     "antigravity"
+                                 ],
+                      "primary_path":  null,
+                      "has_skill_md":  false,
+                      "description":  "",
+                      "file_count":  0,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  0
+                  },
+                  {
+                      "skill":  "bdi-mental-states",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "missing SKILL.md or resolved source path; likely stale/broken link or container folder",
+                      "preliminary_class":  "archive-candidate",
+                      "agents":  [
+                                     "antigravity"
+                                 ],
+                      "primary_path":  null,
+                      "has_skill_md":  false,
+                      "description":  "",
+                      "file_count":  0,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  0
+                  },
+                  {
+                      "skill":  "bytedance-deer-flow-find-skills",
+                      "final_class":  "review-required",
+                      "priority":  "P2",
+                      "reason":  "scripts or multiple risk hits require manual inspection",
+                      "preliminary_class":  "import-candidate-needs-review",
+                      "agents":  [
+                                     "codex",
+                                     "gemini"
+                                 ],
+                      "primary_path":  "D:\\CodexHome\\.codex\\skills\\bytedance-deer-flow-find-skills",
+                      "has_skill_md":  true,
+                      "description":  "Helps users discover and install agent skills when they ask questions like \"how do I do X\", \"find a skill for X\", \"is there a skill that can...\", or express interest in extending capabilities. This skill should be used when the user is looking for functionality that might exist as an installable skill.",
+                      "file_count":  2,
+                      "script_file_count":  1,
+                      "risk_hit_file_count":  1
+                  },
+                  {
+                      "skill":  "code-review-quality",
+                      "final_class":  "import-candidate-needs-light-review",
+                      "priority":  "P1",
+                      "reason":  "documentation-only or low-hit skill; review trigger scope before import",
+                      "preliminary_class":  "import-candidate-needs-review",
+                      "agents":  [
+                                     "codex",
+                                     "gemini"
+                                 ],
+                      "primary_path":  "D:\\CodexHome\\.codex\\skills\\code-review-quality",
+                      "has_skill_md":  true,
+                      "description":  "\"Conduct context-driven code reviews focusing on quality, testability, and maintainability. Use when reviewing code, providing feedback, or establishing review practices.\"",
+                      "file_count":  3,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  1
+                  },
+                  {
+                      "skill":  "codex-primary-runtime",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "missing SKILL.md or resolved source path; likely stale/broken link or container folder",
+                      "preliminary_class":  "archive-candidate",
+                      "agents":  [
+                                     "codex"
+                                 ],
+                      "primary_path":  "D:\\CodexHome\\.codex\\skills\\codex-primary-runtime",
+                      "has_skill_md":  false,
+                      "description":  "",
+                      "file_count":  0,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  0
+                  },
+                  {
+                      "skill":  "deep-research",
+                      "final_class":  "review-required",
+                      "priority":  "P2",
+                      "reason":  "scripts or multiple risk hits require manual inspection",
+                      "preliminary_class":  "review-required",
+                      "agents":  [
+                                     "codex",
+                                     "agents",
+                                     "gemini"
+                                 ],
+                      "primary_path":  "D:\\CodexHome\\.codex\\skills\\deep-research",
+                      "has_skill_md":  true,
+                      "description":  "Use when the user needs multi-source research with citation tracking, evidence persistence, and structured report generation. Triggers on \"deep research\", \"comprehensive analysis\", \"research report\", \"compare X vs Y\", \"analyze trends\", or \"state of the art\". Not for simple lookups, debugging, or questions answerable with 1-2 searches.",
+                      "file_count":  25,
+                      "script_file_count":  10,
+                      "risk_hit_file_count":  15
+                  },
+                  {
+                      "skill":  "hatch-pet",
+                      "final_class":  "review-required",
+                      "priority":  "P2",
+                      "reason":  "scripts or multiple risk hits require manual inspection",
+                      "preliminary_class":  "review-required",
+                      "agents":  [
+                                     "codex",
+                                     "gemini"
+                                 ],
+                      "primary_path":  "D:\\CodexHome\\.codex\\skills\\hatch-pet",
+                      "has_skill_md":  true,
+                      "description":  "Create, repair, validate, preview, and package Codex-compatible animated pet spritesheets from character art, screenshots, generated images, or visual references. Use when a user wants to hatch a Codex pet, create a custom animated pet, or build a built-in pet asset with an 8x9 atlas, transparent unused cells, row-by-row animation prompts, QA contact sheets, preview videos, and pet.json packaging. This skill composes the installed $imagegen system skill for visual generation and uses bundled scripts for deterministic spritesheet assembly.",
+                      "file_count":  21,
+                      "script_file_count":  15,
+                      "risk_hit_file_count":  12
+                  },
+                  {
+                      "skill":  "image-refiner",
+                      "final_class":  "import-candidate",
+                      "priority":  "P1",
+                      "reason":  "standalone SKILL.md with no scripts or risk hits",
+                      "preliminary_class":  "import-candidate",
+                      "agents":  [
+                                     "gemini",
+                                     "antigravity"
+                                 ],
+                      "primary_path":  "C:\\Users\\red kite\\.gemini\\config\\skills\\image-refiner",
+                      "has_skill_md":  true,
+                      "description":  "此技能启用 AI 制图的自动验证和自我迭代功能。",
+                      "file_count":  1,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  0
+                  },
+                  {
+                      "skill":  "k-dense-ai-scientific-critical-thinking.bak_20260603_183559",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "backup/snapshot variant; canonical skill already exists or should be handled separately",
+                      "preliminary_class":  "review-required",
+                      "agents":  [
+                                     "codex"
+                                 ],
+                      "primary_path":  "D:\\CodexHome\\.codex\\skills\\k-dense-ai-scientific-critical-thinking.bak_20260603_183559",
+                      "has_skill_md":  true,
+                      "description":  "Evaluate scientific claims and evidence quality. Use for assessing experimental design validity, identifying biases and confounders, applying evidence grading frameworks (GRADE, Cochrane Risk of Bias), or teaching critical analysis. Best for understanding evidence quality, identifying flaws. For formal peer review writing use peer-review.",
+                      "file_count":  9,
+                      "script_file_count":  2,
+                      "risk_hit_file_count":  2
+                  },
+                  {
+                      "skill":  "literature-review.bak_20260603_183559",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "backup/snapshot variant; canonical skill already exists or should be handled separately",
+                      "preliminary_class":  "review-required",
+                      "agents":  [
+                                     "codex"
+                                 ],
+                      "primary_path":  "D:\\CodexHome\\.codex\\skills\\literature-review.bak_20260603_183559",
+                      "has_skill_md":  true,
+                      "description":  "Conduct comprehensive, systematic literature reviews using multiple academic databases (PubMed, arXiv, bioRxiv, Semantic Scholar, etc.). This skill should be used when conducting systematic literature reviews, meta-analyses, research synthesis, or comprehensive literature searches across biomedical, scientific, and technical domains. Creates professionally formatted markdown documents and PDFs with verified citations in multiple citation styles (APA, Nature, Vancouver, etc.).",
+                      "file_count":  7,
+                      "script_file_count":  3,
+                      "risk_hit_file_count":  7
+                  },
+                  {
+                      "skill":  "meleantonio-awesome-econ-ai-stuff-academic-paper-writer",
+                      "final_class":  "import-candidate-needs-light-review",
+                      "priority":  "P1",
+                      "reason":  "documentation-only or low-hit skill; review trigger scope before import",
+                      "preliminary_class":  "import-candidate-needs-review",
+                      "agents":  [
+                                     "codex",
+                                     "gemini"
+                                 ],
+                      "primary_path":  "D:\\CodexHome\\.codex\\skills\\meleantonio-awesome-econ-ai-stuff-academic-paper-writer",
+                      "has_skill_md":  true,
+                      "description":  "Draft economics papers with proper structure and academic style",
+                      "file_count":  2,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  2
+                  },
+                  {
+                      "skill":  "nature-academic-search",
+                      "final_class":  "keep-external",
+                      "priority":  "P0",
+                      "reason":  "external-tool/MCP candidate already isolated; do not import as normal skill",
+                      "preliminary_class":  "keep-external",
+                      "agents":  [
+                                     "codex",
+                                     "agents",
+                                     "cc-switch",
+                                     "user-codex",
+                                     "gemini",
+                                     "antigravity"
+                                 ],
+                      "primary_path":  "D:\\CodexHome\\.codex\\skills\\nature-academic-search",
+                      "has_skill_md":  true,
+                      "description":  "\u003e-",
+                      "file_count":  44,
+                      "script_file_count":  20,
+                      "risk_hit_file_count":  14
+                  },
+                  {
+                      "skill":  "nature-academic-search.bak_20260603_183559",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "backup/snapshot variant; canonical skill already exists or should be handled separately",
+                      "preliminary_class":  "review-required",
+                      "agents":  [
+                                     "codex"
+                                 ],
+                      "primary_path":  "D:\\CodexHome\\.codex\\skills\\nature-academic-search.bak_20260603_183559",
+                      "has_skill_md":  true,
+                      "description":  "\u003e-",
+                      "file_count":  36,
+                      "script_file_count":  15,
+                      "risk_hit_file_count":  14
+                  },
+                  {
+                      "skill":  "nature-academic-search.githubbak_20260603_184758",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "backup/snapshot variant; canonical skill already exists or should be handled separately",
+                      "preliminary_class":  "review-required",
+                      "agents":  [
+                                     "codex"
+                                 ],
+                      "primary_path":  "D:\\CodexHome\\.codex\\skills\\nature-academic-search.githubbak_20260603_184758",
+                      "has_skill_md":  true,
+                      "description":  "\u003e-",
+                      "file_count":  36,
+                      "script_file_count":  15,
+                      "risk_hit_file_count":  14
+                  },
+                  {
+                      "skill":  "nature-citation.bak_20260603_183559",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "backup/snapshot variant; canonical skill already exists or should be handled separately",
+                      "preliminary_class":  "review-required",
+                      "agents":  [
+                                     "codex"
+                                 ],
+                      "primary_path":  "D:\\CodexHome\\.codex\\skills\\nature-citation.bak_20260603_183559",
+                      "has_skill_md":  true,
+                      "description":  "\u003e-",
+                      "file_count":  7,
+                      "script_file_count":  1,
+                      "risk_hit_file_count":  3
+                  },
+                  {
+                      "skill":  "nature-citation.githubbak_20260603_184758",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "backup/snapshot variant; canonical skill already exists or should be handled separately",
+                      "preliminary_class":  "review-required",
+                      "agents":  [
+                                     "codex"
+                                 ],
+                      "primary_path":  "D:\\CodexHome\\.codex\\skills\\nature-citation.githubbak_20260603_184758",
+                      "has_skill_md":  true,
+                      "description":  "\u003e-",
+                      "file_count":  7,
+                      "script_file_count":  1,
+                      "risk_hit_file_count":  3
+                  },
+                  {
+                      "skill":  "nature-data.bak_20260603_183559",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "backup/snapshot variant; canonical skill already exists or should be handled separately",
+                      "preliminary_class":  "import-candidate-needs-review",
+                      "agents":  [
+                                     "codex"
+                                 ],
+                      "primary_path":  "D:\\CodexHome\\.codex\\skills\\nature-data.bak_20260603_183559",
+                      "has_skill_md":  true,
+                      "description":  "\u003e-",
+                      "file_count":  9,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  1
+                  },
+                  {
+                      "skill":  "nature-data.githubbak_20260603_190929",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "backup/snapshot variant; canonical skill already exists or should be handled separately",
+                      "preliminary_class":  "import-candidate-needs-review",
+                      "agents":  [
+                                     "codex"
+                                 ],
+                      "primary_path":  "D:\\CodexHome\\.codex\\skills\\nature-data.githubbak_20260603_190929",
+                      "has_skill_md":  true,
+                      "description":  "\u003e-",
+                      "file_count":  9,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  1
+                  },
+                  {
+                      "skill":  "nature-figure.bak_20260603_183559",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "backup/snapshot variant; canonical skill already exists or should be handled separately",
+                      "preliminary_class":  "import-candidate-needs-review",
+                      "agents":  [
+                                     "codex"
+                                 ],
+                      "primary_path":  "D:\\CodexHome\\.codex\\skills\\nature-figure.bak_20260603_183559",
+                      "has_skill_md":  true,
+                      "description":  "\u003e-",
+                      "file_count":  93,
+                      "script_file_count":  24,
+                      "risk_hit_file_count":  40
+                  },
+                  {
+                      "skill":  "nature-figure.githubbak_20260603_190929",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "backup/snapshot variant; canonical skill already exists or should be handled separately",
+                      "preliminary_class":  "import-candidate-needs-review",
+                      "agents":  [
+                                     "codex"
+                                 ],
+                      "primary_path":  "D:\\CodexHome\\.codex\\skills\\nature-figure.githubbak_20260603_190929",
+                      "has_skill_md":  true,
+                      "description":  "\u003e-",
+                      "file_count":  93,
+                      "script_file_count":  24,
+                      "risk_hit_file_count":  40
+                  },
+                  {
+                      "skill":  "nature-paper2ppt.bak_20260603_183559",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "backup/snapshot variant; canonical skill already exists or should be handled separately",
+                      "preliminary_class":  "import-candidate",
+                      "agents":  [
+                                     "codex"
+                                 ],
+                      "primary_path":  "D:\\CodexHome\\.codex\\skills\\nature-paper2ppt.bak_20260603_183559",
+                      "has_skill_md":  true,
+                      "description":  "Build a complete but efficient Nature-style Chinese PPTX presentation from a scientific paper, preprint, PDF, article text, abstract, figure legends, or reading notes. Use this skill whenever the user asks to make slides/PPT/PPTX for journal club, group meeting, paper sharing, thesis seminar, lab meeting, department report, or academic presentation from a research paper, not only medical papers. It identifies the paper type and argument, selects only the figures needed for the story, writes Chinese slide content and speaker notes, creates the actual .pptx deck, and performs lightweight verification with cross-platform Python tooling by default.",
+                      "file_count":  2,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  0
+                  },
+                  {
+                      "skill":  "nature-paper2ppt.githubbak_20260603_190929",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "backup/snapshot variant; canonical skill already exists or should be handled separately",
+                      "preliminary_class":  "import-candidate",
+                      "agents":  [
+                                     "codex"
+                                 ],
+                      "primary_path":  "D:\\CodexHome\\.codex\\skills\\nature-paper2ppt.githubbak_20260603_190929",
+                      "has_skill_md":  true,
+                      "description":  "Build a complete but efficient Nature-style Chinese PPTX presentation from a scientific paper, preprint, PDF, article text, abstract, figure legends, or reading notes. Use this skill whenever the user asks to make slides/PPT/PPTX for journal club, group meeting, paper sharing, thesis seminar, lab meeting, department report, or academic presentation from a research paper, not only medical papers. It identifies the paper type and argument, selects only the figures needed for the story, writes Chinese slide content and speaker notes, creates the actual .pptx deck, and performs lightweight verification with cross-platform Python tooling by default.",
+                      "file_count":  2,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  0
+                  },
+                  {
+                      "skill":  "nature-polishing.bak_20260603_183559",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "backup/snapshot variant; canonical skill already exists or should be handled separately",
+                      "preliminary_class":  "import-candidate",
+                      "agents":  [
+                                     "codex"
+                                 ],
+                      "primary_path":  "D:\\CodexHome\\.codex\\skills\\nature-polishing.bak_20260603_183559",
+                      "has_skill_md":  true,
+                      "description":  "Polish, restructure, or translate academic prose into Nature-leaning English using writing-strategy principles, curated Nature/Nature Communications article patterns, and phrase-level support from Academic Phrasebank. Use whenever the user asks to polish a manuscript paragraph, abstract, introduction, results, discussion, conclusion, title, methods section, or Chinese academic draft for publication-quality English.",
+                      "file_count":  7,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  0
+                  },
+                  {
+                      "skill":  "nature-polishing.githubbak_20260603_184758",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "backup/snapshot variant; canonical skill already exists or should be handled separately",
+                      "preliminary_class":  "import-candidate",
+                      "agents":  [
+                                     "codex"
+                                 ],
+                      "primary_path":  "D:\\CodexHome\\.codex\\skills\\nature-polishing.githubbak_20260603_184758",
+                      "has_skill_md":  true,
+                      "description":  "Polish, restructure, or translate academic prose into Nature-leaning English using writing-strategy principles, curated Nature/Nature Communications article patterns, and phrase-level support from Academic Phrasebank. Use whenever the user asks to polish a manuscript paragraph, abstract, introduction, results, discussion, conclusion, title, methods section, or Chinese academic draft for publication-quality English.",
+                      "file_count":  7,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  0
+                  },
+                  {
+                      "skill":  "nature-reader.bak_20260603_183559",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "backup/snapshot variant; canonical skill already exists or should be handled separately",
+                      "preliminary_class":  "import-candidate",
+                      "agents":  [
+                                     "codex"
+                                 ],
+                      "primary_path":  "D:\\CodexHome\\.codex\\skills\\nature-reader.bak_20260603_183559",
+                      "has_skill_md":  true,
+                      "description":  "Build full-paper Chinese-English side-by-side, figure/table-aware, source-grounded Markdown readers for journal or conference papers from PDF, DOI, arXiv, publisher HTML, or pasted text. Use whenever the user asks to translate or read a paper, make 中英文对照/原文对照/全文翻译解读, extract figures or tables into the right positions, preserve figure/table placement near relevant prose, or keep exact source anchors for every block. This skill must not degrade into a summary-only output unless the user explicitly asks for a summary.",
+                      "file_count":  5,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  0
+                  },
+                  {
+                      "skill":  "nature-reader.githubbak_20260603_184758",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "backup/snapshot variant; canonical skill already exists or should be handled separately",
+                      "preliminary_class":  "import-candidate",
+                      "agents":  [
+                                     "codex"
+                                 ],
+                      "primary_path":  "D:\\CodexHome\\.codex\\skills\\nature-reader.githubbak_20260603_184758",
+                      "has_skill_md":  true,
+                      "description":  "Build full-paper Chinese-English side-by-side, figure/table-aware, source-grounded Markdown readers for journal or conference papers from PDF, DOI, arXiv, publisher HTML, or pasted text. Use whenever the user asks to translate or read a paper, make 中英文对照/原文对照/全文翻译解读, extract figures or tables into the right positions, preserve figure/table placement near relevant prose, or keep exact source anchors for every block. This skill must not degrade into a summary-only output unless the user explicitly asks for a summary.",
+                      "file_count":  5,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  0
+                  },
+                  {
+                      "skill":  "nature-response.bak_20260603_183559",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "backup/snapshot variant; canonical skill already exists or should be handled separately",
+                      "preliminary_class":  "import-candidate-needs-review",
+                      "agents":  [
+                                     "codex"
+                                 ],
+                      "primary_path":  "D:\\CodexHome\\.codex\\skills\\nature-response.bak_20260603_183559",
+                      "has_skill_md":  true,
+                      "description":  "\u003e-",
+                      "file_count":  21,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  1
+                  },
+                  {
+                      "skill":  "nature-response.githubbak_20260603_184758",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "backup/snapshot variant; canonical skill already exists or should be handled separately",
+                      "preliminary_class":  "import-candidate-needs-review",
+                      "agents":  [
+                                     "codex"
+                                 ],
+                      "primary_path":  "D:\\CodexHome\\.codex\\skills\\nature-response.githubbak_20260603_184758",
+                      "has_skill_md":  true,
+                      "description":  "\u003e-",
+                      "file_count":  21,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  1
+                  },
+                  {
+                      "skill":  "nature-writing.bak_20260603_183559",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "backup/snapshot variant; canonical skill already exists or should be handled separately",
+                      "preliminary_class":  "review-required",
+                      "agents":  [
+                                     "codex"
+                                 ],
+                      "primary_path":  "D:\\CodexHome\\.codex\\skills\\nature-writing.bak_20260603_183559",
+                      "has_skill_md":  true,
+                      "description":  "Draft, restructure, or plan Nature-style manuscript sections from author-provided claims, results, figures, notes, or Chinese drafts. Use when the user wants to write or rebuild an abstract, introduction, results narrative, discussion, conclusion, title, or full manuscript argument rather than only polish finished prose.",
+                      "file_count":  42,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  2
+                  },
+                  {
+                      "skill":  "nature-writing.githubbak_20260603_184758",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "backup/snapshot variant; canonical skill already exists or should be handled separately",
+                      "preliminary_class":  "review-required",
+                      "agents":  [
+                                     "codex"
+                                 ],
+                      "primary_path":  "D:\\CodexHome\\.codex\\skills\\nature-writing.githubbak_20260603_184758",
+                      "has_skill_md":  true,
+                      "description":  "Draft, restructure, or plan Nature-style manuscript sections from author-provided claims, results, figures, notes, or Chinese drafts. Use when the user wants to write or rebuild an abstract, introduction, results narrative, discussion, conclusion, title, or full manuscript argument rather than only polish finished prose.",
+                      "file_count":  42,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  2
+                  },
+                  {
+                      "skill":  "paper-framework-figure-studio-pro",
+                      "final_class":  "review-required",
+                      "priority":  "P2",
+                      "reason":  "scripts or multiple risk hits require manual inspection",
+                      "preliminary_class":  "review-required",
+                      "agents":  [
+                                     "gemini"
+                                 ],
+                      "primary_path":  "C:\\Users\\red kite\\.gemini\\config\\skills\\paper-framework-figure-studio-pro",
+                      "has_skill_md":  true,
+                      "description":  "Use when the user wants a human-in-the-loop workflow for research-paper framework figures, including paper-grounded architecture, pipeline, method, system/data-flow, or mechanism diagrams; S0-S5 candidate generation; image-only S2/S5; prompt-index ID coherence; source-faithful audits; checkpoint recovery; and a terminal human decision boundary after S5.",
+                      "file_count":  4178,
+                      "script_file_count":  30,
+                      "risk_hit_file_count":  2579
+                  },
+                  {
+                      "skill":  "pdf",
+                      "final_class":  "import-candidate-needs-light-review",
+                      "priority":  "P1",
+                      "reason":  "documentation-only or low-hit skill; review trigger scope before import",
+                      "preliminary_class":  "import-candidate-needs-review",
+                      "agents":  [
+                                     "codex",
+                                     "gemini"
+                                 ],
+                      "primary_path":  "D:\\CodexHome\\.codex\\skills\\pdf",
+                      "has_skill_md":  true,
+                      "description":  "\"Use when tasks involve reading, creating, or reviewing PDF files where rendering and layout matter; prefer visual checks by rendering pages (Poppler) and use Python tools such as `reportlab`, `pdfplumber`, and `pypdf` for generation and extraction.\"",
+                      "file_count":  4,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  1
+                  },
+                  {
+                      "skill":  "playwright",
+                      "final_class":  "review-required",
+                      "priority":  "P2",
+                      "reason":  "scripts or multiple risk hits require manual inspection",
+                      "preliminary_class":  "import-candidate-needs-review",
+                      "agents":  [
+                                     "codex",
+                                     "gemini"
+                                 ],
+                      "primary_path":  "D:\\CodexHome\\.codex\\skills\\playwright",
+                      "has_skill_md":  true,
+                      "description":  "\"Use when the task requires automating a real browser from the terminal (navigation, form filling, snapshots, screenshots, data extraction, UI-flow debugging) via `playwright-cli` or the bundled wrapper script.\"",
+                      "file_count":  9,
+                      "script_file_count":  1,
+                      "risk_hit_file_count":  5
+                  },
+                  {
+                      "skill":  "ppt-master",
+                      "final_class":  "review-required",
+                      "priority":  "P2",
+                      "reason":  "scripts or multiple risk hits require manual inspection",
+                      "preliminary_class":  "review-required",
+                      "agents":  [
+                                     "agents"
+                                 ],
+                      "primary_path":  "C:\\Users\\red kite\\.agents\\skills\\ppt-master",
+                      "has_skill_md":  true,
+                      "description":  "\u003e",
+                      "file_count":  12157,
+                      "script_file_count":  125,
+                      "risk_hit_file_count":  11942
+                  },
+                  {
+                      "skill":  "rebuttal-writing.bak_20260603_183559",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "backup/snapshot variant; canonical skill already exists or should be handled separately",
+                      "preliminary_class":  "import-candidate",
+                      "agents":  [
+                                     "codex"
+                                 ],
+                      "primary_path":  "D:\\CodexHome\\.codex\\skills\\rebuttal-writing.bak_20260603_183559",
+                      "has_skill_md":  true,
+                      "description":  "Write point-by-point rebuttals to reviewer comments. Extract concerns from reviews, generate evidence-based responses, and format as a structured rebuttal document. Use after receiving peer review feedback.",
+                      "file_count":  2,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  0
+                  },
+                  {
+                      "skill":  "related-work-writing.bak_20260603_183559",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "backup/snapshot variant; canonical skill already exists or should be handled separately",
+                      "preliminary_class":  "import-candidate",
+                      "agents":  [
+                                     "codex"
+                                 ],
+                      "primary_path":  "D:\\CodexHome\\.codex\\skills\\related-work-writing.bak_20260603_183559",
+                      "has_skill_md":  true,
+                      "description":  "Write Related Work sections that compare and contrast prior work with your approach. Organize by theme, cite broadly, and explain how your work differs. Use when writing or improving the Related Work section of a paper.",
+                      "file_count":  2,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  0
+                  },
+                  {
+                      "skill":  "scipilot-figure-skill",
+                      "final_class":  "review-required",
+                      "priority":  "P2",
+                      "reason":  "scripts or multiple risk hits require manual inspection",
+                      "preliminary_class":  "import-candidate-needs-review",
+                      "agents":  [
+                                     "codex"
+                                 ],
+                      "primary_path":  "D:\\CodexHome\\.codex\\skills\\scipilot-figure-skill",
+                      "has_skill_md":  true,
+                      "description":  "\u003e-",
+                      "file_count":  18,
+                      "script_file_count":  6,
+                      "risk_hit_file_count":  4
+                  },
+                  {
+                      "skill":  "section-polish-pipeline",
+                      "final_class":  "review-required",
+                      "priority":  "P2",
+                      "reason":  "scripts or multiple risk hits require manual inspection",
+                      "preliminary_class":  "review-required",
+                      "agents":  [
+                                     "codex",
+                                     "gemini"
+                                 ],
+                      "primary_path":  "D:\\CodexHome\\.codex\\skills\\section-polish-pipeline",
+                      "has_skill_md":  true,
+                      "description":  "Use when the user wants submission-readiness polishing, de-AI rewriting, evidence-aware refinement, or section-by-section revision of a long Markdown paper. Split chapters/sections/subsections, create a reproducible polish workspace, extract risky claims, check citations, verify claims against evidence, run scientific critique, then reassemble a complete revised Markdown file while preserving headings, formulas, tables, citations, figure placeholders, and references. Coordinates ai-research-writing, nature-polishing, literature-review, related-work-writing, deep-research, deep-reading-analyst when available, scientific-critical-thinking when available, nature-figure, chart-visualization, diagram-to-image, spreadsheets, documents, presentations, and rebuttal-writing where useful.",
+                      "file_count":  15,
+                      "script_file_count":  6,
+                      "risk_hit_file_count":  3
+                  },
+                  {
+                      "skill":  "shared-academic",
+                      "final_class":  "archive-candidate",
+                      "priority":  "P3",
+                      "reason":  "missing SKILL.md or resolved source path; likely stale/broken link or container folder",
+                      "preliminary_class":  "archive-candidate",
+                      "agents":  [
+                                     "agents"
+                                 ],
+                      "primary_path":  "C:\\Users\\red kite\\.agents\\skills\\shared-academic",
+                      "has_skill_md":  false,
+                      "description":  "",
+                      "file_count":  54,
+                      "script_file_count":  0,
+                      "risk_hit_file_count":  41
+                  },
+                  {
+                      "skill":  "storage-analyzer",
+                      "final_class":  "review-required",
+                      "priority":  "P2",
+                      "reason":  "scripts or multiple risk hits require manual inspection",
+                      "preliminary_class":  "review-required",
+                      "agents":  [
+                                     "codex"
+                                 ],
+                      "primary_path":  "D:\\CodexHome\\.codex\\skills\\storage-analyzer",
+                      "has_skill_md":  true,
+                      "description":  "\u003e",
+                      "file_count":  7,
+                      "script_file_count":  3,
+                      "risk_hit_file_count":  5
+                  },
+                  {
+                      "skill":  "sugarforever-01coder-agent-skills-diagram-to-image",
+                      "final_class":  "review-required",
+                      "priority":  "P2",
+                      "reason":  "scripts or multiple risk hits require manual inspection",
+                      "preliminary_class":  "import-candidate-needs-review",
+                      "agents":  [
+                                     "codex",
+                                     "gemini"
+                                 ],
+                      "primary_path":  "D:\\CodexHome\\.codex\\skills\\sugarforever-01coder-agent-skills-diagram-to-image",
+                      "has_skill_md":  true,
+                      "description":  "Convert Mermaid diagrams and Markdown tables to images (PNG/SVG) for platforms that don\u0027t support rich formatting. Use when user asks to \"convert to image\", \"export as PNG\", \"make this an image\", or has content for X/Twitter that needs visual exports.",
+                      "file_count":  2,
+                      "script_file_count":  1,
+                      "risk_hit_file_count":  0
+                  },
+                  {
+                      "skill":  "sworddust-codex-history",
+                      "final_class":  "review-required",
+                      "priority":  "P2",
+                      "reason":  "scripts or multiple risk hits require manual inspection",
+                      "preliminary_class":  "review-required",
+                      "agents":  [
+                                     "codex",
+                                     "gemini"
+                                 ],
+                      "primary_path":  "D:\\CodexHome\\.codex\\skills\\sworddust-codex-history",
+                      "has_skill_md":  true,
+                      "description":  "在 Codex 对话中管理本机历史会话，支持 list、preview、archive、recover、delete，并同步清理 history.jsonl。",
+                      "file_count":  15,
+                      "script_file_count":  5,
+                      "risk_hit_file_count":  4
+                  }
+              ]
+}

@@ -1,0 +1,13 @@
+﻿{
+    "generated_at":  "2026-07-07",
+    "phase":  "nature-citation script review import",
+    "status":  "registry_imported_unpublished_script_reviewed",
+    "registry_path":  "D:\\AgentSkills\\registry\\skills\\nature-citation",
+    "manifest":  "D:\\AgentSkills\\registry\\manifests\\nature-citation.json",
+    "manual_review":  "D:\\AgentSkills\\registry\\reports\\scans\\nature-citation-manual-review-2026-07-07.md",
+    "scan_report":  "D:\\AgentSkills\\registry\\reports\\scans\\nature-citation-scan-after-manual-review-2026-07-07.json",
+    "hash":  "69ac9853b1272e8d1871fcdd61dd71f7187311459647775c58d72520b68bb19e",
+    "scripts":  1,
+    "active_roots_modified":  false,
+    "publish_targets_created":  0
+}

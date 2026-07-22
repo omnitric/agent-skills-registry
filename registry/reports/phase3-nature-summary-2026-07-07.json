@@ -1,0 +1,182 @@
+﻿[
+    {
+        "baseName":  "nature-academic-search",
+        "copies":  8,
+        "activeCopies":  6,
+        "backupLikeCopies":  2,
+        "skillMdVariants":  3,
+        "activeSkillMdVariants":  2,
+        "directoryVariants":  3,
+        "activeDirectoryVariants":  2,
+        "scriptCopies":  8,
+        "roots":  [
+                      "C:\\Users\\red kite\\.agents\\skills",
+                      "C:\\Users\\red kite\\.cc-switch\\skills",
+                      "C:\\Users\\red kite\\.codex\\skills",
+                      "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills",
+                      "C:\\Users\\red kite\\.gemini\\config\\skills",
+                      "D:\\CodexHome\\.codex\\skills"
+                  ],
+        "recommendation":  "diff_before_canonicalize"
+    },
+    {
+        "baseName":  "nature-citation",
+        "copies":  8,
+        "activeCopies":  6,
+        "backupLikeCopies":  2,
+        "skillMdVariants":  3,
+        "activeSkillMdVariants":  2,
+        "directoryVariants":  3,
+        "activeDirectoryVariants":  2,
+        "scriptCopies":  8,
+        "roots":  [
+                      "C:\\Users\\red kite\\.agents\\skills",
+                      "C:\\Users\\red kite\\.cc-switch\\skills",
+                      "C:\\Users\\red kite\\.codex\\skills",
+                      "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills",
+                      "C:\\Users\\red kite\\.gemini\\config\\skills",
+                      "D:\\CodexHome\\.codex\\skills"
+                  ],
+        "recommendation":  "diff_before_canonicalize"
+    },
+    {
+        "baseName":  "nature-data",
+        "copies":  8,
+        "activeCopies":  6,
+        "backupLikeCopies":  2,
+        "skillMdVariants":  3,
+        "activeSkillMdVariants":  2,
+        "directoryVariants":  3,
+        "activeDirectoryVariants":  2,
+        "scriptCopies":  0,
+        "roots":  [
+                      "C:\\Users\\red kite\\.agents\\skills",
+                      "C:\\Users\\red kite\\.cc-switch\\skills",
+                      "C:\\Users\\red kite\\.codex\\skills",
+                      "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills",
+                      "C:\\Users\\red kite\\.gemini\\config\\skills",
+                      "D:\\CodexHome\\.codex\\skills"
+                  ],
+        "recommendation":  "diff_before_canonicalize"
+    },
+    {
+        "baseName":  "nature-figure",
+        "copies":  8,
+        "activeCopies":  6,
+        "backupLikeCopies":  2,
+        "skillMdVariants":  3,
+        "activeSkillMdVariants":  2,
+        "directoryVariants":  3,
+        "activeDirectoryVariants":  2,
+        "scriptCopies":  8,
+        "roots":  [
+                      "C:\\Users\\red kite\\.agents\\skills",
+                      "C:\\Users\\red kite\\.cc-switch\\skills",
+                      "C:\\Users\\red kite\\.codex\\skills",
+                      "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills",
+                      "C:\\Users\\red kite\\.gemini\\config\\skills",
+                      "D:\\CodexHome\\.codex\\skills"
+                  ],
+        "recommendation":  "diff_before_canonicalize"
+    },
+    {
+        "baseName":  "nature-paper2ppt",
+        "copies":  8,
+        "activeCopies":  6,
+        "backupLikeCopies":  2,
+        "skillMdVariants":  3,
+        "activeSkillMdVariants":  2,
+        "directoryVariants":  3,
+        "activeDirectoryVariants":  2,
+        "scriptCopies":  0,
+        "roots":  [
+                      "C:\\Users\\red kite\\.agents\\skills",
+                      "C:\\Users\\red kite\\.cc-switch\\skills",
+                      "C:\\Users\\red kite\\.codex\\skills",
+                      "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills",
+                      "C:\\Users\\red kite\\.gemini\\config\\skills",
+                      "D:\\CodexHome\\.codex\\skills"
+                  ],
+        "recommendation":  "diff_before_canonicalize"
+    },
+    {
+        "baseName":  "nature-polishing",
+        "copies":  8,
+        "activeCopies":  6,
+        "backupLikeCopies":  2,
+        "skillMdVariants":  3,
+        "activeSkillMdVariants":  2,
+        "directoryVariants":  3,
+        "activeDirectoryVariants":  2,
+        "scriptCopies":  0,
+        "roots":  [
+                      "C:\\Users\\red kite\\.agents\\skills",
+                      "C:\\Users\\red kite\\.cc-switch\\skills",
+                      "C:\\Users\\red kite\\.codex\\skills",
+                      "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills",
+                      "C:\\Users\\red kite\\.gemini\\config\\skills",
+                      "D:\\CodexHome\\.codex\\skills"
+                  ],
+        "recommendation":  "diff_before_canonicalize"
+    },
+    {
+        "baseName":  "nature-reader",
+        "copies":  8,
+        "activeCopies":  6,
+        "backupLikeCopies":  2,
+        "skillMdVariants":  3,
+        "activeSkillMdVariants":  2,
+        "directoryVariants":  3,
+        "activeDirectoryVariants":  2,
+        "scriptCopies":  0,
+        "roots":  [
+                      "C:\\Users\\red kite\\.agents\\skills",
+                      "C:\\Users\\red kite\\.cc-switch\\skills",
+                      "C:\\Users\\red kite\\.codex\\skills",
+                      "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills",
+                      "C:\\Users\\red kite\\.gemini\\config\\skills",
+                      "D:\\CodexHome\\.codex\\skills"
+                  ],
+        "recommendation":  "diff_before_canonicalize"
+    },
+    {
+        "baseName":  "nature-response",
+        "copies":  8,
+        "activeCopies":  6,
+        "backupLikeCopies":  2,
+        "skillMdVariants":  3,
+        "activeSkillMdVariants":  2,
+        "directoryVariants":  3,
+        "activeDirectoryVariants":  2,
+        "scriptCopies":  0,
+        "roots":  [
+                      "C:\\Users\\red kite\\.agents\\skills",
+                      "C:\\Users\\red kite\\.cc-switch\\skills",
+                      "C:\\Users\\red kite\\.codex\\skills",
+                      "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills",
+                      "C:\\Users\\red kite\\.gemini\\config\\skills",
+                      "D:\\CodexHome\\.codex\\skills"
+                  ],
+        "recommendation":  "diff_before_canonicalize"
+    },
+    {
+        "baseName":  "nature-writing",
+        "copies":  8,
+        "activeCopies":  6,
+        "backupLikeCopies":  2,
+        "skillMdVariants":  3,
+        "activeSkillMdVariants":  2,
+        "directoryVariants":  3,
+        "activeDirectoryVariants":  2,
+        "scriptCopies":  0,
+        "roots":  [
+                      "C:\\Users\\red kite\\.agents\\skills",
+                      "C:\\Users\\red kite\\.cc-switch\\skills",
+                      "C:\\Users\\red kite\\.codex\\skills",
+                      "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills",
+                      "C:\\Users\\red kite\\.gemini\\config\\skills",
+                      "D:\\CodexHome\\.codex\\skills"
+                  ],
+        "recommendation":  "diff_before_canonicalize"
+    }
+]

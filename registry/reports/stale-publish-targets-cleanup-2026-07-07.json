@@ -1,0 +1,37 @@
+﻿{
+    "generated_at":  "2026-07-07T17:28:04",
+    "action":  "cleared_stale_publish_targets_in_registry_manifests",
+    "scope":  "registry manifest metadata only; no active skill roots changed; publish_status audit history retained",
+    "changes":  [
+                    {
+                        "file":  "D:\\AgentSkills\\registry\\manifests\\rebuttal-writing.json",
+                        "skill":  "rebuttal-writing",
+                        "before":  [
+                                       "codex"
+                                   ],
+                        "after":  [
+
+                                  ]
+                    },
+                    {
+                        "file":  "D:\\AgentSkills\\registry\\manifests\\related-work-writing.json",
+                        "skill":  "related-work-writing",
+                        "before":  [
+                                       "codex"
+                                   ],
+                        "after":  [
+
+                                  ]
+                    },
+                    {
+                        "file":  "D:\\AgentSkills\\registry\\manifests\\yyh211-deep-reading-analyst.json",
+                        "skill":  "yyh211-deep-reading-analyst",
+                        "before":  [
+                                       "codex-sandbox"
+                                   ],
+                        "after":  [
+
+                                  ]
+                    }
+                ]
+}

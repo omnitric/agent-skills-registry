@@ -1,0 +1,143 @@
+﻿{
+    "generated_at":  "2026-07-07",
+    "single_active_variants":  [
+                                   {
+                                       "baseName":  "nature-academic-search",
+                                       "hash":  "1d4ebbb0bb5a",
+                                       "path":  "D:\\CodexHome\\.codex\\skills\\nature-academic-search",
+                                       "root":  "D:\\CodexHome\\.codex\\skills",
+                                       "fileCount":  44,
+                                       "totalBytes":  225099,
+                                       "scripts":  20
+                                   },
+                                   {
+                                       "baseName":  "nature-citation",
+                                       "hash":  "69ac9853b127",
+                                       "path":  "D:\\CodexHome\\.codex\\skills\\nature-citation",
+                                       "root":  "D:\\CodexHome\\.codex\\skills",
+                                       "fileCount":  12,
+                                       "totalBytes":  106786,
+                                       "scripts":  1
+                                   },
+                                   {
+                                       "baseName":  "nature-data",
+                                       "hash":  "e8537df60deb",
+                                       "path":  "D:\\CodexHome\\.codex\\skills\\nature-data",
+                                       "root":  "D:\\CodexHome\\.codex\\skills",
+                                       "fileCount":  13,
+                                       "totalBytes":  46885,
+                                       "scripts":  0
+                                   },
+                                   {
+                                       "baseName":  "nature-figure",
+                                       "hash":  "e146e733a761",
+                                       "path":  "D:\\CodexHome\\.codex\\skills\\nature-figure",
+                                       "root":  "D:\\CodexHome\\.codex\\skills",
+                                       "fileCount":  98,
+                                       "totalBytes":  30758822,
+                                       "scripts":  24
+                                   },
+                                   {
+                                       "baseName":  "nature-paper2ppt",
+                                       "hash":  "eea4596ebd25",
+                                       "path":  "D:\\CodexHome\\.codex\\skills\\nature-paper2ppt",
+                                       "root":  "D:\\CodexHome\\.codex\\skills",
+                                       "fileCount":  16,
+                                       "totalBytes":  57868,
+                                       "scripts":  0
+                                   },
+                                   {
+                                       "baseName":  "nature-polishing",
+                                       "hash":  "92fc78a3d6de",
+                                       "path":  "D:\\CodexHome\\.codex\\skills\\nature-polishing",
+                                       "root":  "D:\\CodexHome\\.codex\\skills",
+                                       "fileCount":  29,
+                                       "totalBytes":  63531,
+                                       "scripts":  0
+                                   },
+                                   {
+                                       "baseName":  "nature-reader",
+                                       "hash":  "49d780bd43de",
+                                       "path":  "D:\\CodexHome\\.codex\\skills\\nature-reader",
+                                       "root":  "D:\\CodexHome\\.codex\\skills",
+                                       "fileCount":  15,
+                                       "totalBytes":  31303,
+                                       "scripts":  0
+                                   },
+                                   {
+                                       "baseName":  "nature-response",
+                                       "hash":  "bf07c08a2d12",
+                                       "path":  "D:\\CodexHome\\.codex\\skills\\nature-response",
+                                       "root":  "D:\\CodexHome\\.codex\\skills",
+                                       "fileCount":  24,
+                                       "totalBytes":  69121,
+                                       "scripts":  0
+                                   },
+                                   {
+                                       "baseName":  "nature-writing",
+                                       "hash":  "4e14c67a84e5",
+                                       "path":  "D:\\CodexHome\\.codex\\skills\\nature-writing",
+                                       "root":  "D:\\CodexHome\\.codex\\skills",
+                                       "fileCount":  65,
+                                       "totalBytes":  152657,
+                                       "scripts":  0
+                                   }
+                               ],
+    "main_active_variants":  [
+                                 {
+                                     "baseName":  "nature-academic-search",
+                                     "hash":  "f3a0ba80bae1",
+                                     "activeCount":  5,
+                                     "roots":  "C:\\Users\\red kite\\.agents\\skills; C:\\Users\\red kite\\.cc-switch\\skills; C:\\Users\\red kite\\.codex\\skills; C:\\Users\\red kite\\.gemini\\antigravity\\global_skills; C:\\Users\\red kite\\.gemini\\config\\skills"
+                                 },
+                                 {
+                                     "baseName":  "nature-citation",
+                                     "hash":  "2996b08a08de",
+                                     "activeCount":  5,
+                                     "roots":  "C:\\Users\\red kite\\.agents\\skills; C:\\Users\\red kite\\.cc-switch\\skills; C:\\Users\\red kite\\.codex\\skills; C:\\Users\\red kite\\.gemini\\antigravity\\global_skills; C:\\Users\\red kite\\.gemini\\config\\skills"
+                                 },
+                                 {
+                                     "baseName":  "nature-data",
+                                     "hash":  "9dfd4f539c09",
+                                     "activeCount":  5,
+                                     "roots":  "C:\\Users\\red kite\\.agents\\skills; C:\\Users\\red kite\\.cc-switch\\skills; C:\\Users\\red kite\\.codex\\skills; C:\\Users\\red kite\\.gemini\\antigravity\\global_skills; C:\\Users\\red kite\\.gemini\\config\\skills"
+                                 },
+                                 {
+                                     "baseName":  "nature-figure",
+                                     "hash":  "0dcc1caa3c40",
+                                     "activeCount":  5,
+                                     "roots":  "C:\\Users\\red kite\\.agents\\skills; C:\\Users\\red kite\\.cc-switch\\skills; C:\\Users\\red kite\\.codex\\skills; C:\\Users\\red kite\\.gemini\\antigravity\\global_skills; C:\\Users\\red kite\\.gemini\\config\\skills"
+                                 },
+                                 {
+                                     "baseName":  "nature-paper2ppt",
+                                     "hash":  "74e74aa2999c",
+                                     "activeCount":  5,
+                                     "roots":  "C:\\Users\\red kite\\.agents\\skills; C:\\Users\\red kite\\.cc-switch\\skills; C:\\Users\\red kite\\.codex\\skills; C:\\Users\\red kite\\.gemini\\antigravity\\global_skills; C:\\Users\\red kite\\.gemini\\config\\skills"
+                                 },
+                                 {
+                                     "baseName":  "nature-polishing",
+                                     "hash":  "abe2864bd4f6",
+                                     "activeCount":  5,
+                                     "roots":  "C:\\Users\\red kite\\.agents\\skills; C:\\Users\\red kite\\.cc-switch\\skills; C:\\Users\\red kite\\.codex\\skills; C:\\Users\\red kite\\.gemini\\antigravity\\global_skills; C:\\Users\\red kite\\.gemini\\config\\skills"
+                                 },
+                                 {
+                                     "baseName":  "nature-reader",
+                                     "hash":  "1f427d97ca7b",
+                                     "activeCount":  5,
+                                     "roots":  "C:\\Users\\red kite\\.agents\\skills; C:\\Users\\red kite\\.cc-switch\\skills; C:\\Users\\red kite\\.codex\\skills; C:\\Users\\red kite\\.gemini\\antigravity\\global_skills; C:\\Users\\red kite\\.gemini\\config\\skills"
+                                 },
+                                 {
+                                     "baseName":  "nature-response",
+                                     "hash":  "e1328698a4a5",
+                                     "activeCount":  5,
+                                     "roots":  "C:\\Users\\red kite\\.agents\\skills; C:\\Users\\red kite\\.cc-switch\\skills; C:\\Users\\red kite\\.codex\\skills; C:\\Users\\red kite\\.gemini\\antigravity\\global_skills; C:\\Users\\red kite\\.gemini\\config\\skills"
+                                 },
+                                 {
+                                     "baseName":  "nature-writing",
+                                     "hash":  "a47e95f154b8",
+                                     "activeCount":  5,
+                                     "roots":  "C:\\Users\\red kite\\.agents\\skills; C:\\Users\\red kite\\.cc-switch\\skills; C:\\Users\\red kite\\.codex\\skills; C:\\Users\\red kite\\.gemini\\antigravity\\global_skills; C:\\Users\\red kite\\.gemini\\config\\skills"
+                                 }
+                             ],
+    "interpretation":  "Each nature-* group has one single-active variant and one main active variant across linked roots. Do not canonicalize until SKILL.md and supporting files are diffed."
+}

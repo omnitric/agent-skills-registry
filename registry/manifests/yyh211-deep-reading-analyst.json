@@ -1,0 +1,138 @@
+﻿{
+    "name":  "yyh211-deep-reading-analyst",
+    "registry_path":  "D:\\AgentSkills\\registry\\skills\\yyh211-deep-reading-analyst",
+    "canonical_source_path":  "C:\\Users\\red kite\\.agents\\skills\\yyh211-deep-reading-analyst",
+    "selected_at":  "2026-07-07",
+    "selection_reason":  "P0 candidate with identical SKILL.md and identical full directory hash across discovered copies; copied non-destructively from preferred source root.",
+    "status":  "staged",
+    "publish_targets":  [
+
+                        ],
+    "categories":  [
+                       "pending-classification"
+                   ],
+    "update_policy":  "manual-only",
+    "risk":  {
+                 "level":  "accept",
+                 "has_scripts":  true,
+                 "script_file_count":  0,
+                 "script_files":  [
+                                      "SKILL.md",
+                                      "references/5w2h_analysis.md",
+                                      "references/comparison_matrix.md",
+                                      "references/critical_thinking.md",
+                                      "references/first_principles.md",
+                                      "references/inversion_thinking.md",
+                                      "references/mental_models.md",
+                                      "references/output_templates.md",
+                                      "references/scqa_framework.md",
+                                      "references/six_hats.md",
+                                      "references/systems_thinking.md"
+                                  ],
+                 "requires_manual_review":  false
+             },
+    "hashes":  {
+                   "skill_md_sha256":  "987cfeebec5b3b039f361227f7887998c8f087f23bc3db851adb0a601fbac296",
+                   "directory_tree_sha256":  "a4617d459d44b1f99265ee43cd479ca903c942f0c9eb518c69bae9fc3aa75c5b",
+                   "file_count":  11,
+                   "total_bytes":  94871
+               },
+    "source_copies":  [
+                          {
+                              "root":  "D:\\CodexHome\\.codex\\skills",
+                              "path":  "D:\\CodexHome\\.codex\\skills\\yyh211-deep-reading-analyst",
+                              "folder_name":  "yyh211-deep-reading-analyst",
+                              "skill_md_sha256":  "987cfeebec5b3b039f361227f7887998c8f087f23bc3db851adb0a601fbac296",
+                              "directory_tree_sha256":  "a4617d459d44b1f99265ee43cd479ca903c942f0c9eb518c69bae9fc3aa75c5b",
+                              "script_file_count":  11
+                          },
+                          {
+                              "root":  "C:\\Users\\red kite\\.gemini\\config\\skills",
+                              "path":  "C:\\Users\\red kite\\.gemini\\config\\skills\\yyh211-deep-reading-analyst",
+                              "folder_name":  "yyh211-deep-reading-analyst",
+                              "skill_md_sha256":  "987cfeebec5b3b039f361227f7887998c8f087f23bc3db851adb0a601fbac296",
+                              "directory_tree_sha256":  "a4617d459d44b1f99265ee43cd479ca903c942f0c9eb518c69bae9fc3aa75c5b",
+                              "script_file_count":  11
+                          },
+                          {
+                              "root":  "C:\\Users\\red kite\\.agents\\skills",
+                              "path":  "C:\\Users\\red kite\\.agents\\skills\\yyh211-deep-reading-analyst",
+                              "folder_name":  "yyh211-deep-reading-analyst",
+                              "skill_md_sha256":  "987cfeebec5b3b039f361227f7887998c8f087f23bc3db851adb0a601fbac296",
+                              "directory_tree_sha256":  "a4617d459d44b1f99265ee43cd479ca903c942f0c9eb518c69bae9fc3aa75c5b",
+                              "script_file_count":  11
+                          },
+                          {
+                              "root":  "C:\\Users\\red kite\\.cc-switch\\skills",
+                              "path":  "C:\\Users\\red kite\\.cc-switch\\skills\\yyh211-deep-reading-analyst",
+                              "folder_name":  "yyh211-deep-reading-analyst",
+                              "skill_md_sha256":  "987cfeebec5b3b039f361227f7887998c8f087f23bc3db851adb0a601fbac296",
+                              "directory_tree_sha256":  "a4617d459d44b1f99265ee43cd479ca903c942f0c9eb518c69bae9fc3aa75c5b",
+                              "script_file_count":  11
+                          },
+                          {
+                              "root":  "C:\\Users\\red kite\\.codex\\skills",
+                              "path":  "C:\\Users\\red kite\\.codex\\skills\\yyh211-deep-reading-analyst",
+                              "folder_name":  "yyh211-deep-reading-analyst",
+                              "skill_md_sha256":  "987cfeebec5b3b039f361227f7887998c8f087f23bc3db851adb0a601fbac296",
+                              "directory_tree_sha256":  "a4617d459d44b1f99265ee43cd479ca903c942f0c9eb518c69bae9fc3aa75c5b",
+                              "script_file_count":  11
+                          },
+                          {
+                              "root":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills",
+                              "path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\yyh211-deep-reading-analyst",
+                              "folder_name":  "yyh211-deep-reading-analyst",
+                              "skill_md_sha256":  "987cfeebec5b3b039f361227f7887998c8f087f23bc3db851adb0a601fbac296",
+                              "directory_tree_sha256":  "a4617d459d44b1f99265ee43cd479ca903c942f0c9eb518c69bae9fc3aa75c5b",
+                              "script_file_count":  11
+                          }
+                      ],
+    "publish_status":  {
+                           "codex-sandbox":  {
+                                                 "target_state":  "rolled_back",
+                                                 "registry_controlled":  false,
+                                                 "link_created_by_registry":  true,
+                                                 "hash_match":  true,
+                                                 "action":  "remove_link",
+                                                 "target_path":  "D:\\AgentSkills\\publish\\codex-sandbox\\yyh211-deep-reading-analyst",
+                                                 "checked_at":  "2026-07-07",
+                                                 "log":  "D:\\AgentSkills\\registry\\reports\\publish-logs\\yyh211-deep-reading-analyst-codex-sandbox-rollback-RemoveLink-20260707-160719.json"
+                                             },
+                           "gemini":  {
+                                          "target_state":  "converted_to_registry_link",
+                                          "registry_controlled":  true,
+                                          "link_created_by_registry":  true,
+                                          "hash_match":  true,
+                                          "action":  "move_backup_create_junction",
+                                          "target_path":  "C:\\Users\\red kite\\.gemini\\config\\skills\\yyh211-deep-reading-analyst",
+                                          "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\gemini\\yyh211-deep-reading-analyst-20260707-214555",
+                                          "checked_at":  "2026-07-07",
+                                          "log":  "D:\\AgentSkills\\registry\\reports\\convert-logs\\yyh211-deep-reading-analyst-gemini-Convert-20260707-214555.json",
+                                          "source_report":  "D:\\AgentSkills\\registry\\reports\\bulk-conversion-logs\\approved-bulk-conversion-20260707-214557.json"
+                                      },
+                           "cc-switch":  {
+                                             "target_state":  "converted_to_registry_link",
+                                             "registry_controlled":  true,
+                                             "link_created_by_registry":  true,
+                                             "hash_match":  true,
+                                             "action":  "move_backup_create_junction",
+                                             "target_path":  "C:\\Users\\red kite\\.cc-switch\\skills\\yyh211-deep-reading-analyst",
+                                             "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\cc-switch\\yyh211-deep-reading-analyst-20260707-214556",
+                                             "checked_at":  "2026-07-07",
+                                             "log":  "D:\\AgentSkills\\registry\\reports\\convert-logs\\yyh211-deep-reading-analyst-cc-switch-Convert-20260707-214556.json",
+                                             "source_report":  "D:\\AgentSkills\\registry\\reports\\bulk-conversion-logs\\approved-bulk-conversion-20260707-214557.json"
+                                         },
+                           "agents":  {
+                                          "target_state":  "converted_to_registry_link",
+                                          "registry_controlled":  true,
+                                          "link_created_by_registry":  true,
+                                          "hash_match":  true,
+                                          "action":  "move_backup_create_junction",
+                                          "target_path":  "C:\\Users\\red kite\\.agents\\skills\\yyh211-deep-reading-analyst",
+                                          "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\agents\\yyh211-deep-reading-analyst-20260707-214557",
+                                          "checked_at":  "2026-07-07",
+                                          "log":  "D:\\AgentSkills\\registry\\reports\\convert-logs\\yyh211-deep-reading-analyst-agents-Convert-20260707-214557.json",
+                                          "source_report":  "D:\\AgentSkills\\registry\\reports\\bulk-conversion-logs\\approved-bulk-conversion-20260707-214557.json"
+                                      }
+                       }
+}

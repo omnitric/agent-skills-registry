@@ -1,0 +1,120 @@
+﻿{
+    "generated_at":  "2026-07-07T21:37:17",
+    "action":  "phase4_antigravity_missing_allowlist_link_publish",
+    "target_agent":  "antigravity",
+    "skills":  [
+                   "chart-visualization",
+                   "literature-review",
+                   "rebuttal-writing",
+                   "related-work-writing"
+               ],
+    "manifest_publish_targets_restored":  true,
+    "results":  [
+                    {
+                        "skill":  "chart-visualization",
+                        "target_agent":  "antigravity",
+                        "mode":  "Link",
+                        "target_state":  "linked_published",
+                        "action":  "create_junction",
+                        "hash_match":  true,
+                        "registry_controlled":  true,
+                        "link_created_by_registry":  true,
+                        "target_path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\chart-visualization",
+                        "reason":  "Created per-skill Junction from target agent root to registry skill.",
+                        "log_path":  "D:\\AgentSkills\\registry\\reports\\publish-logs\\chart-visualization-antigravity-Link-20260707-213717.json",
+                        "diff_report":  ""
+                    },
+                    {
+                        "skill":  "literature-review",
+                        "target_agent":  "antigravity",
+                        "mode":  "Link",
+                        "target_state":  "linked_published",
+                        "action":  "create_junction",
+                        "hash_match":  true,
+                        "registry_controlled":  true,
+                        "link_created_by_registry":  true,
+                        "target_path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\literature-review",
+                        "reason":  "Created per-skill Junction from target agent root to registry skill.",
+                        "log_path":  "D:\\AgentSkills\\registry\\reports\\publish-logs\\literature-review-antigravity-Link-20260707-213717.json",
+                        "diff_report":  ""
+                    },
+                    {
+                        "skill":  "rebuttal-writing",
+                        "target_agent":  "antigravity",
+                        "mode":  "Link",
+                        "target_state":  "linked_published",
+                        "action":  "create_junction",
+                        "hash_match":  true,
+                        "registry_controlled":  true,
+                        "link_created_by_registry":  true,
+                        "target_path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\rebuttal-writing",
+                        "reason":  "Created per-skill Junction from target agent root to registry skill.",
+                        "log_path":  "D:\\AgentSkills\\registry\\reports\\publish-logs\\rebuttal-writing-antigravity-Link-20260707-213717.json",
+                        "diff_report":  ""
+                    },
+                    {
+                        "skill":  "related-work-writing",
+                        "target_agent":  "antigravity",
+                        "mode":  "Link",
+                        "target_state":  "linked_published",
+                        "action":  "create_junction",
+                        "hash_match":  true,
+                        "registry_controlled":  true,
+                        "link_created_by_registry":  true,
+                        "target_path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\related-work-writing",
+                        "reason":  "Created per-skill Junction from target agent root to registry skill.",
+                        "log_path":  "D:\\AgentSkills\\registry\\reports\\publish-logs\\related-work-writing-antigravity-Link-20260707-213717.json",
+                        "diff_report":  ""
+                    }
+                ],
+    "verification":  [
+                         {
+                             "skill":  "chart-visualization",
+                             "target_path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\chart-visualization",
+                             "exists":  true,
+                             "is_reparse_point":  true,
+                             "link_target":  [
+                                                 "D:\\AgentSkills\\registry\\skills\\chart-visualization"
+                                             ],
+                             "hash_match":  true,
+                             "target_hash":  "52da2785a5cc68ca9bc72998ae6a71dc1054a7e88ed86f8048aecf3db643e6c5",
+                             "locked_hash":  "52da2785a5cc68ca9bc72998ae6a71dc1054a7e88ed86f8048aecf3db643e6c5"
+                         },
+                         {
+                             "skill":  "literature-review",
+                             "target_path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\literature-review",
+                             "exists":  true,
+                             "is_reparse_point":  true,
+                             "link_target":  [
+                                                 "D:\\AgentSkills\\registry\\skills\\literature-review"
+                                             ],
+                             "hash_match":  true,
+                             "target_hash":  "24dbf67661934b574e64f7387f7dae6152fe1ab90e6f62036a996aa09420e2f3",
+                             "locked_hash":  "24dbf67661934b574e64f7387f7dae6152fe1ab90e6f62036a996aa09420e2f3"
+                         },
+                         {
+                             "skill":  "rebuttal-writing",
+                             "target_path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\rebuttal-writing",
+                             "exists":  true,
+                             "is_reparse_point":  true,
+                             "link_target":  [
+                                                 "D:\\AgentSkills\\registry\\skills\\rebuttal-writing"
+                                             ],
+                             "hash_match":  true,
+                             "target_hash":  "ffeeaa277e80ec636b90a43a4a581be6074f6d60b6bb8f2507f8988aefa71005",
+                             "locked_hash":  "ffeeaa277e80ec636b90a43a4a581be6074f6d60b6bb8f2507f8988aefa71005"
+                         },
+                         {
+                             "skill":  "related-work-writing",
+                             "target_path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\related-work-writing",
+                             "exists":  true,
+                             "is_reparse_point":  true,
+                             "link_target":  [
+                                                 "D:\\AgentSkills\\registry\\skills\\related-work-writing"
+                                             ],
+                             "hash_match":  true,
+                             "target_hash":  "bff16c8f498ba73e971ceaf51a094cf54b4fc754f7a6fa06256abb06152f2983",
+                             "locked_hash":  "bff16c8f498ba73e971ceaf51a094cf54b4fc754f7a6fa06256abb06152f2983"
+                         }
+                     ]
+}

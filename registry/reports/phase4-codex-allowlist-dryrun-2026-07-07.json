@@ -1,0 +1,89 @@
+﻿{
+    "generated_at":  "2026-07-07T21:35:43",
+    "action":  "phase4_codex_dryrun_allowlist_with_temporary_publish_intent",
+    "target_agent":  "codex",
+    "allowlist":  [
+                      "chart-visualization",
+                      "yyh211-deep-reading-analyst",
+                      "literature-review",
+                      "rebuttal-writing",
+                      "related-work-writing"
+                  ],
+    "manifest_publish_targets_restored":  true,
+    "result_counts":  {
+                          "state":  "verified_existing_identical",
+                          "count":  5
+                      },
+    "results":  [
+                    {
+                        "skill":  "chart-visualization",
+                        "target_agent":  "codex",
+                        "mode":  "DryRun",
+                        "target_state":  "verified_existing_identical",
+                        "action":  "no_change",
+                        "hash_match":  true,
+                        "registry_controlled":  false,
+                        "link_created_by_registry":  false,
+                        "target_path":  "D:\\CodexHome\\.codex\\skills\\chart-visualization",
+                        "reason":  "Target exists and has identical directory hash; no registry link was created.",
+                        "log_path":  "D:\\AgentSkills\\registry\\reports\\publish-logs\\chart-visualization-codex-DryRun-20260707-213543.json",
+                        "diff_report":  ""
+                    },
+                    {
+                        "skill":  "yyh211-deep-reading-analyst",
+                        "target_agent":  "codex",
+                        "mode":  "DryRun",
+                        "target_state":  "verified_existing_identical",
+                        "action":  "no_change",
+                        "hash_match":  true,
+                        "registry_controlled":  false,
+                        "link_created_by_registry":  false,
+                        "target_path":  "D:\\CodexHome\\.codex\\skills\\yyh211-deep-reading-analyst",
+                        "reason":  "Target exists and has identical directory hash; no registry link was created.",
+                        "log_path":  "D:\\AgentSkills\\registry\\reports\\publish-logs\\yyh211-deep-reading-analyst-codex-DryRun-20260707-213543.json",
+                        "diff_report":  ""
+                    },
+                    {
+                        "skill":  "literature-review",
+                        "target_agent":  "codex",
+                        "mode":  "DryRun",
+                        "target_state":  "verified_existing_identical",
+                        "action":  "no_change",
+                        "hash_match":  true,
+                        "registry_controlled":  false,
+                        "link_created_by_registry":  false,
+                        "target_path":  "D:\\CodexHome\\.codex\\skills\\literature-review",
+                        "reason":  "Target exists and has identical directory hash; no registry link was created.",
+                        "log_path":  "D:\\AgentSkills\\registry\\reports\\publish-logs\\literature-review-codex-DryRun-20260707-213543.json",
+                        "diff_report":  ""
+                    },
+                    {
+                        "skill":  "rebuttal-writing",
+                        "target_agent":  "codex",
+                        "mode":  "DryRun",
+                        "target_state":  "verified_existing_identical",
+                        "action":  "no_change",
+                        "hash_match":  true,
+                        "registry_controlled":  false,
+                        "link_created_by_registry":  false,
+                        "target_path":  "D:\\CodexHome\\.codex\\skills\\rebuttal-writing",
+                        "reason":  "Target exists and has identical directory hash; no registry link was created.",
+                        "log_path":  "D:\\AgentSkills\\registry\\reports\\publish-logs\\rebuttal-writing-codex-DryRun-20260707-213543.json",
+                        "diff_report":  ""
+                    },
+                    {
+                        "skill":  "related-work-writing",
+                        "target_agent":  "codex",
+                        "mode":  "DryRun",
+                        "target_state":  "verified_existing_identical",
+                        "action":  "no_change",
+                        "hash_match":  true,
+                        "registry_controlled":  false,
+                        "link_created_by_registry":  false,
+                        "target_path":  "D:\\CodexHome\\.codex\\skills\\related-work-writing",
+                        "reason":  "Target exists and has identical directory hash; no registry link was created.",
+                        "log_path":  "D:\\AgentSkills\\registry\\reports\\publish-logs\\related-work-writing-codex-DryRun-20260707-213543.json",
+                        "diff_report":  ""
+                    }
+                ]
+}

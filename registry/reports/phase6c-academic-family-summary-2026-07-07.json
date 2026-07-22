@@ -1,0 +1,59 @@
+﻿{
+    "generated_at":  "2026-07-07T22:17:23",
+    "phase":  "Phase 6C",
+    "conclusion":  "academic family imported into registry unpublished, explicit-only, and review-required.",
+    "imported":  [
+                     {
+                         "skill":  "academic-paper",
+                         "source":  "C:\\Users\\red kite\\.agents\\skills\\academic-paper",
+                         "registry_path":  "D:\\AgentSkills\\registry\\skills\\academic-paper",
+                         "manifest":  "D:\\AgentSkills\\registry\\manifests\\academic-paper.json",
+                         "risk_level":  "review_required",
+                         "hash":  "c9e3ccee77ad0393e438fcb8d8ca85b86f540d5a7c793800ac9ec70a90f05a9d",
+                         "file_count":  114,
+                         "total_bytes":  1339139,
+                         "script_file_count":  0
+                     },
+                     {
+                         "skill":  "academic-paper-reviewer",
+                         "source":  "C:\\Users\\red kite\\.agents\\skills\\academic-paper-reviewer",
+                         "registry_path":  "D:\\AgentSkills\\registry\\skills\\academic-paper-reviewer",
+                         "manifest":  "D:\\AgentSkills\\registry\\manifests\\academic-paper-reviewer.json",
+                         "risk_level":  "review_required",
+                         "hash":  "1bd5b623f7d96952e8eb30095da7d3ac6e0c7bcad0e4109c9a32571e9b3c4255",
+                         "file_count":  80,
+                         "total_bytes":  802978,
+                         "script_file_count":  0
+                     },
+                     {
+                         "skill":  "academic-pipeline",
+                         "source":  "C:\\Users\\red kite\\.agents\\skills\\academic-pipeline",
+                         "registry_path":  "D:\\AgentSkills\\registry\\skills\\academic-pipeline",
+                         "manifest":  "D:\\AgentSkills\\registry\\manifests\\academic-pipeline.json",
+                         "risk_level":  "review_required",
+                         "hash":  "cf99dda0d1d7ff7e99f22f771a3cc82fd4b7b8e022d81266c556843b76cc8478",
+                         "file_count":  84,
+                         "total_bytes":  947263,
+                         "script_file_count":  0
+                     }
+                 ],
+    "rationale":  "The family is documentation-only with no scripts, but broad trigger scope and orchestrator overlap require review_required status and no live publication.",
+    "validation":  {
+                       "registry_skill_count":  27,
+                       "manifest_count":  27,
+                       "lock_entry_count":  27,
+                       "hash_mismatch_count":  0,
+                       "publish_targets_nonempty_count":  0,
+                       "risk_counts":  [
+                                           {
+                                               "risk":  "review_required",
+                                               "count":  7
+                                           },
+                                           {
+                                               "risk":  "accept",
+                                               "count":  20
+                                           }
+                                       ]
+                   },
+    "next_recommendation":  "Phase 6D should review remaining medium script/orchestrator items: hatch-pet, section-polish-pipeline, bytedance-deer-flow-find-skills, then decide whether very large bundles paper-framework-figure-studio-pro and ppt-master are method sources rather than registry skills."
+}

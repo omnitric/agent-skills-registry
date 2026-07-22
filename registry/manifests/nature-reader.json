@@ -1,0 +1,43 @@
+﻿{
+    "name":  "nature-reader",
+    "registry_path":  "D:\\AgentSkills\\registry\\skills\\nature-reader",
+    "canonical_source_path":  "D:\\CodexHome\\.codex\\skills\\nature-reader",
+    "selected_at":  "2026-07-07",
+    "selection_reason":  "Simplified Phase 3E import: no script files; CodexHome active variant chosen as unpublished registry candidate; active roots remain untouched.",
+    "status":  "registry_imported_unpublished",
+    "canonical_decision":  "D:\\AgentSkills\\registry\\reports\\diffs\\nature-reader-canonical-decision-2026-07-07.md",
+    "publish_targets":  [
+
+                        ],
+    "allow_implicit_invocation":  false,
+    "categories":  [
+                       "academic",
+                       "nature",
+                       "phase3e-candidate"
+                   ],
+    "update_policy":  "manual-only",
+    "risk":  {
+                 "level":  "accept",
+                 "has_scripts":  false,
+                 "script_file_count":  0,
+                 "script_files":  [
+
+                                  ],
+                 "requires_manual_review":  false
+             },
+    "hashes":  {
+                   "skill_md_sha256":  "425c76b5d8f039e347e243b37b0ce8bbd0312f6533d55677d7fa47c6fe2617db",
+                   "directory_tree_sha256":  "49d780bd43de051c20a2a6b890ecba3e8c1b162b9f6712de9ad425b0ebe39f06",
+                   "file_count":  15,
+                   "total_bytes":  31303
+               },
+    "publish_status":  {
+
+                       },
+    "gates":  {
+                  "description_review_required":  true,
+                  "allow_implicit_invocation":  false,
+                  "publish_requires_explicit_target":  true,
+                  "active_roots_untouched":  true
+              }
+}

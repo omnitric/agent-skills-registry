@@ -1,0 +1,411 @@
+﻿{
+    "generated_at":  "2026-07-07T17:28:56",
+    "conclusion":  "pass_with_no_active_publication",
+    "registry_skill_count":  14,
+    "registry_skills":  [
+                            "chart-visualization",
+                            "k-dense-ai-scientific-critical-thinking",
+                            "literature-review",
+                            "nature-citation",
+                            "nature-data",
+                            "nature-figure",
+                            "nature-paper2ppt",
+                            "nature-polishing",
+                            "nature-reader",
+                            "nature-response",
+                            "nature-writing",
+                            "rebuttal-writing",
+                            "related-work-writing",
+                            "yyh211-deep-reading-analyst"
+                        ],
+    "manifest_count":  14,
+    "lock_entry_count":  14,
+    "hash_mismatch_count":  0,
+    "missing_manifest_count":  0,
+    "missing_lock_count":  0,
+    "publish_target_nonempty":  [
+
+                                ],
+    "implicit_enabled":  [
+
+                         ],
+    "nature_academic_search_in_registry":  false,
+    "nature_academic_search_isolation_reports":  {
+                                                     "decision":  true,
+                                                     "summary":  true
+                                                 },
+    "registry_controlled_active_links_total":  0,
+    "tool_parse_error_count":  0,
+    "sandbox_entry_count":  0,
+    "manifest_audit":  [
+                           {
+                               "skill":  "chart-visualization",
+                               "has_manifest":  true,
+                               "status":  "staged",
+                               "risk_level":  "accept",
+                               "allow_implicit_invocation":  null,
+                               "publish_targets_count":  0,
+                               "publish_targets":  {
+
+                                                   },
+                               "canonical_source_path":  "C:\\Users\\red kite\\.agents\\skills\\chart-visualization"
+                           },
+                           {
+                               "skill":  "k-dense-ai-scientific-critical-thinking",
+                               "has_manifest":  true,
+                               "status":  "staged",
+                               "risk_level":  "review_required",
+                               "allow_implicit_invocation":  null,
+                               "publish_targets_count":  0,
+                               "publish_targets":  {
+
+                                                   },
+                               "canonical_source_path":  "C:\\Users\\red kite\\.agents\\skills\\k-dense-ai-scientific-critical-thinking"
+                           },
+                           {
+                               "skill":  "literature-review",
+                               "has_manifest":  true,
+                               "status":  "staged",
+                               "risk_level":  "accept",
+                               "allow_implicit_invocation":  null,
+                               "publish_targets_count":  0,
+                               "publish_targets":  {
+
+                                                   },
+                               "canonical_source_path":  "C:\\Users\\red kite\\.agents\\skills\\literature-review"
+                           },
+                           {
+                               "skill":  "nature-citation",
+                               "has_manifest":  true,
+                               "status":  "registry_imported_unpublished_script_reviewed",
+                               "risk_level":  "accept",
+                               "allow_implicit_invocation":  false,
+                               "publish_targets_count":  0,
+                               "publish_targets":  {
+
+                                                   },
+                               "canonical_source_path":  "D:\\CodexHome\\.codex\\skills\\nature-citation"
+                           },
+                           {
+                               "skill":  "nature-data",
+                               "has_manifest":  true,
+                               "status":  "registry_imported_unpublished",
+                               "risk_level":  "accept",
+                               "allow_implicit_invocation":  false,
+                               "publish_targets_count":  0,
+                               "publish_targets":  {
+
+                                                   },
+                               "canonical_source_path":  "D:\\CodexHome\\.codex\\skills\\nature-data"
+                           },
+                           {
+                               "skill":  "nature-figure",
+                               "has_manifest":  true,
+                               "status":  "registry_imported_unpublished_script_reviewed",
+                               "risk_level":  "accept",
+                               "allow_implicit_invocation":  false,
+                               "publish_targets_count":  0,
+                               "publish_targets":  {
+
+                                                   },
+                               "canonical_source_path":  "D:\\CodexHome\\.codex\\skills\\nature-figure"
+                           },
+                           {
+                               "skill":  "nature-paper2ppt",
+                               "has_manifest":  true,
+                               "status":  "registry_imported_unpublished",
+                               "risk_level":  "accept",
+                               "allow_implicit_invocation":  false,
+                               "publish_targets_count":  0,
+                               "publish_targets":  {
+
+                                                   },
+                               "canonical_source_path":  "D:\\CodexHome\\.codex\\skills\\nature-paper2ppt"
+                           },
+                           {
+                               "skill":  "nature-polishing",
+                               "has_manifest":  true,
+                               "status":  "registry_imported_unpublished_description_reviewed",
+                               "risk_level":  "accept",
+                               "allow_implicit_invocation":  false,
+                               "publish_targets_count":  0,
+                               "publish_targets":  {
+
+                                                   },
+                               "canonical_source_path":  "D:\\CodexHome\\.codex\\skills\\nature-polishing"
+                           },
+                           {
+                               "skill":  "nature-reader",
+                               "has_manifest":  true,
+                               "status":  "registry_imported_unpublished",
+                               "risk_level":  "accept",
+                               "allow_implicit_invocation":  false,
+                               "publish_targets_count":  0,
+                               "publish_targets":  {
+
+                                                   },
+                               "canonical_source_path":  "D:\\CodexHome\\.codex\\skills\\nature-reader"
+                           },
+                           {
+                               "skill":  "nature-response",
+                               "has_manifest":  true,
+                               "status":  "registry_imported_unpublished_description_reviewed",
+                               "risk_level":  "accept",
+                               "allow_implicit_invocation":  false,
+                               "publish_targets_count":  0,
+                               "publish_targets":  {
+
+                                                   },
+                               "canonical_source_path":  "D:\\CodexHome\\.codex\\skills\\nature-response"
+                           },
+                           {
+                               "skill":  "nature-writing",
+                               "has_manifest":  true,
+                               "status":  "registry_imported_unpublished_description_reviewed",
+                               "risk_level":  "accept",
+                               "allow_implicit_invocation":  false,
+                               "publish_targets_count":  0,
+                               "publish_targets":  {
+
+                                                   },
+                               "canonical_source_path":  "D:\\CodexHome\\.codex\\skills\\nature-writing"
+                           },
+                           {
+                               "skill":  "rebuttal-writing",
+                               "has_manifest":  true,
+                               "status":  "staged",
+                               "risk_level":  "accept",
+                               "allow_implicit_invocation":  null,
+                               "publish_targets_count":  0,
+                               "publish_targets":  {
+
+                                                   },
+                               "canonical_source_path":  "C:\\Users\\red kite\\.agents\\skills\\rebuttal-writing"
+                           },
+                           {
+                               "skill":  "related-work-writing",
+                               "has_manifest":  true,
+                               "status":  "staged",
+                               "risk_level":  "accept",
+                               "allow_implicit_invocation":  null,
+                               "publish_targets_count":  0,
+                               "publish_targets":  {
+
+                                                   },
+                               "canonical_source_path":  "C:\\Users\\red kite\\.agents\\skills\\related-work-writing"
+                           },
+                           {
+                               "skill":  "yyh211-deep-reading-analyst",
+                               "has_manifest":  true,
+                               "status":  "staged",
+                               "risk_level":  "accept",
+                               "allow_implicit_invocation":  null,
+                               "publish_targets_count":  0,
+                               "publish_targets":  {
+
+                                                   },
+                               "canonical_source_path":  "C:\\Users\\red kite\\.agents\\skills\\yyh211-deep-reading-analyst"
+                           }
+                       ],
+    "hash_audit":  [
+                       {
+                           "skill":  "chart-visualization",
+                           "current_hash":  "52da2785a5cc68ca9bc72998ae6a71dc1054a7e88ed86f8048aecf3db643e6c5",
+                           "locked_hash":  "52da2785a5cc68ca9bc72998ae6a71dc1054a7e88ed86f8048aecf3db643e6c5",
+                           "matches":  true,
+                           "current_file_count":  1,
+                           "locked_file_count":  1
+                       },
+                       {
+                           "skill":  "k-dense-ai-scientific-critical-thinking",
+                           "current_hash":  "16530ca98c0750a3b1e57668d6497c9dc90b5bc4abeec7916b73bee560618fe5",
+                           "locked_hash":  "16530ca98c0750a3b1e57668d6497c9dc90b5bc4abeec7916b73bee560618fe5",
+                           "matches":  true,
+                           "current_file_count":  9,
+                           "locked_file_count":  9
+                       },
+                       {
+                           "skill":  "literature-review",
+                           "current_hash":  "24dbf67661934b574e64f7387f7dae6152fe1ab90e6f62036a996aa09420e2f3",
+                           "locked_hash":  "24dbf67661934b574e64f7387f7dae6152fe1ab90e6f62036a996aa09420e2f3",
+                           "matches":  true,
+                           "current_file_count":  7,
+                           "locked_file_count":  7
+                       },
+                       {
+                           "skill":  "nature-citation",
+                           "current_hash":  "69ac9853b1272e8d1871fcdd61dd71f7187311459647775c58d72520b68bb19e",
+                           "locked_hash":  "69ac9853b1272e8d1871fcdd61dd71f7187311459647775c58d72520b68bb19e",
+                           "matches":  true,
+                           "current_file_count":  12,
+                           "locked_file_count":  12
+                       },
+                       {
+                           "skill":  "nature-data",
+                           "current_hash":  "e8537df60deb2944e4b94c9567d1589b2c888265680a707fd7d88fbfd7556fbb",
+                           "locked_hash":  "e8537df60deb2944e4b94c9567d1589b2c888265680a707fd7d88fbfd7556fbb",
+                           "matches":  true,
+                           "current_file_count":  13,
+                           "locked_file_count":  13
+                       },
+                       {
+                           "skill":  "nature-figure",
+                           "current_hash":  "e146e733a76153ac8c12c31f80fe1bae7ba630400af20afc80934fdeee0676b1",
+                           "locked_hash":  "e146e733a76153ac8c12c31f80fe1bae7ba630400af20afc80934fdeee0676b1",
+                           "matches":  true,
+                           "current_file_count":  98,
+                           "locked_file_count":  98
+                       },
+                       {
+                           "skill":  "nature-paper2ppt",
+                           "current_hash":  "eea4596ebd25fbabac271c8dcef6a04742343c1b95f5a5dec728868c58f605fb",
+                           "locked_hash":  "eea4596ebd25fbabac271c8dcef6a04742343c1b95f5a5dec728868c58f605fb",
+                           "matches":  true,
+                           "current_file_count":  16,
+                           "locked_file_count":  16
+                       },
+                       {
+                           "skill":  "nature-polishing",
+                           "current_hash":  "3731518dc3ebf162df42171c0091a8cc1923b9809f16383be5c0816ac19a9f62",
+                           "locked_hash":  "3731518dc3ebf162df42171c0091a8cc1923b9809f16383be5c0816ac19a9f62",
+                           "matches":  true,
+                           "current_file_count":  29,
+                           "locked_file_count":  29
+                       },
+                       {
+                           "skill":  "nature-reader",
+                           "current_hash":  "49d780bd43de051c20a2a6b890ecba3e8c1b162b9f6712de9ad425b0ebe39f06",
+                           "locked_hash":  "49d780bd43de051c20a2a6b890ecba3e8c1b162b9f6712de9ad425b0ebe39f06",
+                           "matches":  true,
+                           "current_file_count":  15,
+                           "locked_file_count":  15
+                       },
+                       {
+                           "skill":  "nature-response",
+                           "current_hash":  "b352de0a0f58b8994c8478793110148371de9a342a9419463806b1a4c94e9bce",
+                           "locked_hash":  "b352de0a0f58b8994c8478793110148371de9a342a9419463806b1a4c94e9bce",
+                           "matches":  true,
+                           "current_file_count":  24,
+                           "locked_file_count":  24
+                       },
+                       {
+                           "skill":  "nature-writing",
+                           "current_hash":  "5370b8a2884c209b36c8e04c76bcf32f99ed2a8a54e840524c27369bfed52716",
+                           "locked_hash":  "5370b8a2884c209b36c8e04c76bcf32f99ed2a8a54e840524c27369bfed52716",
+                           "matches":  true,
+                           "current_file_count":  65,
+                           "locked_file_count":  65
+                       },
+                       {
+                           "skill":  "rebuttal-writing",
+                           "current_hash":  "ffeeaa277e80ec636b90a43a4a581be6074f6d60b6bb8f2507f8988aefa71005",
+                           "locked_hash":  "ffeeaa277e80ec636b90a43a4a581be6074f6d60b6bb8f2507f8988aefa71005",
+                           "matches":  true,
+                           "current_file_count":  2,
+                           "locked_file_count":  2
+                       },
+                       {
+                           "skill":  "related-work-writing",
+                           "current_hash":  "bff16c8f498ba73e971ceaf51a094cf54b4fc754f7a6fa06256abb06152f2983",
+                           "locked_hash":  "bff16c8f498ba73e971ceaf51a094cf54b4fc754f7a6fa06256abb06152f2983",
+                           "matches":  true,
+                           "current_file_count":  2,
+                           "locked_file_count":  2
+                       },
+                       {
+                           "skill":  "yyh211-deep-reading-analyst",
+                           "current_hash":  "a4617d459d44b1f99265ee43cd479ca903c942f0c9eb518c69bae9fc3aa75c5b",
+                           "locked_hash":  "a4617d459d44b1f99265ee43cd479ca903c942f0c9eb518c69bae9fc3aa75c5b",
+                           "matches":  true,
+                           "current_file_count":  11,
+                           "locked_file_count":  11
+                       }
+                   ],
+    "active_root_audit":  [
+                              {
+                                  "root":  "D:\\CodexHome\\.codex\\skills",
+                                  "exists":  true,
+                                  "registry_controlled_count":  0,
+                                  "registry_controlled":  [
+
+                                                          ]
+                              },
+                              {
+                                  "root":  "C:\\Users\\red kite\\.agents\\skills",
+                                  "exists":  true,
+                                  "registry_controlled_count":  0,
+                                  "registry_controlled":  [
+
+                                                          ]
+                              },
+                              {
+                                  "root":  "C:\\Users\\red kite\\.cc-switch\\skills",
+                                  "exists":  true,
+                                  "registry_controlled_count":  0,
+                                  "registry_controlled":  [
+
+                                                          ]
+                              },
+                              {
+                                  "root":  "C:\\Users\\red kite\\.codex\\skills",
+                                  "exists":  true,
+                                  "registry_controlled_count":  0,
+                                  "registry_controlled":  [
+
+                                                          ]
+                              },
+                              {
+                                  "root":  "C:\\Users\\red kite\\.gemini\\config\\skills",
+                                  "exists":  true,
+                                  "registry_controlled_count":  0,
+                                  "registry_controlled":  [
+
+                                                          ]
+                              },
+                              {
+                                  "root":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills",
+                                  "exists":  true,
+                                  "registry_controlled_count":  0,
+                                  "registry_controlled":  [
+
+                                                          ]
+                              }
+                          ],
+    "tool_parse":  [
+                       {
+                           "tool":  "Get-SkillDirectoryHash.ps1",
+                           "parse_errors":  0,
+                           "errors":  [
+
+                                      ]
+                       },
+                       {
+                           "tool":  "Publish-Skill.ps1",
+                           "parse_errors":  0,
+                           "errors":  [
+
+                                      ]
+                       },
+                       {
+                           "tool":  "Rollback-Skill.ps1",
+                           "parse_errors":  0,
+                           "errors":  [
+
+                                      ]
+                       },
+                       {
+                           "tool":  "Scan-SkillRisk.ps1",
+                           "parse_errors":  0,
+                           "errors":  [
+
+                                      ]
+                       }
+                   ],
+    "sandbox_audit":  {
+                          "exists":  true,
+                          "entry_count":  0,
+                          "entries":  [
+
+                                      ]
+                      }
+}

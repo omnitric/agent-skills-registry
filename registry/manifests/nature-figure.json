@@ -1,0 +1,72 @@
+﻿{
+    "name":  "nature-figure",
+    "registry_path":  "D:\\AgentSkills\\registry\\skills\\nature-figure",
+    "canonical_source_path":  "D:\\CodexHome\\.codex\\skills\\nature-figure",
+    "selected_at":  "2026-07-07",
+    "selection_reason":  "Manual script review found local figure-generation scripts with no network/shell/credential/true destructive behavior; imported as unpublished explicit-only registry skill.",
+    "status":  "registry_imported_unpublished_script_reviewed",
+    "canonical_decision":  "D:\\AgentSkills\\registry\\reports\\diffs\\nature-figure-canonical-decision-2026-07-07.md",
+    "manual_review":  "D:\\AgentSkills\\registry\\reports\\scans\\nature-figure-manual-review-2026-07-07.md",
+    "publish_targets":  [
+
+                        ],
+    "allow_implicit_invocation":  false,
+    "categories":  [
+                       "academic",
+                       "nature",
+                       "figure",
+                       "script-reviewed"
+                   ],
+    "update_policy":  "manual-only",
+    "risk":  {
+                 "level":  "accept",
+                 "has_scripts":  true,
+                 "script_file_count":  24,
+                 "script_files":  [
+                                      "assets/figures4papers/figure_brainteaser/plot_brute_force.py",
+                                      "assets/figures4papers/figure_brainteaser/plot_correctness_by_category.py",
+                                      "assets/figures4papers/figure_brainteaser/plot_correctness_by_subcategory.py",
+                                      "assets/figures4papers/figure_brainteaser/plot_rewriting.py",
+                                      "assets/figures4papers/figure_brainteaser/plot_selfcorrection_math.py",
+                                      "assets/figures4papers/figure_CellSpliceNet/plot_ablation.py",
+                                      "assets/figures4papers/figure_CellSpliceNet/plot_comparison.py",
+                                      "assets/figures4papers/figure_Cflows/diffusion_swiss_roll.py",
+                                      "assets/figures4papers/figure_Cflows/plot_comparison_Ablation.py",
+                                      "assets/figures4papers/figure_Cflows/plot_comparison_GeneRegulatory.py",
+                                      "assets/figures4papers/figure_Cflows/plot_comparison_Trajectory.py",
+                                      "assets/figures4papers/figure_Dispersion/plot_idea.py",
+                                      "assets/figures4papers/figure_Dispersion/plot_illustration.py",
+                                      "assets/figures4papers/figure_FPGM/plot_freq_prior.py",
+                                      "assets/figures4papers/figure_ImmunoStruct/plot_bars.py",
+                                      "assets/figures4papers/figure_ImmunoStruct/raw_data.py",
+                                      "assets/figures4papers/figure_ophthal_review/plot_composition.py",
+                                      "assets/figures4papers/figure_ophthal_review/plot_trend.py",
+                                      "assets/figures4papers/figure_RNAGenScape/plot_comparison.py",
+                                      "assets/figures4papers/figure_RNAGenScape/plot_hole_manifold.py",
+                                      "assets/figures4papers/figure_RNAGenScape/plot_manifold.py",
+                                      "assets/figures4papers/figure_RNAGenScape/plot_sweep.py",
+                                      "assets/figures4papers/figure_VIGIL/plot_comparison_radar.py",
+                                      "assets/figures4papers/figure_VIGIL/plot_posttraining.py"
+                                  ],
+                 "requires_manual_review":  false,
+                 "network":  "none found",
+                 "shell":  "none found",
+                 "destructive":  "none found; previous remove/norm hits were false positives",
+                 "file_writes":  "local figure/example artifacts"
+             },
+    "hashes":  {
+                   "skill_md_sha256":  "7620e55e6fa1ff14ed9bffa49e09f3cf2c0f1611deaf39c927161d412acf8f27",
+                   "directory_tree_sha256":  "e146e733a76153ac8c12c31f80fe1bae7ba630400af20afc80934fdeee0676b1",
+                   "file_count":  98,
+                   "total_bytes":  30758822
+               },
+    "publish_status":  {
+
+                       },
+    "gates":  {
+                  "description_review_required":  true,
+                  "allow_implicit_invocation":  false,
+                  "publish_requires_explicit_target":  true,
+                  "active_roots_untouched":  true
+              }
+}

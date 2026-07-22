@@ -1,0 +1,59 @@
+﻿{
+    "generated_at":  "2026-07-07T22:20:24",
+    "phase":  "Phase 6D",
+    "conclusion":  "medium script/orchestrator skills imported into registry unpublished, explicit-only, and review-required.",
+    "imported":  [
+                     {
+                         "skill":  "hatch-pet",
+                         "source":  "D:\\CodexHome\\.codex\\skills\\hatch-pet",
+                         "registry_path":  "D:\\AgentSkills\\registry\\skills\\hatch-pet",
+                         "manifest":  "D:\\AgentSkills\\registry\\manifests\\hatch-pet.json",
+                         "risk_level":  "review_required",
+                         "hash":  "23cc49a62e9d77e2be35c0ab770dc68cbfa51180c3010ca766e662b168a1dd43",
+                         "file_count":  21,
+                         "total_bytes":  157576,
+                         "script_file_count":  15
+                     },
+                     {
+                         "skill":  "section-polish-pipeline",
+                         "source":  "D:\\CodexHome\\.codex\\skills\\section-polish-pipeline",
+                         "registry_path":  "D:\\AgentSkills\\registry\\skills\\section-polish-pipeline",
+                         "manifest":  "D:\\AgentSkills\\registry\\manifests\\section-polish-pipeline.json",
+                         "risk_level":  "review_required",
+                         "hash":  "28478258bb2ba61736df724208e1b400414a169f64fe7a1d4c27745950f60913",
+                         "file_count":  15,
+                         "total_bytes":  89269,
+                         "script_file_count":  6
+                     },
+                     {
+                         "skill":  "find-skills",
+                         "source":  "D:\\CodexHome\\.codex\\skills\\bytedance-deer-flow-find-skills",
+                         "registry_path":  "D:\\AgentSkills\\registry\\skills\\find-skills",
+                         "manifest":  "D:\\AgentSkills\\registry\\manifests\\find-skills.json",
+                         "risk_level":  "review_required",
+                         "hash":  "3b1dde42da7260251879cb2831cae38878213438e7038e4856e6a5c17e01f690",
+                         "file_count":  2,
+                         "total_bytes":  6464,
+                         "script_file_count":  1
+                     }
+                 ],
+    "rationale":  "These skills are useful but have local write paths, generation/install/orchestration behavior, or broad trigger overlap. Registry management is appropriate; live publication requires separate approval.",
+    "validation":  {
+                       "registry_skill_count":  30,
+                       "manifest_count":  30,
+                       "lock_entry_count":  30,
+                       "hash_mismatch_count":  0,
+                       "publish_targets_nonempty_count":  0,
+                       "risk_counts":  [
+                                           {
+                                               "risk":  "review_required",
+                                               "count":  10
+                                           },
+                                           {
+                                               "risk":  "accept",
+                                               "count":  20
+                                           }
+                                       ]
+                   },
+    "next_recommendation":  "Phase 6E should decide whether paper-framework-figure-studio-pro and ppt-master are too large for normal registry import and should instead remain method-source/external-project records."
+}

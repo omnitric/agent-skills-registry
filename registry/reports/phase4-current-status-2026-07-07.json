@@ -1,0 +1,66 @@
+﻿{
+    "generated_at":  "2026-07-07T21:38:57",
+    "conclusion":  "phase4_low_risk_allowlist_partially_published_and_verified",
+    "registry_skill_count":  14,
+    "hash_mismatch_count":  0,
+    "publish_target_nonempty":  [
+
+                                ],
+    "antigravity_registry_controlled_count":  4,
+    "antigravity_registry_controlled":  [
+                                            {
+                                                "name":  "chart-visualization",
+                                                "target":  [
+                                                               "D:\\AgentSkills\\registry\\skills\\chart-visualization"
+                                                           ]
+                                            },
+                                            {
+                                                "name":  "literature-review",
+                                                "target":  [
+                                                               "D:\\AgentSkills\\registry\\skills\\literature-review"
+                                                           ]
+                                            },
+                                            {
+                                                "name":  "rebuttal-writing",
+                                                "target":  [
+                                                               "D:\\AgentSkills\\registry\\skills\\rebuttal-writing"
+                                                           ]
+                                            },
+                                            {
+                                                "name":  "related-work-writing",
+                                                "target":  [
+                                                               "D:\\AgentSkills\\registry\\skills\\related-work-writing"
+                                                           ]
+                                            }
+                                        ],
+    "manifest_antigravity_status":  [
+                                        {
+                                            "skill":  "chart-visualization",
+                                            "target_state":  "linked_published",
+                                            "registry_controlled":  true,
+                                            "hash_match":  true,
+                                            "target_path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\chart-visualization"
+                                        },
+                                        {
+                                            "skill":  "literature-review",
+                                            "target_state":  "linked_published",
+                                            "registry_controlled":  true,
+                                            "hash_match":  true,
+                                            "target_path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\literature-review"
+                                        },
+                                        {
+                                            "skill":  "rebuttal-writing",
+                                            "target_state":  "linked_published",
+                                            "registry_controlled":  true,
+                                            "hash_match":  true,
+                                            "target_path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\rebuttal-writing"
+                                        },
+                                        {
+                                            "skill":  "related-work-writing",
+                                            "target_state":  "linked_published",
+                                            "registry_controlled":  true,
+                                            "hash_match":  true,
+                                            "target_path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\related-work-writing"
+                                        }
+                                    ]
+}

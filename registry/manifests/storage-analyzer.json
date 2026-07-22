@@ -1,0 +1,38 @@
+﻿{
+    "name":  "storage-analyzer",
+    "registry_path":  "D:\\AgentSkills\\registry\\skills\\storage-analyzer",
+    "canonical_source_path":  "D:\\CodexHome\\.codex\\skills\\storage-analyzer",
+    "selected_at":  "2026-07-07",
+    "selection_reason":  "Phase 6 P2 first-batch review; imported into registry unpublished without modifying active roots.",
+    "status":  "phase6_imported_unpublished_review_required",
+    "publish_targets":  [
+
+                        ],
+    "allow_implicit_invocation":  false,
+    "categories":  [
+                       "phase6-p2"
+                   ],
+    "update_policy":  "manual-only",
+    "risk":  {
+                 "level":  "review_required",
+                 "has_scripts":  true,
+                 "script_file_count":  3,
+                 "script_files":  [
+                                      "scripts\\build_report.py",
+                                      "scripts\\scan.py",
+                                      "scripts\\server.py"
+                                  ],
+                 "requires_manual_review":  true,
+                 "review_note":  "Useful but contains local server and file deletion/trash pathways; keep registry-managed but require explicit manual approval before any live publish."
+             },
+    "description":  "\u003e",
+    "hashes":  {
+                   "skill_md_sha256":  "4b41cc77494638ee0f010f5c50b8015e4dff82e522c9184d4bbeba14b776eae4",
+                   "directory_tree_sha256":  "4c480f3a79542ebba8eab2f1b9e40e9272394b83877ad3e118a3b44005682110",
+                   "file_count":  7,
+                   "total_bytes":  64828
+               },
+    "publish_status":  {
+
+                       }
+}

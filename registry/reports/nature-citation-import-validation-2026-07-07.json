@@ -1,0 +1,30 @@
+﻿{
+    "generated_at":  "2026-07-07",
+    "phase":  "nature-citation import validation",
+    "passed":  true,
+    "errors":  [
+
+               ],
+    "checks":  [
+                   {
+                       "check":  "lock_matches_registry:nature-citation",
+                       "ok":  true,
+                       "detail":  "69ac9853b1272e8d1871fcdd61dd71f7187311459647775c58d72520b68bb19e"
+                   },
+                   {
+                       "check":  "manifest_unpublished_gate:nature-citation",
+                       "ok":  true,
+                       "detail":  "status=registry_imported_unpublished_script_reviewed; targets=0; implicit=False; risk=accept"
+                   },
+                   {
+                       "check":  "active_root_not_registry_controlled:D:\\CodexHome\\.codex\\skills",
+                       "ok":  true,
+                       "detail":  "linkType=; target="
+                   },
+                   {
+                       "check":  "active_root_not_registry_controlled:C:\\Users\\red kite\\.agents\\skills",
+                       "ok":  true,
+                       "detail":  "linkType=; target="
+                   }
+               ]
+}

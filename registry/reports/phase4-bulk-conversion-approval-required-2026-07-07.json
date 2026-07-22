@@ -1,0 +1,229 @@
+﻿{
+    "generated_at":  "2026-07-07T21:42:08",
+    "action":  "phase4_bulk_conversion_approval_required",
+    "reason":  "Batch conversion moves active skill directories into backups and replaces them with registry junctions. Approval required before execution.",
+    "dryrun_source":  "D:\\AgentSkills\\registry\\reports\\phase4-convert-existing-allowlist-dryrun-2026-07-07.json",
+    "candidate_count":  19,
+    "candidates":  [
+                       {
+                           "skill":  "chart-visualization",
+                           "target_agent":  "codex",
+                           "target_path":  "D:\\CodexHome\\.codex\\skills\\chart-visualization",
+                           "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\codex\\chart-visualization-20260707-214035",
+                           "reason":  "Target exists as an identical normal directory; Convert mode would move it to backup and create a registry junction."
+                       },
+                       {
+                           "skill":  "literature-review",
+                           "target_agent":  "codex",
+                           "target_path":  "D:\\CodexHome\\.codex\\skills\\literature-review",
+                           "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\codex\\literature-review-20260707-214035",
+                           "reason":  "Target exists as an identical normal directory; Convert mode would move it to backup and create a registry junction."
+                       },
+                       {
+                           "skill":  "rebuttal-writing",
+                           "target_agent":  "codex",
+                           "target_path":  "D:\\CodexHome\\.codex\\skills\\rebuttal-writing",
+                           "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\codex\\rebuttal-writing-20260707-214035",
+                           "reason":  "Target exists as an identical normal directory; Convert mode would move it to backup and create a registry junction."
+                       },
+                       {
+                           "skill":  "related-work-writing",
+                           "target_agent":  "codex",
+                           "target_path":  "D:\\CodexHome\\.codex\\skills\\related-work-writing",
+                           "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\codex\\related-work-writing-20260707-214035",
+                           "reason":  "Target exists as an identical normal directory; Convert mode would move it to backup and create a registry junction."
+                       },
+                       {
+                           "skill":  "chart-visualization",
+                           "target_agent":  "gemini",
+                           "target_path":  "C:\\Users\\red kite\\.gemini\\config\\skills\\chart-visualization",
+                           "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\gemini\\chart-visualization-20260707-214035",
+                           "reason":  "Target exists as an identical normal directory; Convert mode would move it to backup and create a registry junction."
+                       },
+                       {
+                           "skill":  "yyh211-deep-reading-analyst",
+                           "target_agent":  "gemini",
+                           "target_path":  "C:\\Users\\red kite\\.gemini\\config\\skills\\yyh211-deep-reading-analyst",
+                           "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\gemini\\yyh211-deep-reading-analyst-20260707-214036",
+                           "reason":  "Target exists as an identical normal directory; Convert mode would move it to backup and create a registry junction."
+                       },
+                       {
+                           "skill":  "literature-review",
+                           "target_agent":  "gemini",
+                           "target_path":  "C:\\Users\\red kite\\.gemini\\config\\skills\\literature-review",
+                           "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\gemini\\literature-review-20260707-214036",
+                           "reason":  "Target exists as an identical normal directory; Convert mode would move it to backup and create a registry junction."
+                       },
+                       {
+                           "skill":  "rebuttal-writing",
+                           "target_agent":  "gemini",
+                           "target_path":  "C:\\Users\\red kite\\.gemini\\config\\skills\\rebuttal-writing",
+                           "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\gemini\\rebuttal-writing-20260707-214036",
+                           "reason":  "Target exists as an identical normal directory; Convert mode would move it to backup and create a registry junction."
+                       },
+                       {
+                           "skill":  "related-work-writing",
+                           "target_agent":  "gemini",
+                           "target_path":  "C:\\Users\\red kite\\.gemini\\config\\skills\\related-work-writing",
+                           "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\gemini\\related-work-writing-20260707-214036",
+                           "reason":  "Target exists as an identical normal directory; Convert mode would move it to backup and create a registry junction."
+                       },
+                       {
+                           "skill":  "chart-visualization",
+                           "target_agent":  "cc-switch",
+                           "target_path":  "C:\\Users\\red kite\\.cc-switch\\skills\\chart-visualization",
+                           "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\cc-switch\\chart-visualization-20260707-214036",
+                           "reason":  "Target exists as an identical normal directory; Convert mode would move it to backup and create a registry junction."
+                       },
+                       {
+                           "skill":  "yyh211-deep-reading-analyst",
+                           "target_agent":  "cc-switch",
+                           "target_path":  "C:\\Users\\red kite\\.cc-switch\\skills\\yyh211-deep-reading-analyst",
+                           "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\cc-switch\\yyh211-deep-reading-analyst-20260707-214036",
+                           "reason":  "Target exists as an identical normal directory; Convert mode would move it to backup and create a registry junction."
+                       },
+                       {
+                           "skill":  "literature-review",
+                           "target_agent":  "cc-switch",
+                           "target_path":  "C:\\Users\\red kite\\.cc-switch\\skills\\literature-review",
+                           "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\cc-switch\\literature-review-20260707-214036",
+                           "reason":  "Target exists as an identical normal directory; Convert mode would move it to backup and create a registry junction."
+                       },
+                       {
+                           "skill":  "rebuttal-writing",
+                           "target_agent":  "cc-switch",
+                           "target_path":  "C:\\Users\\red kite\\.cc-switch\\skills\\rebuttal-writing",
+                           "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\cc-switch\\rebuttal-writing-20260707-214036",
+                           "reason":  "Target exists as an identical normal directory; Convert mode would move it to backup and create a registry junction."
+                       },
+                       {
+                           "skill":  "related-work-writing",
+                           "target_agent":  "cc-switch",
+                           "target_path":  "C:\\Users\\red kite\\.cc-switch\\skills\\related-work-writing",
+                           "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\cc-switch\\related-work-writing-20260707-214036",
+                           "reason":  "Target exists as an identical normal directory; Convert mode would move it to backup and create a registry junction."
+                       },
+                       {
+                           "skill":  "chart-visualization",
+                           "target_agent":  "agents",
+                           "target_path":  "C:\\Users\\red kite\\.agents\\skills\\chart-visualization",
+                           "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\agents\\chart-visualization-20260707-214036",
+                           "reason":  "Target exists as an identical normal directory; Convert mode would move it to backup and create a registry junction."
+                       },
+                       {
+                           "skill":  "yyh211-deep-reading-analyst",
+                           "target_agent":  "agents",
+                           "target_path":  "C:\\Users\\red kite\\.agents\\skills\\yyh211-deep-reading-analyst",
+                           "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\agents\\yyh211-deep-reading-analyst-20260707-214036",
+                           "reason":  "Target exists as an identical normal directory; Convert mode would move it to backup and create a registry junction."
+                       },
+                       {
+                           "skill":  "literature-review",
+                           "target_agent":  "agents",
+                           "target_path":  "C:\\Users\\red kite\\.agents\\skills\\literature-review",
+                           "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\agents\\literature-review-20260707-214036",
+                           "reason":  "Target exists as an identical normal directory; Convert mode would move it to backup and create a registry junction."
+                       },
+                       {
+                           "skill":  "rebuttal-writing",
+                           "target_agent":  "agents",
+                           "target_path":  "C:\\Users\\red kite\\.agents\\skills\\rebuttal-writing",
+                           "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\agents\\rebuttal-writing-20260707-214037",
+                           "reason":  "Target exists as an identical normal directory; Convert mode would move it to backup and create a registry junction."
+                       },
+                       {
+                           "skill":  "related-work-writing",
+                           "target_agent":  "agents",
+                           "target_path":  "C:\\Users\\red kite\\.agents\\skills\\related-work-writing",
+                           "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\agents\\related-work-writing-20260707-214037",
+                           "reason":  "Target exists as an identical normal directory; Convert mode would move it to backup and create a registry junction."
+                       }
+                   ],
+    "already_registry_link_count":  4,
+    "already_registry_links":  [
+                                   {
+                                       "skill":  "chart-visualization",
+                                       "target_agent":  "antigravity",
+                                       "target_path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\chart-visualization",
+                                       "reason":  "Target is already a registry-controlled link with matching hash."
+                                   },
+                                   {
+                                       "skill":  "literature-review",
+                                       "target_agent":  "antigravity",
+                                       "target_path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\literature-review",
+                                       "reason":  "Target is already a registry-controlled link with matching hash."
+                                   },
+                                   {
+                                       "skill":  "rebuttal-writing",
+                                       "target_agent":  "antigravity",
+                                       "target_path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\rebuttal-writing",
+                                       "reason":  "Target is already a registry-controlled link with matching hash."
+                                   },
+                                   {
+                                       "skill":  "related-work-writing",
+                                       "target_agent":  "antigravity",
+                                       "target_path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\related-work-writing",
+                                       "reason":  "Target is already a registry-controlled link with matching hash."
+                                   }
+                               ],
+    "blocked_count":  7,
+    "blocked":  [
+                    {
+                        "skill":  "yyh211-deep-reading-analyst",
+                        "target_agent":  "codex",
+                        "target_state":  "blocked_existing_reparse_point",
+                        "target_path":  "D:\\CodexHome\\.codex\\skills\\yyh211-deep-reading-analyst",
+                        "reason":  "Target is a reparse point but not a verified registry link."
+                    },
+                    {
+                        "skill":  "chart-visualization",
+                        "target_agent":  "user-codex",
+                        "target_state":  "blocked_existing_reparse_point",
+                        "target_path":  "C:\\Users\\red kite\\.codex\\skills\\chart-visualization",
+                        "reason":  "Target is a reparse point but not a verified registry link."
+                    },
+                    {
+                        "skill":  "yyh211-deep-reading-analyst",
+                        "target_agent":  "user-codex",
+                        "target_state":  "blocked_existing_reparse_point",
+                        "target_path":  "C:\\Users\\red kite\\.codex\\skills\\yyh211-deep-reading-analyst",
+                        "reason":  "Target is a reparse point but not a verified registry link."
+                    },
+                    {
+                        "skill":  "literature-review",
+                        "target_agent":  "user-codex",
+                        "target_state":  "blocked_existing_reparse_point",
+                        "target_path":  "C:\\Users\\red kite\\.codex\\skills\\literature-review",
+                        "reason":  "Target is a reparse point but not a verified registry link."
+                    },
+                    {
+                        "skill":  "rebuttal-writing",
+                        "target_agent":  "user-codex",
+                        "target_state":  "blocked_existing_reparse_point",
+                        "target_path":  "C:\\Users\\red kite\\.codex\\skills\\rebuttal-writing",
+                        "reason":  "Target is a reparse point but not a verified registry link."
+                    },
+                    {
+                        "skill":  "related-work-writing",
+                        "target_agent":  "user-codex",
+                        "target_state":  "blocked_existing_reparse_point",
+                        "target_path":  "C:\\Users\\red kite\\.codex\\skills\\related-work-writing",
+                        "reason":  "Target is a reparse point but not a verified registry link."
+                    },
+                    {
+                        "skill":  "yyh211-deep-reading-analyst",
+                        "target_agent":  "antigravity",
+                        "target_state":  "blocked_existing_reparse_point",
+                        "target_path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\yyh211-deep-reading-analyst",
+                        "reason":  "Target is a reparse point but not a verified registry link."
+                    }
+                ],
+    "safety_rules":  [
+                         "Only convert entries with target_state=staged_existing_identical from the dry-run report.",
+                         "Before each conversion, re-check registry hash equals lock and target hash equals lock.",
+                         "Move the existing directory to D:\\AgentSkills\\backups\\converted-existing-skills before creating a junction.",
+                         "If junction creation or hash verification fails, restore that directory from backup.",
+                         "Do not touch blocked_existing_reparse_point entries.",
+                         "Do not touch Nature skills, review_required skills, or nature-academic-search."
+                     ]
+}

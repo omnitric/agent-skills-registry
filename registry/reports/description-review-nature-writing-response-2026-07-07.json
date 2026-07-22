@@ -1,0 +1,27 @@
+﻿{
+    "generated_at":  "2026-07-07",
+    "phase":  "Description narrowing for sandbox publish prep",
+    "updated":  [
+                    {
+                        "skill":  "nature-writing",
+                        "hash":  "5370b8a2884c209b36c8e04c76bcf32f99ed2a8a54e840524c27369bfed52716",
+                        "files":  65,
+                        "scan":  "accept",
+                        "scripts":  0,
+                        "manifest":  "D:\\AgentSkills\\registry\\manifests\\nature-writing.json",
+                        "scan_report":  "D:\\AgentSkills\\registry\\reports\\scans\\nature-writing-scan-after-description-review-2026-07-07.json"
+                    },
+                    {
+                        "skill":  "nature-response",
+                        "hash":  "b352de0a0f58b8994c8478793110148371de9a342a9419463806b1a4c94e9bce",
+                        "files":  24,
+                        "scan":  "accept",
+                        "scripts":  0,
+                        "manifest":  "D:\\AgentSkills\\registry\\manifests\\nature-response.json",
+                        "scan_report":  "D:\\AgentSkills\\registry\\reports\\scans\\nature-response-scan-after-description-review-2026-07-07.json"
+                    }
+                ],
+    "real_publish_targets_created":  0,
+    "allow_implicit_invocation":  false,
+    "active_roots_modified":  false
+}

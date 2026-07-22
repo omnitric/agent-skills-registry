@@ -1,0 +1,101 @@
+﻿{
+    "name":  "k-dense-ai-scientific-critical-thinking",
+    "registry_path":  "D:\\AgentSkills\\registry\\skills\\k-dense-ai-scientific-critical-thinking",
+    "canonical_source_path":  "C:\\Users\\red kite\\.agents\\skills\\k-dense-ai-scientific-critical-thinking",
+    "selected_at":  "2026-07-07",
+    "selection_reason":  "P0 candidate with identical SKILL.md and identical full directory hash across discovered copies; copied non-destructively from preferred source root.",
+    "status":  "staged",
+    "publish_targets":  [
+
+                        ],
+    "categories":  [
+                       "pending-classification"
+                   ],
+    "update_policy":  "manual-only",
+    "risk":  {
+                 "level":  "review_required",
+                 "has_scripts":  true,
+                 "script_file_count":  2,
+                 "script_files":  [
+                                      "SKILL.md",
+                                      "references/common_biases.md",
+                                      "references/evidence_hierarchy.md",
+                                      "references/experimental_design.md",
+                                      "references/logical_fallacies.md",
+                                      "references/scientific_method.md",
+                                      "references/statistical_pitfalls.md",
+                                      "scripts/generate_schematic.py",
+                                      "scripts/generate_schematic_ai.py"
+                                  ],
+                 "requires_manual_review":  true
+             },
+    "hashes":  {
+                   "skill_md_sha256":  "a504134b9faf3f6be7d5eee5a6182bcadee27d0dda195424241c275e7266fcf0",
+                   "directory_tree_sha256":  "16530ca98c0750a3b1e57668d6497c9dc90b5bc4abeec7916b73bee560618fe5",
+                   "file_count":  9,
+                   "total_bytes":  145966
+               },
+    "source_copies":  [
+                          {
+                              "root":  "D:\\CodexHome\\.codex\\skills",
+                              "path":  "D:\\CodexHome\\.codex\\skills\\k-dense-ai-scientific-critical-thinking",
+                              "folder_name":  "k-dense-ai-scientific-critical-thinking",
+                              "skill_md_sha256":  "a504134b9faf3f6be7d5eee5a6182bcadee27d0dda195424241c275e7266fcf0",
+                              "directory_tree_sha256":  "16530ca98c0750a3b1e57668d6497c9dc90b5bc4abeec7916b73bee560618fe5",
+                              "script_file_count":  9
+                          },
+                          {
+                              "root":  "D:\\CodexHome\\.codex\\skills",
+                              "path":  "D:\\CodexHome\\.codex\\skills\\k-dense-ai-scientific-critical-thinking.bak_20260603_183559",
+                              "folder_name":  "k-dense-ai-scientific-critical-thinking.bak_20260603_183559",
+                              "skill_md_sha256":  "a504134b9faf3f6be7d5eee5a6182bcadee27d0dda195424241c275e7266fcf0",
+                              "directory_tree_sha256":  "16530ca98c0750a3b1e57668d6497c9dc90b5bc4abeec7916b73bee560618fe5",
+                              "script_file_count":  9
+                          },
+                          {
+                              "root":  "C:\\Users\\red kite\\.gemini\\config\\skills",
+                              "path":  "C:\\Users\\red kite\\.gemini\\config\\skills\\k-dense-ai-scientific-critical-thinking",
+                              "folder_name":  "k-dense-ai-scientific-critical-thinking",
+                              "skill_md_sha256":  "a504134b9faf3f6be7d5eee5a6182bcadee27d0dda195424241c275e7266fcf0",
+                              "directory_tree_sha256":  "16530ca98c0750a3b1e57668d6497c9dc90b5bc4abeec7916b73bee560618fe5",
+                              "script_file_count":  9
+                          },
+                          {
+                              "root":  "C:\\Users\\red kite\\.agents\\skills",
+                              "path":  "C:\\Users\\red kite\\.agents\\skills\\k-dense-ai-scientific-critical-thinking",
+                              "folder_name":  "k-dense-ai-scientific-critical-thinking",
+                              "skill_md_sha256":  "a504134b9faf3f6be7d5eee5a6182bcadee27d0dda195424241c275e7266fcf0",
+                              "directory_tree_sha256":  "16530ca98c0750a3b1e57668d6497c9dc90b5bc4abeec7916b73bee560618fe5",
+                              "script_file_count":  9
+                          },
+                          {
+                              "root":  "C:\\Users\\red kite\\.cc-switch\\skills",
+                              "path":  "C:\\Users\\red kite\\.cc-switch\\skills\\k-dense-ai-scientific-critical-thinking",
+                              "folder_name":  "k-dense-ai-scientific-critical-thinking",
+                              "skill_md_sha256":  "a504134b9faf3f6be7d5eee5a6182bcadee27d0dda195424241c275e7266fcf0",
+                              "directory_tree_sha256":  "16530ca98c0750a3b1e57668d6497c9dc90b5bc4abeec7916b73bee560618fe5",
+                              "script_file_count":  9
+                          },
+                          {
+                              "root":  "C:\\Users\\red kite\\.codex\\skills",
+                              "path":  "C:\\Users\\red kite\\.codex\\skills\\k-dense-ai-scientific-critical-thinking",
+                              "folder_name":  "k-dense-ai-scientific-critical-thinking",
+                              "skill_md_sha256":  "a504134b9faf3f6be7d5eee5a6182bcadee27d0dda195424241c275e7266fcf0",
+                              "directory_tree_sha256":  "16530ca98c0750a3b1e57668d6497c9dc90b5bc4abeec7916b73bee560618fe5",
+                              "script_file_count":  9
+                          },
+                          {
+                              "root":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills",
+                              "path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\k-dense-ai-scientific-critical-thinking",
+                              "folder_name":  "k-dense-ai-scientific-critical-thinking",
+                              "skill_md_sha256":  "a504134b9faf3f6be7d5eee5a6182bcadee27d0dda195424241c275e7266fcf0",
+                              "directory_tree_sha256":  "16530ca98c0750a3b1e57668d6497c9dc90b5bc4abeec7916b73bee560618fe5",
+                              "script_file_count":  9
+                          }
+                      ],
+    "manual_review":  {
+                          "reviewed_at":  "2026-07-07",
+                          "report":  "D:\\AgentSkills\\registry\\reports\\scans\\manual-review-p0-2026-07-07.json",
+                          "decision":  "review_required"
+                      }
+}

@@ -1,0 +1,132 @@
+﻿{
+    "name":  "chart-visualization",
+    "registry_path":  "D:\\AgentSkills\\registry\\skills\\chart-visualization",
+    "canonical_source_path":  "C:\\Users\\red kite\\.agents\\skills\\chart-visualization",
+    "selected_at":  "2026-07-07",
+    "selection_reason":  "P0 candidate with identical SKILL.md and identical full directory hash across discovered copies; copied non-destructively from preferred source root.",
+    "status":  "staged",
+    "publish_targets":  [
+
+                        ],
+    "categories":  [
+                       "pending-classification"
+                   ],
+    "update_policy":  "manual-only",
+    "risk":  {
+                 "level":  "accept",
+                 "has_scripts":  true,
+                 "script_file_count":  0,
+                 "script_files":  "SKILL.md",
+                 "requires_manual_review":  false
+             },
+    "hashes":  {
+                   "skill_md_sha256":  "901d5e897269bff0e42922a5b518bd0c2e6665b87ffbc0acdb48100d28e19181",
+                   "directory_tree_sha256":  "52da2785a5cc68ca9bc72998ae6a71dc1054a7e88ed86f8048aecf3db643e6c5",
+                   "file_count":  1,
+                   "total_bytes":  5073
+               },
+    "source_copies":  [
+                          {
+                              "root":  "D:\\CodexHome\\.codex\\skills",
+                              "path":  "D:\\CodexHome\\.codex\\skills\\chart-visualization",
+                              "folder_name":  "chart-visualization",
+                              "skill_md_sha256":  "901d5e897269bff0e42922a5b518bd0c2e6665b87ffbc0acdb48100d28e19181",
+                              "directory_tree_sha256":  "52da2785a5cc68ca9bc72998ae6a71dc1054a7e88ed86f8048aecf3db643e6c5",
+                              "script_file_count":  1
+                          },
+                          {
+                              "root":  "C:\\Users\\red kite\\.gemini\\config\\skills",
+                              "path":  "C:\\Users\\red kite\\.gemini\\config\\skills\\chart-visualization",
+                              "folder_name":  "chart-visualization",
+                              "skill_md_sha256":  "901d5e897269bff0e42922a5b518bd0c2e6665b87ffbc0acdb48100d28e19181",
+                              "directory_tree_sha256":  "52da2785a5cc68ca9bc72998ae6a71dc1054a7e88ed86f8048aecf3db643e6c5",
+                              "script_file_count":  1
+                          },
+                          {
+                              "root":  "C:\\Users\\red kite\\.agents\\skills",
+                              "path":  "C:\\Users\\red kite\\.agents\\skills\\chart-visualization",
+                              "folder_name":  "chart-visualization",
+                              "skill_md_sha256":  "901d5e897269bff0e42922a5b518bd0c2e6665b87ffbc0acdb48100d28e19181",
+                              "directory_tree_sha256":  "52da2785a5cc68ca9bc72998ae6a71dc1054a7e88ed86f8048aecf3db643e6c5",
+                              "script_file_count":  1
+                          },
+                          {
+                              "root":  "C:\\Users\\red kite\\.cc-switch\\skills",
+                              "path":  "C:\\Users\\red kite\\.cc-switch\\skills\\chart-visualization",
+                              "folder_name":  "chart-visualization",
+                              "skill_md_sha256":  "901d5e897269bff0e42922a5b518bd0c2e6665b87ffbc0acdb48100d28e19181",
+                              "directory_tree_sha256":  "52da2785a5cc68ca9bc72998ae6a71dc1054a7e88ed86f8048aecf3db643e6c5",
+                              "script_file_count":  1
+                          },
+                          {
+                              "root":  "C:\\Users\\red kite\\.codex\\skills",
+                              "path":  "C:\\Users\\red kite\\.codex\\skills\\chart-visualization",
+                              "folder_name":  "chart-visualization",
+                              "skill_md_sha256":  "901d5e897269bff0e42922a5b518bd0c2e6665b87ffbc0acdb48100d28e19181",
+                              "directory_tree_sha256":  "52da2785a5cc68ca9bc72998ae6a71dc1054a7e88ed86f8048aecf3db643e6c5",
+                              "script_file_count":  1
+                          }
+                      ],
+    "publish_status":  {
+                           "codex":  {
+                                         "target_state":  "converted_to_registry_link",
+                                         "registry_controlled":  true,
+                                         "link_created_by_registry":  true,
+                                         "hash_match":  true,
+                                         "action":  "move_backup_create_junction",
+                                         "target_path":  "D:\\CodexHome\\.codex\\skills\\chart-visualization",
+                                         "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\codex\\chart-visualization-20260707-214555",
+                                         "checked_at":  "2026-07-07",
+                                         "log":  "D:\\AgentSkills\\registry\\reports\\convert-logs\\chart-visualization-codex-Convert-20260707-214555.json",
+                                         "source_report":  "D:\\AgentSkills\\registry\\reports\\bulk-conversion-logs\\approved-bulk-conversion-20260707-214557.json"
+                                     },
+                           "gemini":  {
+                                          "target_state":  "converted_to_registry_link",
+                                          "registry_controlled":  true,
+                                          "link_created_by_registry":  true,
+                                          "hash_match":  true,
+                                          "action":  "move_backup_create_junction",
+                                          "target_path":  "C:\\Users\\red kite\\.gemini\\config\\skills\\chart-visualization",
+                                          "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\gemini\\chart-visualization-20260707-214555",
+                                          "checked_at":  "2026-07-07",
+                                          "log":  "D:\\AgentSkills\\registry\\reports\\convert-logs\\chart-visualization-gemini-Convert-20260707-214555.json",
+                                          "source_report":  "D:\\AgentSkills\\registry\\reports\\bulk-conversion-logs\\approved-bulk-conversion-20260707-214557.json"
+                                      },
+                           "cc-switch":  {
+                                             "target_state":  "converted_to_registry_link",
+                                             "registry_controlled":  true,
+                                             "link_created_by_registry":  true,
+                                             "hash_match":  true,
+                                             "action":  "move_backup_create_junction",
+                                             "target_path":  "C:\\Users\\red kite\\.cc-switch\\skills\\chart-visualization",
+                                             "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\cc-switch\\chart-visualization-20260707-214556",
+                                             "checked_at":  "2026-07-07",
+                                             "log":  "D:\\AgentSkills\\registry\\reports\\convert-logs\\chart-visualization-cc-switch-Convert-20260707-214556.json",
+                                             "source_report":  "D:\\AgentSkills\\registry\\reports\\bulk-conversion-logs\\approved-bulk-conversion-20260707-214557.json"
+                                         },
+                           "agents":  {
+                                          "target_state":  "converted_to_registry_link",
+                                          "registry_controlled":  true,
+                                          "link_created_by_registry":  true,
+                                          "hash_match":  true,
+                                          "action":  "move_backup_create_junction",
+                                          "target_path":  "C:\\Users\\red kite\\.agents\\skills\\chart-visualization",
+                                          "backup_path":  "D:\\AgentSkills\\backups\\converted-existing-skills\\agents\\chart-visualization-20260707-214556",
+                                          "checked_at":  "2026-07-07",
+                                          "log":  "D:\\AgentSkills\\registry\\reports\\convert-logs\\chart-visualization-agents-Convert-20260707-214556.json",
+                                          "source_report":  "D:\\AgentSkills\\registry\\reports\\bulk-conversion-logs\\approved-bulk-conversion-20260707-214557.json"
+                                      },
+                           "antigravity":  {
+                                               "target_state":  "linked_published",
+                                               "registry_controlled":  true,
+                                               "link_created_by_registry":  true,
+                                               "hash_match":  true,
+                                               "action":  "create_junction",
+                                               "target_path":  "C:\\Users\\red kite\\.gemini\\antigravity\\global_skills\\chart-visualization",
+                                               "backup_path":  null,
+                                               "checked_at":  "2026-07-07",
+                                               "log":  "D:\\AgentSkills\\registry\\reports\\publish-logs\\chart-visualization-antigravity-Link-20260707-213717.json",
+                                               "source_report":  "D:\\AgentSkills\\registry\\reports\\phase4-antigravity-link-publish-2026-07-07.json"
+                                           }
+                       }
+}
